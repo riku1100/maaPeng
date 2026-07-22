@@ -6,7 +6,7 @@
 			"controller": ["ADB模拟器"],
 			"default_check": true,
 			"option": ["使用指定账号登录"],
-			"description": "目前官服可以成功启动，其他渠道的需要反馈区服<br>不支持PlayCover，仅支持ADB模拟器<br>勾选指定账号登录后：先正常启动进入主页面，再自动走主页设置切换到指定账号"
+			"description": "<span style=\"color:red\">模拟器要求：MuMu模拟器12，分辨率必须为 1920x1080、280 DPI（平板版），其他设置可能导致识别错乱！</span><br>目前官服可以成功启动，其他渠道的需要反馈区服<br>不支持PlayCover，仅支持ADB模拟器<br>勾选指定账号登录后：先正常启动进入主页面，再自动走主页设置切换到指定账号"
 		},
 		{
 			"name": "♻主页面切换账号",

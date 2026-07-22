@@ -31,10 +31,13 @@
 
 ## 使用说明
 
-1. 下载 [MFAAvalonia](https://github.com/SweetSmellFox/MFAAvalonia/releases) 作为 GUI
-2. 下载本项目的 Release 包，解压后用 MFAAvalonia 打开
-3. 连接 ADB 模拟器（推荐 MuMu 模拟器，分辨率设为 1280x720）
+1. 从 [Releases](https://github.com/riku1100/maaPeng/releases) 下载 `MaaPeng-vX.X.X-win-x64.zip` 并解压（不要下载 Source code）
+2. 运行 `MaaYMZX.exe`（首次运行报缺少运行库时，先双击 `DependencySetup_依赖库安装_win.bat`）
+3. 连接 MuMu 模拟器 12，分辨率设置见下方警告
 4. 选择预设或自行勾选任务，点击开始
+
+> [!WARNING]
+> 模拟器要求：**MuMu 模拟器 12**，分辨率必须为 **1920×1080、280 DPI（平板版）**，其他设置可能导致识别错乱！
 
 ## 联系方式
 
