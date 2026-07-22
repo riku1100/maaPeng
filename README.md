@@ -41,7 +41,7 @@
 
 ## 联系方式
 
-- 小红书：小陆（66C02CA5）
+- 小红书：小陆66C02CA5
 - B站：[space.bilibili.com/2879402](https://space.bilibili.com/2879402)
 
 ## 鸣谢
