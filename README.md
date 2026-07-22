@@ -33,12 +33,12 @@
 
 1. 下载 [MFAAvalonia](https://github.com/SweetSmellFox/MFAAvalonia/releases) 作为 GUI
 2. 下载本项目的 Release 包，解压后用 MFAAvalonia 打开
-3. 连接 ADB 模拟器（推荐 MuMu 模拟器，分辨率设为 1280x720）
+3. 连接 ADB 模拟器（推荐 MuMu 模拟器，分辨率设为 1920x1080,280 DPI(平板)）
 4. 选择预设或自行勾选任务，点击开始
 
 ## 联系方式
 
-- 小红书：小陆（66C02CA5）
+- 小红书：小陆66C02CA5
 - B站：[space.bilibili.com/2879402](https://space.bilibili.com/2879402)
 
 ## 鸣谢
