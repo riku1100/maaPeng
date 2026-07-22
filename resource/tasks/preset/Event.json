@@ -1,0 +1,28 @@
+{
+	"preset": [
+		{
+			"name": "限时活动",
+			"description": "夜幕之下限时活动一条龙",
+			"task": [
+				{
+					"name": "✈️夜幕之下启动",
+					"enabled": true
+				},
+				{
+					"name": "♻主页面切换账号",
+					"enabled": false
+				},
+				{
+					"name": "✉️邮箱领取"
+				},
+				{
+					"name": "⚔️限时活动关卡扫荡"
+				},
+				{
+					"name": "💤夜幕之下关闭",
+					"enabled": false
+				}
+			]
+		}
+	]
+}

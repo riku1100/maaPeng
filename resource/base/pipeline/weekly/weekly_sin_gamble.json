@@ -1,0 +1,391 @@
+{
+    "$__mpe_config_weekly_sin_gamble": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1784645829643,
+            "isModifiedExternally": false,
+            "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\weekly\\weekly_sin_gamble.json",
+            "savedViewport": {
+                "x": -369,
+                "y": -2559,
+                "zoom": 0.92
+            },
+            "filename": "weekly_share",
+            "version": "v1.7.4"
+        }
+    },
+    "$__mpe_external_导航回主页面_weekly_sin_gamble": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 1074
+            }
+        }
+    },
+    "$__mpe_external_点击业务_weekly_sin_gamble": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 1559
+            }
+        }
+    },
+    "$__mpe_external_简报升级弹窗_weekly_sin_gamble": {
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 12
+            }
+        }
+    },
+    "$__mpe_external_返回上一级页面_weekly_sin_gamble": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 1699
+            }
+        }
+    },
+    "博弈_对局结算": {
+        "max_hit": 15,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    495,
+                    650,
+                    285,
+                    45
+                ],
+                "expected": [
+                    "点击空白处离开对局",
+                    "离开对局"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 2656
+            }
+        }
+    },
+    "博弈_已在大厅": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    180,
+                    100,
+                    380,
+                    470
+                ],
+                "template": [
+                    "shopping/浴血大厅.png"
+                ]
+            }
+        },
+        "next": [
+            "进入罪恶博弈"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 1839
+            }
+        }
+    },
+    "博弈_我方轮次": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    40,
+                    615,
+                    130,
+                    40
+                ],
+                "expected": [
+                    "我方轮次"
+                ]
+            }
+        },
+        "pre_delay": 1000,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    640,
+                    480,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1500,
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 1632
+            }
+        }
+    },
+    "博弈_点击射击": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    1085,
+                    259,
+                    194,
+                    116
+                ],
+                "template": [
+                    "shopping/罪恶博弈_射击.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    81,
+                    559,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 2500,
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 514
+            }
+        }
+    },
+    "博弈_空白点击": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    839,
+                    96,
+                    327,
+                    420
+                ],
+                "template": [
+                    "shopping/罪恶博弈3.png"
+                ]
+            }
+        },
+        "inverse": true,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    666,
+                    476,
+                    1,
+                    1
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 970,
+                "y": 2999
+            }
+        }
+    },
+    "博弈_获得物品弹窗": {
+        "max_hit": 12,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    520,
+                    115,
+                    250,
+                    70
+                ],
+                "expected": [
+                    "获得物品"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1200,
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 2314
+            }
+        }
+    },
+    "博弈_菜单": {
+        "max_hit": 5,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "罪恶博弈"
+                ]
+            }
+        },
+        "pre_delay": 500,
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 896
+            }
+        }
+    },
+    "博弈_菜单进入": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "罪恶博弈"
+                ]
+            }
+        },
+        "pre_delay": 500,
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2500,
+        "next": [
+            "进入罪恶博弈"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 1214
+            }
+        }
+    },
+    "博弈_进入关卡": {
+        "max_hit": 3,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    839,
+                    96,
+                    327,
+                    420
+                ],
+                "template": [
+                    "shopping/罪恶博弈3.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 3000,
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 1238
+            }
+        }
+    },
+    "博弈_进入浴血大厅": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    180,
+                    100,
+                    380,
+                    470
+                ],
+                "template": [
+                    "shopping/浴血大厅.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2500,
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 152
+            }
+        }
+    },
+    "罪恶博弈准备": {
+        "next": [
+            "博弈_已在大厅",
+            "博弈_菜单进入",
+            "[JumpBack]点击业务",
+            "[JumpBack]返回上一级页面",
+            "[JumpBack]导航回主页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 1496
+            }
+        }
+    },
+    "罪恶博弈完成": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    835,
+                    14,
+                    237,
+                    52
+                ],
+                "expected": [
+                    "1500/1500"
+                ]
+            }
+        },
+        "focus": "罪恶博弈周常完成",
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 2006
+            }
+        }
+    },
+    "进入罪恶博弈": {
+        "timeout": 300000,
+        "next": [
+            "[JumpBack]博弈_获得物品弹窗",
+            "[JumpBack]博弈_对局结算",
+            "[JumpBack]简报升级弹窗",
+            "[JumpBack]博弈_点击射击",
+            "[JumpBack]博弈_我方轮次",
+            "罪恶博弈完成",
+            "[JumpBack]博弈_进入关卡",
+            "[JumpBack]博弈_进入浴血大厅",
+            "[JumpBack]博弈_菜单",
+            "[JumpBack]博弈_空白点击"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 652,
+                "y": 1252
+            }
+        }
+    }
+}

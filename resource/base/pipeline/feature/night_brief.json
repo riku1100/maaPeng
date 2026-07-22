@@ -1,0 +1,987 @@
+{
+    "$__mpe_config_night_brief": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1784639074318,
+            "isModifiedExternally": false,
+            "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\feature\\night_brief.json",
+            "savedViewport": {
+                "x": -1244,
+                "y": -418,
+                "zoom": 0.99
+            },
+            "filename": "night_brief",
+            "version": "v1.7.4"
+        }
+    },
+    "$__mpe_external_导航回主页面_night_brief": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 2315
+            }
+        }
+    },
+    "$__mpe_external_点击业务_night_brief": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 2832
+            }
+        }
+    },
+    "$__mpe_external_返回上一级页面_night_brief": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 3259
+            }
+        }
+    },
+    "回到简报确认": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    40,
+                    95,
+                    180,
+                    40
+                ],
+                "expected": [
+                    "今日已处理"
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 1962,
+                "y": 2908
+            }
+        }
+    },
+    "巡夜简报准备": {
+        "next": [
+            "简报已在简报页",
+            "简报菜单进入",
+            "[JumpBack]点击业务",
+            "[JumpBack]返回上一级页面",
+            "[JumpBack]导航回主页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 2769
+            }
+        }
+    },
+    "巡夜简报完成": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    40,
+                    95,
+                    180,
+                    40
+                ],
+                "expected": [
+                    "5/5"
+                ]
+            }
+        },
+        "focus": "巡夜简报完成",
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 2252
+            }
+        }
+    },
+    "巡夜简报菜单": {
+        "max_hit": 6,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    916,
+                    367,
+                    330,
+                    231
+                ],
+                "expected": [
+                    "巡夜简报",
+                    "巡夜",
+                    "简报"
+                ]
+            }
+        },
+        "pre_delay": 500,
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 2560
+            }
+        }
+    },
+    "点击简报第1条": {
+        "max_hit": 3,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    40,
+                    95,
+                    180,
+                    40
+                ],
+                "expected": [
+                    "今日已处理"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    216,
+                    172,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "简报已完成",
+            "简报绿色第1条",
+            "简报立即前往"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 267
+            }
+        }
+    },
+    "点击简报第2条": {
+        "max_hit": 3,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    40,
+                    95,
+                    180,
+                    40
+                ],
+                "expected": [
+                    "今日已处理"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    216,
+                    253,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "简报已完成",
+            "简报绿色第2条",
+            "简报立即前往"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 664
+            }
+        }
+    },
+    "点击简报第3条": {
+        "max_hit": 3,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    40,
+                    95,
+                    180,
+                    40
+                ],
+                "expected": [
+                    "今日已处理"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    216,
+                    335,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "简报已完成",
+            "简报绿色第3条",
+            "简报立即前往"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 1061
+            }
+        }
+    },
+    "点击简报第4条": {
+        "max_hit": 3,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    40,
+                    95,
+                    180,
+                    40
+                ],
+                "expected": [
+                    "今日已处理"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    216,
+                    417,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "简报已完成",
+            "简报绿色第4条",
+            "简报立即前往"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 1855
+            }
+        }
+    },
+    "点击简报第5条": {
+        "max_hit": 3,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    40,
+                    95,
+                    180,
+                    40
+                ],
+                "expected": [
+                    "今日已处理"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    216,
+                    498,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "简报已完成",
+            "简报绿色第5条",
+            "简报立即前往"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 1458
+            }
+        }
+    },
+    "简报事件完成弹窗": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    520,
+                    115,
+                    250,
+                    70
+                ],
+                "expected": [
+                    "获得物品"
+                ]
+            }
+        },
+        "pre_delay": 1000,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    631,
+                    546,
+                    1,
+                    1
+                ]
+            }
+        },
+        "focus": {
+            "Node.Action.Succeeded": "简报事件完成，领取奖励"
+        },
+        "next": [
+            "回到简报确认",
+            "简报事件返回"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1654,
+                "y": 2631
+            }
+        }
+    },
+    "简报事件等待": {
+        "max_hit": 120,
+        "pre_delay": 1000,
+        "$__mpe_code": {
+            "position": {
+                "x": 1642,
+                "y": 1643
+            }
+        }
+    },
+    "简报事件返回": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    65,
+                    45,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1500,
+        "$__mpe_code": {
+            "position": {
+                "x": 1962,
+                "y": 2630
+            }
+        }
+    },
+    "简报从据点返回": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    24,
+                    554,
+                    113,
+                    129
+                ],
+                "template": [
+                    "据点的花.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    57,
+                    39,
+                    1,
+                    1
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 1642,
+                "y": 1312
+            }
+        }
+    },
+    "简报升级弹窗": {
+        "max_hit": 5,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    116,
+                    430,
+                    327,
+                    134
+                ],
+                "expected": [
+                    "提升"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    582,
+                    579,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1200,
+        "$__mpe_code": {
+            "position": {
+                "x": 1642,
+                "y": 3463
+            }
+        }
+    },
+    "简报已在简报页": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    40,
+                    95,
+                    180,
+                    40
+                ],
+                "expected": [
+                    "今日已处理"
+                ]
+            }
+        },
+        "next": [
+            "进入巡夜简报"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 2972
+            }
+        }
+    },
+    "简报已完成": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    676,
+                    360,
+                    483,
+                    359
+                ],
+                "template": [
+                    "简报完成.png"
+                ]
+            }
+        },
+        "pre_delay": 800,
+        "$__mpe_code": {
+            "position": {
+                "x": 1642,
+                "y": 1068
+            }
+        }
+    },
+    "简报开始战斗": {
+        "max_hit": 8,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    1090,
+                    615,
+                    190,
+                    70
+                ],
+                "expected": [
+                    "开始行动"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 3000,
+        "focus": {
+            "Node.Action.Succeeded": "红色事件：开始战斗"
+        },
+        "next": [
+            "简报战斗胜利",
+            "[JumpBack]简报战斗等待"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1642,
+                "y": 3034
+            }
+        }
+    },
+    "简报战斗等待": {
+        "max_hit": 600,
+        "pre_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 1962,
+                "y": 3598
+            }
+        }
+    },
+    "简报战斗胜利": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    26,
+                    489,
+                    388,
+                    190
+                ],
+                "expected": [
+                    "作战用时"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    615,
+                    515,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 3,
+        "repeat_delay": 1000,
+        "post_delay": 1500,
+        "focus": {
+            "Node.Action.Succeeded": "红色事件：战斗胜利"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 1962,
+                "y": 3160
+            }
+        }
+    },
+    "简报房间对话推进": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    735,
+                    72,
+                    159,
+                    122
+                ],
+                "template": [
+                    "简报角色触摸.png"
+                ],
+                "threshold": [
+                    0.9
+                ]
+            }
+        },
+        "inverse": true,
+        "$__mpe_code": {
+            "position": {
+                "x": 1962,
+                "y": 1574
+            }
+        }
+    },
+    "简报据点交互按钮": {
+        "recognition": {
+            "type": "Or",
+            "param": {
+                "any_of": [
+                    {
+                        "recognition": {
+                            "param": {
+                                "roi": [
+                                    1166,
+                                    558,
+                                    73,
+                                    96
+                                ],
+                                "template": [
+                                    "巡夜简报-据点聊天.png"
+                                ]
+                            },
+                            "type": "TemplateMatch"
+                        }
+                    },
+                    {
+                        "recognition": {
+                            "param": {
+                                "expected": [
+                                    "赠予"
+                                ],
+                                "roi": [
+                                    930,
+                                    583,
+                                    250,
+                                    63
+                                ]
+                            },
+                            "type": "OCR"
+                        }
+                    }
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1065,
+                    624,
+                    1,
+                    1
+                ]
+            }
+        },
+        "focus": {
+            "Node.Action.Succeeded": "据点事件：点击交互按钮"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 1642,
+                "y": 1919
+            }
+        }
+    },
+    "简报立即前往": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    690,
+                    495,
+                    420,
+                    145
+                ],
+                "expected": [
+                    "立即前往"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 5000,
+        "focus": {
+            "Node.Action.Succeeded": "简报事件：立即前往"
+        },
+        "next": [
+            "回到简报确认",
+            "[JumpBack]简报升级弹窗",
+            "[JumpBack]简报开始战斗",
+            "[JumpBack]简报角色房间",
+            "[JumpBack]简报据点交互按钮",
+            "[JumpBack]简报从据点返回",
+            "[JumpBack]简报事件完成弹窗",
+            "[JumpBack]简报事件等待"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1322,
+                "y": 1938
+            }
+        }
+    },
+    "简报绿色点选项": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    685,
+                    461,
+                    421,
+                    215
+                ],
+                "template": [
+                    "简报绿色选项.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "focus": {
+            "Node.Action.Succeeded": "绿色事件：已选择选项"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 1642,
+                "y": 613
+            }
+        }
+    },
+    "简报绿色第1条": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    44,
+                    136,
+                    97,
+                    70
+                ],
+                "template": [
+                    "简报绿色.png"
+                ]
+            }
+        },
+        "next": [
+            "简报绿色点选项",
+            "简报已完成"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1322,
+                "y": 12
+            }
+        }
+    },
+    "简报绿色第2条": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    43,
+                    217,
+                    99,
+                    71
+                ],
+                "template": [
+                    "简报绿色.png"
+                ]
+            }
+        },
+        "next": [
+            "简报绿色点选项",
+            "简报已完成"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1322,
+                "y": 351
+            }
+        }
+    },
+    "简报绿色第3条": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    41,
+                    299,
+                    98,
+                    75
+                ],
+                "template": [
+                    "简报绿色.png"
+                ]
+            }
+        },
+        "next": [
+            "简报绿色点选项",
+            "简报已完成"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1322,
+                "y": 690
+            }
+        }
+    },
+    "简报绿色第4条": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    41,
+                    380,
+                    99,
+                    74
+                ],
+                "template": [
+                    "简报绿色.png"
+                ]
+            }
+        },
+        "next": [
+            "简报绿色点选项",
+            "简报已完成"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1322,
+                "y": 1250
+            }
+        }
+    },
+    "简报绿色第5条": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    38,
+                    461,
+                    107,
+                    77
+                ],
+                "template": [
+                    "简报绿色.png"
+                ]
+            }
+        },
+        "next": [
+            "简报绿色点选项",
+            "简报已完成"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1322,
+                "y": 970
+            }
+        }
+    },
+    "简报菜单进入": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    916,
+                    367,
+                    330,
+                    231
+                ],
+                "expected": [
+                    "巡夜简报",
+                    "巡夜",
+                    "简报"
+                ]
+            }
+        },
+        "pre_delay": 500,
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "进入巡夜简报"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 2455
+            }
+        }
+    },
+    "简报角色房间": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    1157,
+                    70,
+                    103,
+                    148
+                ],
+                "template": [
+                    "简报角色房间.png"
+                ]
+            }
+        },
+        "next": [
+            "简报房间对话推进",
+            "[JumpBack]简报触摸角色"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1642,
+                "y": 2293
+            }
+        }
+    },
+    "简报触摸角色": {
+        "max_hit": 6,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    628,
+                    564,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1500,
+        "focus": {
+            "Node.Action.Succeeded": "黄色事件：触摸角色"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 1974,
+                "y": 1907
+            }
+        }
+    },
+    "进入巡夜简报": {
+        "timeout": 300000,
+        "focus": {
+            "Node.PipelineNode.Failed": "巡夜简报轮询超时，流程中断，请检查画面"
+        },
+        "next": [
+            "巡夜简报完成",
+            "[JumpBack]简报事件完成弹窗",
+            "[JumpBack]简报升级弹窗",
+            "[JumpBack]简报立即前往",
+            "[JumpBack]点击简报第1条",
+            "[JumpBack]点击简报第2条",
+            "[JumpBack]点击简报第3条",
+            "[JumpBack]点击简报第4条",
+            "[JumpBack]点击简报第5条",
+            "[JumpBack]巡夜简报菜单"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 652,
+                "y": 2491
+            }
+        }
+    }
+}

@@ -1,0 +1,25 @@
+# MFA GUI & runtime binaries
+*.dll
+*.exe
+*.deps.json
+*.runtimeconfig.json
+
+# Installers
+DependencySetup_*.bat
+
+# User-specific data
+config/
+debug/
+logs/
+temp/
+backup/
+appsettings.json
+
+# MaaFW runtime
+agent/
+libs/
+plugins/
+runtimes/
+
+# Editor (separate git project)
+MaaPipelineEditor_tmp/

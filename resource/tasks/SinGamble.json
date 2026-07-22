@@ -1,0 +1,11 @@
+{
+	"task": [
+		{
+			"name": "🔫罪恶博弈周常",
+			"entry": "罪恶博弈准备",
+			"default_check": false,
+			"description": "<span style=\"color:orange\">初版适配，请先单独运行观察</span><br>业务进入罪恶博弈-浴血大厅（单机），选最右侧关卡（03浴血的望族），每周 3 局拿满周奖励。<br>策略：轮到我方一直射自己速通"
+		}
+	],
+	"option": {}
+}

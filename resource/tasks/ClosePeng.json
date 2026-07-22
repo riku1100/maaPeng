@@ -1,0 +1,16 @@
+{
+	"task": [
+		{
+			"name": "💤夜幕之下关闭",
+			"entry": "关闭游戏",
+			"controller": ["ADB模拟器"],
+			"default_check": false
+		},
+		{
+			"name": "🔌强制关机（60秒后）",
+			"entry": "强制关机",
+			"default_check": false,
+			"description": "调用 Windows 的 shutdown /s /f /t 60 强制关机，可替代总是失败的电脑操作-关机。<br>发出后 60 秒内在电脑上运行 shutdown /a 可取消。<span style=\"color:red\">/f 会强制结束所有程序，注意保存其他工作</span>"
+		}
+	]
+}

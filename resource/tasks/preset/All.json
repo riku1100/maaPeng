@@ -1,0 +1,140 @@
+{
+	"preset": [
+		{
+			"name": "全部功能",
+			"description": "夜幕之下全部功能一览，按 启动→日常→战斗→杂项→收尾→周常→特色→活动→关闭 顺序排列。默认仅开启无消耗的日常领取，战斗/抽卡/关机等消耗或有风险的功能默认关闭，按需自行勾选。",
+			"task": [
+				{
+					"name": "✈️夜幕之下启动",
+					"enabled": true
+				},
+				{
+					"name": "♻主页面切换账号",
+					"enabled": false
+				},
+				{
+					"name": "🍰领日常体力",
+					"enabled": true
+				},
+				{
+					"name": "📬领好友体力",
+					"enabled": true
+				},
+				{
+					"name": "💰月卡领取",
+					"enabled": false
+				},
+				{
+					"name": "🛍️商城日常领取",
+					"enabled": true
+				},
+				{
+					"name": "🥬据点收菜",
+					"enabled": true
+				},
+				{
+					"name": "⚡️体力药消耗",
+					"enabled": false,
+					"option": {
+						"体力药消耗模式": "只用有期限的"
+					}
+				},
+				{
+					"name": "⚔️战斗物资金钱时代",
+					"enabled": false,
+					"option": {
+						"选择战斗物资次数": "指定次数"
+					}
+				},
+				{
+					"name": "⚔️战斗物资经验书",
+					"enabled": false,
+					"option": {
+						"选择战斗物资次数": "指定次数"
+					}
+				},
+				{
+					"name": "⚔️战斗物资码头生意",
+					"enabled": false,
+					"option": {
+						"选择战斗物资次数": "追击至体力耗尽"
+					}
+				},
+				{
+					"name": "⚔️战斗物资家族遗迹",
+					"enabled": false,
+					"option": {
+						"选择战斗物资次数": "追击至体力耗尽"
+					}
+				},
+				{
+					"name": "⚔️战斗物资欲望酒会",
+					"enabled": false,
+					"option": {
+						"选择战斗物资次数": "追击至体力耗尽"
+					}
+				},
+				{
+					"name": "🌃巡夜简报",
+					"enabled": true
+				},
+				{
+					"name": "💞主页面互动",
+					"enabled": true
+				},
+				{
+					"name": "🕵️秘密派遣",
+					"enabled": true
+				},
+				{
+					"name": "📨自动读密讯",
+					"enabled": false
+				},
+				{
+					"name": "🎬纪行领取",
+					"enabled": false
+				},
+				{
+					"name": "📅日常收尾",
+					"enabled": true
+				},
+				{
+					"name": "🛒商城周常领取",
+					"enabled": false
+				},
+				{
+					"name": "🔫罪恶博弈周常",
+					"enabled": false
+				},
+				{
+					"name": "🗓️周常收尾",
+					"enabled": false
+				},
+				{
+					"name": "🔗周常分享（消耗1次抽卡！）",
+					"enabled": false
+				},
+				{
+					"name": "🎁使用兑换码",
+					"enabled": false
+				},
+				{
+					"name": "✉️邮箱领取",
+					"enabled": false
+				},
+				{
+					"name": "⚔️限时活动关卡扫荡",
+					"enabled": false
+				},
+				{
+					"name": "💤夜幕之下关闭",
+					"enabled": false
+				},
+				{
+					"name": "🔌强制关机（60秒后）",
+					"enabled": false
+				}
+			]
+		}
+	]
+}

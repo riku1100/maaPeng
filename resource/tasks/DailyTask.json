@@ -1,0 +1,16 @@
+{
+	"task": [
+		{
+			"name": "💞主页面互动",
+			"entry": "进入主页面互动",
+			"default_check": true
+		},
+		{
+			"name": "📅日常收尾",
+			"entry": "进入日常收尾",
+			"default_check": true,
+			"description": "计划-任务-日常任务 一键领取奖励<br><span style=\"color:red\">任务完成后,请自行检查是否领取完毕</span>"
+		}
+	],
+	"option": {}
+}

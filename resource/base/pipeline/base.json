@@ -1,0 +1,603 @@
+{
+    "$__mpe_config_base": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1784648809620,
+            "isModifiedExternally": false,
+            "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\base.json",
+            "savedViewport": {
+                "x": 126,
+                "y": -2131,
+                "zoom": 0.99
+            },
+            "filename": "weekly_shopping",
+            "version": "v1.7.4"
+        }
+    },
+    "$__mpe_external__base": {
+        "$__mpe_code": {
+            "position": {
+                "x": 652,
+                "y": 2427
+            },
+            "extra_positions": [
+                {
+                    "x": 652,
+                    "y": 2287
+                }
+            ]
+        }
+    },
+    "null": {
+        "$__mpe_code": {
+            "position": {
+                "x": 472,
+                "y": 12
+            }
+        }
+    },
+    "stop": {
+        "action": {
+            "type": "StopTask"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 712,
+                "y": 12
+            }
+        }
+    },
+    "作战页面确认": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    254,
+                    646,
+                    819,
+                    70
+                ],
+                "expected": [
+                    "事件"
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 2252,
+                "y": 537
+            }
+        }
+    },
+    "商城页面确认": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    58,
+                    202,
+                    116,
+                    257
+                ],
+                "expected": [
+                    "礼包"
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 523
+            }
+        }
+    },
+    "强制关机": {
+        "action": {
+            "type": "Command",
+            "param": {
+                "exec": "C:/Windows/System32/shutdown.exe",
+                "args": [
+                    "/s",
+                    "/f",
+                    "/t",
+                    "60"
+                ],
+                "detach": true
+            }
+        },
+        "focus": "已发出强制关机命令，60秒后关机，电脑上运行 shutdown /a 可取消",
+        "$__mpe_code": {
+            "position": {
+                "x": 952,
+                "y": 12
+            }
+        }
+    },
+    "战斗物资页面确认": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    378,
+                    117,
+                    533,
+                    455
+                ],
+                "template": [
+                    "fight/bounty_hunt/经验书.png"
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 1132,
+                "y": 504
+            }
+        }
+    },
+    "据点好感弹窗": {
+        "next": [
+            "据点好感弹窗领取1",
+            "[JumpBack]据点好感弹窗领取2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 2307
+            }
+        }
+    },
+    "据点好感弹窗领取1": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    50,
+                    500,
+                    100,
+                    150
+                ],
+                "template": [
+                    "据点的花.png"
+                ]
+            }
+        },
+        "next": [
+            "据点巡逻惊喜领取",
+            "据点收取完成"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 2229
+            }
+        }
+    },
+    "据点好感弹窗领取2": {
+        "pre_delay": 1000,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    621,
+                    694,
+                    1,
+                    1
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 2572
+            }
+        }
+    },
+    "日程页面确认": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    17,
+                    112,
+                    230,
+                    565
+                ],
+                "expected": [
+                    "任务"
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 2012,
+                "y": 1098
+            }
+        }
+    },
+    "日程页面确认_副本5": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    17,
+                    112,
+                    230,
+                    565
+                ],
+                "expected": [
+                    "任务"
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 2008,
+                "y": 804
+            }
+        }
+    },
+    "滑动回关卡列表最左": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    515,
+                    635,
+                    225,
+                    84
+                ],
+                "template": [
+                    "fight/物资.png"
+                ],
+                "threshold": [
+                    0.9
+                ]
+            }
+        },
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    300,
+                    350
+                ],
+                "end": [
+                    [
+                        620,
+                        350
+                    ]
+                ],
+                "end_hold": [
+                    300
+                ],
+                "duration": [
+                    600
+                ]
+            }
+        },
+        "repeat": 10,
+        "repeat_delay": 200,
+        "post_delay": 1000,
+        "$__mpe_code": {
+            "position": {
+                "x": 572,
+                "y": 504
+            }
+        }
+    },
+    "滑动找关卡": {
+        "max_hit": 10,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    515,
+                    635,
+                    225,
+                    84
+                ],
+                "template": [
+                    "fight/物资.png"
+                ],
+                "threshold": [
+                    0.9
+                ]
+            }
+        },
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    620,
+                    350
+                ],
+                "end": [
+                    [
+                        300,
+                        350
+                    ]
+                ],
+                "end_hold": [
+                    300
+                ],
+                "duration": [
+                    600
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "$__mpe_code": {
+            "position": {
+                "x": 2152,
+                "y": 12
+            }
+        }
+    },
+    "点击业务": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    1032,
+                    604,
+                    98,
+                    84
+                ],
+                "expected": [
+                    "业务"
+                ]
+            }
+        },
+        "pre_delay": 500,
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1000,
+        "$__mpe_code": {
+            "position": {
+                "x": 1432,
+                "y": 12
+            }
+        }
+    },
+    "点击作战": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    998,
+                    302,
+                    267,
+                    103
+                ],
+                "expected": [
+                    "家族事务",
+                    "家族",
+                    "事务"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1114,
+                    349,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "作战页面确认"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1932,
+                "y": 504
+            }
+        }
+    },
+    "点击商城": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    19,
+                    516,
+                    162,
+                    74
+                ],
+                "expected": [
+                    "商城"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "商城页面确认"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 504
+            }
+        }
+    },
+    "点击战斗物资": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    215,
+                    638,
+                    825,
+                    80
+                ],
+                "expected": [
+                    "物资"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "战斗物资页面确认"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 812,
+                "y": 511
+            }
+        }
+    },
+    "点击据点": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    895,
+                    598,
+                    105,
+                    93
+                ],
+                "expected": [
+                    "据点"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 952,
+                "y": 12
+            }
+        }
+    },
+    "点击日程": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    31,
+                    345,
+                    57,
+                    51
+                ],
+                "template": [
+                    "mainmap/进入日程.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "日程页面确认"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1692,
+                "y": 1060
+            }
+        }
+    },
+    "点击活动": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    934,
+                    129,
+                    342,
+                    264
+                ],
+                "template": [
+                    "event/失乐园下.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 264,
+                "y": 758
+            }
+        }
+    },
+    "点击计划": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    7,
+                    292,
+                    192,
+                    313
+                ],
+                "expected": [
+                    "计划"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "日程页面确认_副本5"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1720,
+                "y": 795
+            }
+        }
+    },
+    "返回上一级页面": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    65,
+                    45,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "$__mpe_code": {
+            "position": {
+                "x": 1192,
+                "y": 12
+            }
+        }
+    },
+    "$__mpe_external_据点巡逻惊喜领取_base": {
+        "$__mpe_code": {
+            "position": {
+                "x": 0,
+                "y": 0
+            }
+        }
+    },
+    "$__mpe_external_据点收取完成_base": {
+        "$__mpe_code": {
+            "position": {
+                "x": 0,
+                "y": 0
+            }
+        }
+    }
+}

@@ -1,0 +1,104 @@
+{
+	"preset": [
+		{
+			"name": "日常任务",
+			"description": "夜幕之下日常一条龙",
+			"task": [
+				{
+					"name": "✈️夜幕之下启动",
+					"enabled": true
+				},
+				{
+					"name": "♻主页面切换账号",
+					"enabled": false
+				},
+				{
+					"name": "🍰领日常体力",
+					"enabled": true
+				},
+				{
+					"name": "📬领好友体力",
+					"enabled": true
+				},
+				{
+					"name": "💰月卡领取",
+					"enabled": true
+				},
+				{
+					"name": "🛍️商城日常领取",
+					"enabled": true
+				},
+				{
+					"name": "🥬据点收菜",
+					"enabled": true
+				},
+				{
+					"name": "⚡️体力药消耗",
+					"enabled": false,
+					"option": {
+						"体力药消耗模式": "只用有期限的"
+					}
+				},
+				{
+					"name": "⚔️战斗物资金钱时代",
+					"enabled": false,
+					"option": {
+						"选择战斗物资次数": "追击至体力耗尽"
+					}
+				},
+				{
+					"name": "⚔️战斗物资经验书",
+					"enabled": true,
+					"option": {
+						"选择战斗物资次数": "追击至体力耗尽"
+					}
+				},
+				{
+					"name": "⚔️战斗物资码头生意",
+					"enabled": false,
+					"option": {
+						"选择战斗物资次数": "追击至体力耗尽"
+					}
+				},
+				{
+					"name": "⚔️战斗物资家族遗迹",
+					"enabled": false,
+					"option": {
+						"选择战斗物资次数": "追击至体力耗尽"
+					}
+				},
+				{
+					"name": "⚔️战斗物资欲望酒会",
+					"enabled": false,
+					"option": {
+						"选择战斗物资次数": "追击至体力耗尽"
+					}
+				},
+				{
+					"name": "🌃巡夜简报",
+					"enabled": true
+				},
+				{
+					"name": "🕵️秘密派遣",
+					"enabled": true
+				},
+				{
+					"name": "💞主页面互动",
+					"enabled": true
+				},
+				{
+					"name": "🎬纪行领取",
+					"enabled": true
+				},
+				{
+					"name": "📅日常收尾",
+					"enabled": true
+				},
+				{
+					"name": "💤夜幕之下关闭",
+					"enabled": false
+				}
+			]
+		}
+	]
+}

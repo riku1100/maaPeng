@@ -1,0 +1,365 @@
+{
+    "$__mpe_config_exhaust_energy": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1784629307571,
+            "isModifiedExternally": false,
+            "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\fight\\exhaust_energy.json",
+            "savedViewport": {
+                "x": 180,
+                "y": 177,
+                "zoom": 0.75
+            },
+            "filename": "exhaust_energy",
+            "version": "v1.7.4"
+        }
+    },
+    "$__mpe_external_返回上一级页面_exhaust_energy": {
+        "$__mpe_code": {
+            "position": {
+                "x": 1052,
+                "y": 796
+            }
+        }
+    },
+    "体力药_使用20": {
+        "max_hit": 30,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    256,
+                    452,
+                    206,
+                    63
+                ],
+                "template": [
+                    "使用体力药.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1200,
+        "focus": {
+            "Node.Action.Succeeded": "使用体力药 +20"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 252,
+                "y": 12
+            }
+        }
+    },
+    "体力药_使用50": {
+        "max_hit": 30,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    539,
+                    451,
+                    205,
+                    62
+                ],
+                "template": [
+                    "使用体力药.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1200,
+        "focus": {
+            "Node.Action.Succeeded": "使用体力药 +50"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 492,
+                "y": 12
+            }
+        }
+    },
+    "体力药_关闭页面": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    522,
+                    645,
+                    228,
+                    63
+                ],
+                "expected": [
+                    "点击空白处关闭",
+                    "空白处关闭",
+                    "点击空白"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1000,
+        "focus": "体力药消耗完成，关闭页面",
+        "$__mpe_code": {
+            "position": {
+                "x": 1692,
+                "y": 386
+            }
+        }
+    },
+    "体力药_有期限20": {
+        "max_hit": 30,
+        "recognition": {
+            "type": "And",
+            "param": {
+                "all_of": [
+                    {
+                        "recognition": {
+                            "type": "TemplateMatch",
+                            "param": {
+                                "roi": [
+                                    261,
+                                    452,
+                                    203,
+                                    60
+                                ],
+                                "template": [
+                                    "使用体力药.png"
+                                ]
+                            }
+                        }
+                    },
+                    {
+                        "recognition": {
+                            "param": {
+                                "expected": [
+                                    "使用"
+                                ],
+                                "roi": [
+                                    280,
+                                    462,
+                                    160,
+                                    45
+                                ]
+                            },
+                            "type": "OCR"
+                        }
+                    }
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    354,
+                    477,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1200,
+        "focus": {
+            "Node.Action.Succeeded": "使用有期限体力药 +20"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 1692,
+                "y": 728
+            }
+        }
+    },
+    "体力药_有期限50": {
+        "max_hit": 30,
+        "recognition": {
+            "type": "And",
+            "param": {
+                "all_of": [
+                    {
+                        "recognition": {
+                            "type": "ColorMatch",
+                            "param": {
+                                "roi": [
+                                    511,
+                                    243,
+                                    53,
+                                    27
+                                ],
+                                "lower": [
+                                    [
+                                        192,
+                                        51,
+                                        51
+                                    ]
+                                ],
+                                "upper": [
+                                    [
+                                        192,
+                                        51,
+                                        51
+                                    ]
+                                ]
+                            }
+                        }
+                    },
+                    {
+                        "recognition": {
+                            "type": "TemplateMatch",
+                            "param": {
+                                "roi": [
+                                    536,
+                                    445,
+                                    210,
+                                    70
+                                ],
+                                "template": [
+                                    "使用体力药.png"
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    632,
+                    483,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1200,
+        "focus": {
+            "Node.Action.Succeeded": "使用有期限体力药 +50"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 1692,
+                "y": 1102
+            }
+        }
+    },
+    "消耗体力药准备": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    708,
+                    9,
+                    181,
+                    63
+                ],
+                "template": [
+                    "体力药.png"
+                ],
+                "green_mask": true,
+                "threshold": [
+                    0.9
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    120,
+                    3,
+                    0,
+                    0
+                ]
+            }
+        },
+        "next": [
+            "确认在体力药页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1052,
+                "y": 367
+            }
+        }
+    },
+    "确认在体力药页面": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    299,
+                    205,
+                    123,
+                    55
+                ],
+                "expected": [
+                    "激情"
+                ]
+            }
+        },
+        "next": [
+            "[JumpBack]体力药_有期限20",
+            "[JumpBack]体力药_有期限50",
+            "体力药_关闭页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1372,
+                "y": 417
+            }
+        }
+    },
+    "进入消耗体力药": {
+        "focus": {
+            "Node.PipelineNode.Failed": "未能进入体力药页面，请检查画面"
+        },
+        "next": [
+            "消耗体力药准备",
+            "[JumpBack]返回上一级页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 732,
+                "y": 469
+            }
+        }
+    },
+    "体力药_使用100": {
+        "enabled": false,
+        "max_hit": 0,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    818,
+                    451,
+                    203,
+                    63
+                ],
+                "template": [
+                    "购买体力药.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1200,
+        "focus": {
+            "Node.Action.Succeeded": "消耗金条购买并使用体力药 +100"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": -124,
+                "y": 63
+            }
+        }
+    }
+}

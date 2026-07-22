@@ -1,0 +1,230 @@
+{
+    "$__mpe_config_weekly_end": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1784617934116,
+            "isModifiedExternally": false,
+            "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\weekly\\weekly_end.json",
+            "savedViewport": {
+                "x": -454,
+                "y": 287,
+                "zoom": 0.65
+            },
+            "filename": "weekly_end",
+            "version": "v1.7.4"
+        }
+    },
+    "周常收尾一键领取": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    950,
+                    600,
+                    260,
+                    65
+                ],
+                "template": [
+                    "日常任务领取.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "focus": {
+            "Node.Action.Succeeded": "周常奖励领取"
+        },
+        "next": [
+            "周常收尾弹窗"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 990,
+                "y": 72
+            }
+        }
+    },
+    "周常收尾周常tab": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    960,
+                    50,
+                    170,
+                    50
+                ],
+                "expected": [
+                    "周常任务"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1200,
+        "next": [
+            "周常收尾一键领取",
+            "周常收尾是否领取完",
+            "周常收尾完成返回"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 652,
+                "y": 298
+            }
+        }
+    },
+    "周常收尾完成返回": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    65,
+                    45,
+                    1,
+                    1
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 1932,
+                "y": 374
+            }
+        }
+    },
+    "周常收尾弹窗": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    520,
+                    115,
+                    250,
+                    70
+                ],
+                "expected": [
+                    "获得物品"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "repeat_delay": 300,
+        "next": [
+            "周常收尾是否领取完",
+            "周常收尾完成返回"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1313,
+                "y": -28
+            }
+        }
+    },
+    "周常收尾点击任务": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    24,
+                    104,
+                    179,
+                    506
+                ],
+                "expected": [
+                    "任务"
+                ]
+            }
+        },
+        "pre_delay": 500,
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1500,
+        "next": [
+            "周常收尾周常tab"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 292
+            }
+        }
+    },
+    "进入周常收尾": {
+        "focus": {
+            "Node.PipelineNode.Failed": "未能进入计划任务页，周常收尾中断"
+        },
+        "next": [
+            "周常收尾点击任务",
+            "[JumpBack]点击计划",
+            "[JumpBack]返回上一级页面",
+            "[JumpBack]导航回主页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 94
+            }
+        }
+    },
+    "周常收尾是否领取完": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    235,
+                    328,
+                    250,
+                    67
+                ],
+                "expected": [
+                    "已领取全部奖励"
+                ]
+            }
+        },
+        "focus": {
+            "Node.Recognition.Succeeded": "周常任务已全部完成",
+            "Node.Recognition.Failed": "周常任务尚未完成！请检查任务"
+        },
+        "next": [
+            "周常收尾完成返回"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1563,
+                "y": 384
+            }
+        }
+    },
+    "$__mpe_external_点击计划_weekly_end": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 12
+            }
+        }
+    },
+    "$__mpe_external_返回上一级页面_weekly_end": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 669
+            }
+        }
+    },
+    "$__mpe_external_导航回主页面_weekly_end": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 152
+            }
+        }
+    }
+}

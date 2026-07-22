@@ -1,0 +1,37 @@
+{
+	"task": [
+		{
+			"name": "🛒商城周常领取",
+			"entry": "进入商城周常领取",
+			"default_check": false,
+			"option": ["是否购买兑换周常"],
+			"description": "领取每周免费礼包（礼包-周期好礼），并可选购买兑换商店周常：特供商店契约之刃、家族柜台契约之刃、便宜档作战报告与启明币（各买满每周限购）"
+		}
+	],
+	"option": {
+		"是否购买兑换周常": {
+			"type": "switch",
+			"description": "用特供凭据买契约之刃x2；用家族砖买契约之刃x1、作战报告x10、启明币x10（均为每周限购的便宜档）",
+			"cases": [
+				{
+					"name": "Yes",
+					"pipeline_override": {}
+				},
+				{
+					"name": "No",
+					"pipeline_override": {
+						"商城每周礼包点击": {
+							"next": ["null"]
+						},
+						"商城每周礼包": {
+							"on_error": ["null"]
+						},
+						"每周礼包领取": {
+							"on_error": ["null"]
+						}
+					}
+				}
+			]
+		}
+	}
+}

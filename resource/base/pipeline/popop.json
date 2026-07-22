@@ -1,0 +1,66 @@
+{
+    "$__mpe_config_popop": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1784696493424,
+            "isModifiedExternally": false,
+            "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\popop.json",
+            "savedViewport": {
+                "x": 325,
+                "y": 77,
+                "zoom": 1.5
+            },
+            "filename": "popop",
+            "version": "v1.7.4"
+        }
+    },
+    "退出点击（上限）popop": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    635,
+                    675,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 3,
+        "repeat_delay": 200,
+        "$__mpe_code": {
+            "position": {
+                "x": 252,
+                "y": 92
+            }
+        }
+    },
+    "退出获得奖励popop": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "获得奖励"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    628,
+                    697,
+                    1,
+                    1
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 92
+            }
+        }
+    }
+}

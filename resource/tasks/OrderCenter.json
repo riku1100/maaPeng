@@ -1,0 +1,104 @@
+{
+	"task": [
+		{
+			"name": "🥬据点收菜",
+			"entry": "进入据点",
+			"default_check": true,
+			"option": ["是否交付据点订单", "是否交付普通订单"]
+		}
+	],
+	"option": {
+		"是否交付据点订单": {
+			"type": "switch",
+			"cases": [
+				{
+					"name": "否",
+					"pipeline_override": {
+						"据点收取完成": {
+							"next": ["stop"]
+						}
+					}
+				},
+				{
+					"name": "是",
+					"pipeline_override": {
+						"据点收取完成": {
+							"next": ["据点订单前置"]
+						}
+					}
+				}
+			]
+		},
+		"是否交付普通订单": {
+			"type": "switch",
+			"cases": [
+				{
+					"name": "否",
+					"pipeline_override": {
+						"普通订单": {
+							"enabled": false
+						}
+					}
+				},
+				{
+					"name": "是",
+					"pipeline_override": {},
+					"option": ["榨干指定店铺"]
+				}
+			]
+		},
+		"榨干指定店铺": {
+			"type": "select",
+			"default_case": "不榨",
+			"cases": [
+				{
+					"name": "不榨",
+					"pipeline_override": {
+						"刷新指定店铺": {
+							"enabled": false
+						}
+					}
+				},
+				{
+					"name": "甜品屋",
+					"pipeline_override": {
+						"刷新指定店铺": {
+							"action": {
+								"type": "Click",
+								"param": {
+									"target": [531, 255, 1, 1]
+								}
+							}
+						}
+					}
+				},
+				{
+					"name": "餐厅",
+					"pipeline_override": {
+						"刷新指定店铺": {
+							"action": {
+								"type": "Click",
+								"param": {
+									"target": [773, 255, 1, 1]
+								}
+							}
+						}
+					}
+				},
+				{
+					"name": "武器加工厂",
+					"pipeline_override": {
+						"刷新指定店铺": {
+							"action": {
+								"type": "Click",
+								"param": {
+									"target": [1015, 255, 1, 1]
+								}
+							}
+						}
+					}
+				}
+			]
+		}
+	}
+}

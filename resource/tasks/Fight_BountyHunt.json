@@ -1,0 +1,276 @@
+{
+	"task": [
+		{
+			"name": "⚔️战斗物资金钱时代",
+			"entry": "进入战斗物资_金钱时代",
+			"default_check": true,
+			"option": ["选择战斗物资次数"],
+			"description": "追击至体力耗尽，或自定义扫荡次数。"
+		},
+		{
+			"name": "⚔️战斗物资经验书",
+			"entry": "进入战斗物资_经验书",
+			"default_check": true,
+			"option": ["选择战斗物资次数"],
+			"description": "追击至体力耗尽，或自定义扫荡次数。"
+		},
+		{
+			"name": "⚔️战斗物资码头生意",
+			"entry": "进入战斗物资_码头生意",
+			"default_check": false,
+			"option": ["选择码头生意关卡", "选择战斗物资次数"],
+			"description": "追击至体力耗尽，或自定义扫荡次数。<br>追击红蓝结晶"
+		},
+		{
+			"name": "⚔️战斗物资家族遗迹",
+			"entry": "进入战斗物资_家族遗迹",
+			"default_check": false,
+			"option": ["选择家族遗迹关卡", "选择战斗物资次数"],
+			"description": "追击至体力耗尽，或自定义扫荡次数。<br>追击黄绿结晶"
+		},
+		{
+			"name": "⚔️战斗物资欲望酒会",
+			"entry": "进入战斗物资_欲望酒会",
+			"default_check": false,
+			"option": ["选择战斗物资次数"],
+			"description": "追击至体力耗尽，或自定义扫荡次数。"
+		}
+	],
+	"option": {
+		"选择家族遗迹关卡": {
+			"type": "select",
+			"label": "选择家族遗迹关卡",
+			"default_case": "地牢血痕",
+			"cases": [
+				{
+					"name": "地牢血痕",
+					"pipeline_override": {
+						"追踪家族遗迹准备2": {
+							"recognition": {
+								"type": "OCR",
+								"param": {
+									"expected": ["地牢血痕"],
+									"roi": [777, 26, 424, 608]
+								}
+							}
+						}
+					}
+				},
+				{
+					"name": "密室残垣",
+					"pipeline_override": {
+						"追踪家族遗迹准备2": {
+							"recognition": {
+								"type": "OCR",
+								"param": {
+									"expected": ["密室残垣"],
+									"roi": [777, 26, 424, 608]
+								}
+							}
+						}
+					}
+				},
+				{
+					"name": "市井焦土",
+					"pipeline_override": {
+						"追踪家族遗迹准备2": {
+							"recognition": {
+								"type": "OCR",
+								"param": {
+									"expected": ["市井焦土"],
+									"roi": [777, 26, 424, 608]
+								}
+							}
+						}
+					}
+				},
+				{
+					"name": "古堡回声",
+					"pipeline_override": {
+						"追踪家族遗迹准备2": {
+							"recognition": {
+								"type": "OCR",
+								"param": {
+									"expected": ["古堡回声"],
+									"roi": [777, 26, 424, 608]
+								}
+							}
+						}
+					}
+				}
+			]
+		},
+		"选择码头生意关卡": {
+			"type": "select",
+			"label": "选择码头生意关卡",
+			"default_case": "码头进击",
+			"cases": [
+				{
+					"name": "码头进击",
+					"pipeline_override": {
+						"追踪码头生意准备2": {
+							"recognition": {
+								"type": "OCR",
+								"param": {
+									"expected": ["码头进击"],
+									"roi": [803, 49, 422, 570]
+								}
+							}
+						}
+					}
+				},
+				{
+					"name": "车场突围",
+					"pipeline_override": {
+						"追踪码头生意准备2": {
+							"recognition": {
+								"type": "OCR",
+								"param": {
+									"expected": ["车场突围"],
+									"roi": [803, 49, 422, 570]
+								}
+							}
+						}
+					}
+				},
+				{
+					"name": "园区增援",
+					"pipeline_override": {
+						"追踪码头生意准备2": {
+							"recognition": {
+								"type": "OCR",
+								"param": {
+									"expected": ["园区增援"],
+									"roi": [803, 49, 422, 570]
+								}
+							}
+						}
+					}
+				},
+				{
+					"name": "站台攻歼",
+					"pipeline_override": {
+						"追踪码头生意准备2": {
+							"recognition": {
+								"type": "OCR",
+								"param": {
+									"expected": ["站台攻歼"],
+									"roi": [803, 49, 422, 570]
+								}
+							}
+						}
+					}
+				}
+			]
+		},
+		"选择战斗物资次数": {
+			"type": "select",
+			"label": "扫荡设置",
+			"default_case": "追击至体力耗尽",
+			"cases": [
+				{
+					"name": "指定次数",
+					"option": ["扫荡次数输入"],
+					"pipeline_override": {
+						"选择战斗物资关卡": {
+							"next": ["扫荡_打开弹窗"]
+						},
+						"扫荡_完成": {
+							"next": ["扫荡_指定次数完成"]
+						}
+					}
+				},
+				{
+					"name": "追击至体力耗尽",
+					"pipeline_override": {
+						"选择战斗物资关卡": {
+							"next": ["扫荡_打开弹窗_耗尽"]
+						},
+						"扫荡_完成": {
+							"next": ["体力耗尽不再继续", "扫荡_打开弹窗_耗尽"]
+						}
+					}
+				}
+			]
+		},
+		"扫荡次数输入": {
+			"type": "select",
+			"label": "扫荡次数",
+			"default_case": "5次",
+			"cases": [
+				{
+					"name": "1次",
+					"pipeline_override": {
+						"扫荡_点加号": {
+							"repeat": 1
+						}
+					}
+				},
+				{
+					"name": "2次",
+					"pipeline_override": {
+						"扫荡_点加号": {
+							"repeat": 2
+						}
+					}
+				},
+				{
+					"name": "3次",
+					"pipeline_override": {
+						"扫荡_点加号": {
+							"repeat": 3
+						}
+					}
+				},
+				{
+					"name": "4次",
+					"pipeline_override": {
+						"扫荡_点加号": {
+							"repeat": 4
+						}
+					}
+				},
+				{
+					"name": "5次",
+					"pipeline_override": {
+						"扫荡_点加号": {
+							"repeat": 5
+						}
+					}
+				},
+				{
+					"name": "6次",
+					"pipeline_override": {
+						"扫荡_点加号": {
+							"repeat": 6
+						}
+					}
+				},
+				{
+					"name": "7次",
+					"pipeline_override": {
+						"扫荡_点加号": {
+							"repeat": 7
+						}
+					}
+				},
+				{
+					"name": "8次",
+					"pipeline_override": {
+						"扫荡_点加号": {
+							"repeat": 8
+						}
+					}
+				},
+				{
+					"name": "9次",
+					"pipeline_override": {
+						"扫荡_点加号": {
+							"repeat": 9
+						}
+					}
+				}
+			]
+		}
+	}
+}

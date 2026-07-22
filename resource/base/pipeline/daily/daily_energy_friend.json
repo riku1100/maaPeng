@@ -1,0 +1,157 @@
+{
+    "$__mpe_config_daily_energy_friend": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1781100093816,
+            "isModifiedExternally": false,
+            "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\daily\\daily_energy_friend.json",
+            "savedViewport": {
+                "x": -270,
+                "y": 225,
+                "zoom": 0.43
+            },
+            "filename": "daily_energy_friend",
+            "version": "v1.6.1"
+        }
+    },
+    "好友体力领取": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    965,
+                    592,
+                    303,
+                    95
+                ],
+                "template": [
+                    "energy/好友体力领取.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "timeout": 3000,
+        "focus": "好友体力领取完成",
+        "next": [
+            "好友领取_点击"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 929,
+                "y": 104
+            }
+        }
+    },
+    "好友领取_点击": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    641,
+                    605,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "next": [
+            "stop"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1292,
+                "y": 139
+            }
+        }
+    },
+    "点击好友": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    84,
+                    57,
+                    410,
+                    59
+                ],
+                "template": [
+                    "energy/进入好友体力.png"
+                ],
+                "green_mask": false,
+                "threshold": [
+                    0.7
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "timeout": 15000,
+        "next": [
+            "好友体力领取"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 652,
+                "y": 91
+            }
+        }
+    },
+    "进入领好友体力": {
+        "next": [
+            "领好友体力准备",
+            "[JumpBack]导航回主页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 147
+            }
+        }
+    },
+    "领好友体力准备": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    1034,
+                    607,
+                    103,
+                    78
+                ],
+                "expected": [
+                    "业务"
+                ]
+            }
+        },
+        "next": [
+            "点击好友"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 152
+            }
+        }
+    },
+    "$__mpe_external_stop_daily_energy_friend": {
+        "$__mpe_code": {
+            "position": {
+                "x": 1612,
+                "y": 226
+            }
+        }
+    },
+    "$__mpe_external_导航回主页面_daily_energy_friend": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 12
+            }
+        }
+    }
+}

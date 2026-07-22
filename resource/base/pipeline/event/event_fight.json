@@ -1,0 +1,187 @@
+{
+    "$__mpe_config_event_fight": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1784034563582,
+            "isModifiedExternally": false,
+            "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\event\\event_fight.json",
+            "savedViewport": {
+                "x": 51,
+                "y": -1249,
+                "zoom": 0.92
+            },
+            "filename": "event_fight",
+            "version": "v1.7.3"
+        }
+    },
+    "活动关卡列表滑到最左": {
+        "max_hit": 2,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    21,
+                    564,
+                    225,
+                    108
+                ],
+                "template": [
+                    "event/梦想导购.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    200,
+                    350
+                ],
+                "end": [
+                    [
+                        820,
+                        350
+                    ]
+                ],
+                "end_hold": [
+                    300
+                ],
+                "duration": [
+                    600
+                ]
+            }
+        },
+        "repeat": 10,
+        "repeat_delay": 200,
+        "post_delay": 1000,
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 1467
+            }
+        }
+    },
+    "进入活动关卡": {
+        "next": [
+            "追踪活动关卡准备",
+            "[JumpBack]点击活动",
+            "[JumpBack]进入活动关卡页面",
+            "[JumpBack]活动关卡列表滑到最左",
+            "[JumpBack]返回上一级页面",
+            "[JumpBack]导航回主页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 971
+            }
+        }
+    },
+    "进入活动关卡页面": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    148,
+                    334,
+                    645,
+                    356
+                ],
+                "template": [
+                    "event/失乐园下-页面.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1117,
+                    169,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 323,
+                "y": 757
+            }
+        }
+    },
+    "追踪活动关卡准备": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    821,
+                    69,
+                    226,
+                    81
+                ],
+                "expected": [
+                    "失乐园挑战"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "选择活动关卡"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 1210
+            }
+        }
+    },
+    "选择活动关卡": {
+        "timeout": 1000,
+        "next": [
+            "扫荡_打开弹窗_耗尽"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 652,
+                "y": 1199
+            }
+        }
+    },
+    "$__mpe_external_点击活动_event_fight": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 512
+            }
+        }
+    },
+    "$__mpe_external_返回上一级页面_event_fight": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 1070
+            }
+        }
+    },
+    "$__mpe_external_导航回主页面_event_fight": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 652
+            }
+        }
+    },
+    "$__mpe_external_扫荡_打开弹窗_耗尽_event_fight": {
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 1269
+            }
+        }
+    }
+}

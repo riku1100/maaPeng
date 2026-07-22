@@ -1,0 +1,349 @@
+{
+    "$__mpe_config_weekly_share": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1784648593040,
+            "isModifiedExternally": false,
+            "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\weekly\\weekly_share.json",
+            "savedViewport": {
+                "x": -844,
+                "y": 76,
+                "zoom": 0.57
+            },
+            "filename": "weekly_shopping",
+            "version": "v1.7.4"
+        }
+    },
+    "分享_主页点契约": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    1000,
+                    510,
+                    120,
+                    50
+                ],
+                "expected": [
+                    "契约"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2500,
+        "next": [
+            "分享_选择卡池"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 307
+            }
+        }
+    },
+    "分享_契约一次": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    620,
+                    615,
+                    270,
+                    60
+                ],
+                "expected": [
+                    "契约一次"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 3000,
+        "timeout": 30000,
+        "focus": {
+            "Node.Action.Succeeded": {
+                "content": "已消耗 1 次契约抽卡，准备分享",
+                "display": [
+                    "log",
+                    "toast"
+                ]
+            }
+        },
+        "next": [
+            "[JumpBack]分享_跳过动画",
+            "分享_点击分享"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 249
+            }
+        }
+    },
+    "分享_完成": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    0,
+                    510,
+                    166,
+                    105
+                ],
+                "template": [
+                    "主页.png"
+                ]
+            }
+        },
+        "focus": {
+            "Node.Recognition.Succeeded": "周常分享完成"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 2892,
+                "y": 361
+            }
+        }
+    },
+    "分享_点击分享": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    1050,
+                    593,
+                    223,
+                    98
+                ],
+                "template": [
+                    "分享.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "timeout": 15000,
+        "next": [
+            "分享_点击微信"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1292,
+                "y": 354
+            }
+        }
+    },
+    "分享_点击微信": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    716,
+                    605,
+                    497,
+                    84
+                ],
+                "template": [
+                    "分享微信.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 4000,
+        "timeout": 15000,
+        "next": [
+            "分享_退出微信"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1612,
+                "y": 354
+            }
+        }
+    },
+    "分享_跳过动画": {
+        "max_hit": 2,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    1180,
+                    30,
+                    99,
+                    100
+                ],
+                "template": [
+                    "跳过.png"
+                ],
+                "green_mask": true
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 1292,
+                "y": 12
+            }
+        }
+    },
+    "分享_返回主页": {
+        "next": [
+            "分享_完成",
+            "[JumpBack]返回上一级页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2572,
+                "y": 431
+            }
+        }
+    },
+    "分享_退出微信": {
+        "max_hit": 5,
+        "pre_delay": 1500,
+        "action": {
+            "type": "ClickKey",
+            "param": {
+                "key": [
+                    4
+                ]
+            }
+        },
+        "post_delay": 2000,
+        "next": [
+            "分享_领取弹窗",
+            "分享_退出微信"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1932,
+                "y": 345
+            }
+        }
+    },
+    "分享_选择卡池": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    40,
+                    100,
+                    230,
+                    440
+                ],
+                "expected": [
+                    "夜色的呼唤"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "分享_契约一次"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 652,
+                "y": 307
+            }
+        }
+    },
+    "分享_领取弹窗": {
+        "max_hit": 3,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    520,
+                    115,
+                    250,
+                    70
+                ],
+                "expected": [
+                    "获得物品",
+                    "获得"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "repeat_delay": 800,
+        "post_delay": 1500,
+        "focus": {
+            "Node.Action.Succeeded": {
+                "content": "已领取周常分享奖励",
+                "display": [
+                    "log",
+                    "toast"
+                ]
+            }
+        },
+        "next": [
+            "分享_返回主页"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2252,
+                "y": 306
+            }
+        }
+    },
+    "进入周常分享": {
+        "focus": {
+            "Node.Action.Starting": {
+                "content": "⚠️ 周常分享必须消耗 1 次契约（抽卡）才能进入分享页面！\n\n点击确认后将自动：抽卡一次 → 跳过动画 → 分享到微信 → 返回领取分享奖励。\n\n不想消耗抽卡资源请立即停止任务！",
+                "display": "modal"
+            },
+            "Node.PipelineNode.Failed": {
+                "content": "周常分享流程中断，请检查画面（可能卡在分享/微信步骤，初版按钮位置待校准）",
+                "display": [
+                    "log",
+                    "notification"
+                ]
+            }
+        },
+        "next": [
+            "分享_主页点契约",
+            "[JumpBack]返回上一级页面",
+            "[JumpBack]导航回主页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 314
+            }
+        }
+    },
+    "$__mpe_external_返回上一级页面_weekly_share": {
+        "$__mpe_code": {
+            "position": {
+                "x": 2892,
+                "y": 669
+            }
+        }
+    },
+    "$__mpe_external_导航回主页面_weekly_share": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 167
+            }
+        }
+    }
+}

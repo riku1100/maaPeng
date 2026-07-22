@@ -1,0 +1,357 @@
+{
+    "$__mpe_config_switch_account": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1783005996527,
+            "isModifiedExternally": false,
+            "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\switch_account.json",
+            "savedViewport": {
+                "x": -1193,
+                "y": 43,
+                "zoom": 0.65
+            },
+            "filename": "daily_star_detection",
+            "version": "v1.7.2"
+        }
+    },
+    "$__mpe_external_导航回主页面_switch_account": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 12
+            }
+        }
+    },
+    "$__mpe_external_直接进入游戏_switch_account": {
+        "$__mpe_code": {
+            "position": {
+                "x": 2892,
+                "y": 241
+            }
+        }
+    },
+    "主页面切换账号": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    1027,
+                    605,
+                    118,
+                    98
+                ],
+                "expected": [
+                    "业务"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    55,
+                    34,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "点击设置"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 152
+            }
+        }
+    },
+    "切换账号公告确认": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    78,
+                    81,
+                    193,
+                    76
+                ],
+                "template": [
+                    "游戏公告.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1169,
+                    123,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "直接进入游戏"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2572,
+                "y": 137
+            }
+        }
+    },
+    "切换账号启动": {
+        "enabled": false,
+        "max_hit": 1,
+        "focus": "已进入主页面，切换指定账号",
+        "next": [
+            "主页面切换账号"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 700
+            }
+        }
+    },
+    "向下找找账号": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    900,
+                    253,
+                    107,
+                    71
+                ],
+                "template": [
+                    "找找账号标志.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    598,
+                    452
+                ],
+                "end": [
+                    [
+                        646,
+                        327
+                    ]
+                ],
+                "end_hold": 500,
+                "duration": 1000
+            }
+        },
+        "post_delay": 1500,
+        "$__mpe_code": {
+            "position": {
+                "x": 1932,
+                "y": 511
+            }
+        }
+    },
+    "点击设置": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    0,
+                    551,
+                    80,
+                    73
+                ],
+                "template": [
+                    "设置.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    38,
+                    583,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "点击退出账号"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 652,
+                "y": 126
+            }
+        }
+    },
+    "点击账号登录": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    515,
+                    349,
+                    314,
+                    70
+                ],
+                "template": [
+                    "账号登录.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1000,
+        "next": [
+            "切换账号公告确认",
+            "直接进入游戏"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2252,
+                "y": 117
+            }
+        }
+    },
+    "点击退出账号": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    1013,
+                    608,
+                    224,
+                    76
+                ],
+                "template": [
+                    "退出账号.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "确认退出账号"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 150
+            }
+        }
+    },
+    "确认退出账号": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    525,
+                    462,
+                    489,
+                    73
+                ],
+                "template": [
+                    "确定退出账号.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "确认退出账号",
+            "账号登录切换"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1292,
+                "y": 115
+            }
+        }
+    },
+    "账号登录切换": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    883,
+                    269,
+                    140,
+                    86
+                ],
+                "template": [
+                    "账号登录切换.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "选择登录账号",
+            "[JumpBack]向下找找账号"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1612,
+                "y": 183
+            }
+        }
+    },
+    "进入主页面切换账号": {
+        "next": [
+            "主页面切换账号",
+            "[JumpBack]导航回主页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 162
+            }
+        }
+    },
+    "选择登录账号": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    271,
+                    248,
+                    118,
+                    257
+                ],
+                "expected": [
+                    "67"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1000,
+        "timeout": 10000,
+        "next": [
+            "点击账号登录"
+        ],
+        "on_error": [
+            "选择登录账号"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1932,
+                "y": 110
+            }
+        }
+    }
+}

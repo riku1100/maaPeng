@@ -1,0 +1,11 @@
+{
+	"task": [
+		{
+			"name": "🎬纪行领取",
+			"entry": "进入纪行领取",
+			"default_check": false,
+			"description": "主界面上方摄像机图标进入纪行（奥默塔影业），一键领取每日任务与每周任务奖励<br><span style=\"color:red\">初版适配，请先单独运行观察</span>"
+		}
+	],
+	"option": {}
+}

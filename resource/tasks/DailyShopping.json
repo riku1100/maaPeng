@@ -1,0 +1,40 @@
+{
+	"task": [
+		{
+			"name": "🛍️商城日常领取",
+			"entry": "进入商城日常领取",
+			"default_check": true
+		},
+		{
+			"name": "💰月卡领取",
+			"entry": "进入月卡领取",
+			"default_check": false,
+			"option": ["是否使用10红砖"],
+			"description": "领取每日月卡（百货贵宾）奖励<br>【是否使用10红砖】开启后，会额外花 10 红砖购买左侧【典藏秘礼】（每日1/1）<br><span style=\"color:red\">红砖为付费货币，默认关闭，确认要消耗再开启</span>"
+		}
+	],
+	"option": {
+		"是否使用10红砖": {
+			"type": "switch",
+			"description": "花10红砖购买典藏秘礼（每日限购1次）。红砖是付费货币，谨慎开启",
+			"cases": [
+				{
+					"name": "No",
+					"pipeline_override": {
+						"月卡_点典藏秘礼": {
+							"enabled": false
+						}
+					}
+				},
+				{
+					"name": "Yes",
+					"pipeline_override": {
+						"月卡_点典藏秘礼": {
+							"enabled": true
+						}
+					}
+				}
+			]
+		}
+	}
+}

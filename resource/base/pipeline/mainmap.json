@@ -1,0 +1,68 @@
+{
+    "$__mpe_config_mainmap": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1784622534468,
+            "isModifiedExternally": false,
+            "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\mainmap.json",
+            "savedViewport": {
+                "x": -175,
+                "y": -1428,
+                "zoom": 0.65
+            },
+            "filename": "mainmap",
+            "version": "v1.7.4"
+        }
+    },
+    "$__mpe_external_退出获得奖励popop_mainmap": {
+        "$__mpe_code": {
+            "position": {
+                "x": 1842,
+                "y": 3812
+            }
+        }
+    },
+    "导航回主页面": {
+        "next": [
+            "已在主页面",
+            "[JumpBack]返回上一级页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 66
+            }
+        }
+    },
+    "已在主页面": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    27,
+                    515,
+                    66,
+                    65
+                ],
+                "template": [
+                    "主页.png"
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 12
+            }
+        }
+    },
+    "$__mpe_external_返回上一级页面_mainmap": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 307
+            }
+        }
+    }
+}

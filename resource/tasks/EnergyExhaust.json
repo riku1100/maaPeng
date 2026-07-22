@@ -1,0 +1,172 @@
+{
+	"task": [
+		{
+			"name": "⚡️体力药消耗",
+			"entry": "进入消耗体力药",
+			"default_check": false,
+			"option": ["体力药消耗模式"],
+			"description": "主界面点击激情条+号进入体力药页面，按设置的数量使用体力药<br>【只用有期限的】只消耗带红色剩余天数标的体力药（+100档没有有期限的，故无此档）<br>【不限期限】+20/+50按数量使用；<span style=\"color:red\">+100档是消耗金条购买后立即使用（每日限购5次），请谨慎设置数量</span><br><span style=\"color:red\">数量填 0 表示不使用该档</span>"
+		}
+	],
+	"option": {
+		"体力药消耗模式": {
+			"type": "select",
+			"default_case": "只用有期限的",
+			"cases": [
+				{
+					"name": "只用有期限的",
+					"description": "只消耗左上角带红色剩余天数标的体力药",
+					"option": ["选择消耗数量（有期限）"],
+					"pipeline_override": {
+						"确认在体力药页面": {
+							"next": [
+								"[JumpBack]体力药_有期限20",
+								"[JumpBack]体力药_有期限50",
+								"体力药_关闭页面"
+							]
+						}
+					}
+				},
+				{
+					"name": "不限期限",
+					"description": "+20/+50按数量使用持有的体力药；+100档为金条购买后立即使用",
+					"option": ["选择消耗数量", "选择+100购买数量"],
+					"pipeline_override": {
+						"确认在体力药页面": {
+							"next": [
+								"[JumpBack]体力药_使用20",
+								"[JumpBack]体力药_使用50",
+								"[JumpBack]体力药_使用100",
+								"体力药_关闭页面"
+							]
+						}
+					}
+				}
+			]
+		},
+		"选择消耗数量（有期限）": {
+			"type": "input",
+			"inputs": [
+				{
+					"name": "有期限20数量",
+					"label": "+20 使用数量",
+					"description": "最多使用几个有期限的+20体力药，填0表示不使用",
+					"default": "0",
+					"pipeline_type": "int",
+					"verify": "^[0-9]{1,2}$",
+					"pattern_msg": "请填 0~99 的数字"
+				},
+				{
+					"name": "有期限50数量",
+					"label": "+50 使用数量",
+					"description": "最多使用几个有期限的+50体力药，填0表示不使用",
+					"default": "0",
+					"pipeline_type": "int",
+					"verify": "^[0-9]{1,2}$",
+					"pattern_msg": "请填 0~99 的数字"
+				}
+			],
+			"pipeline_override": {
+				"体力药_有期限20": {
+					"max_hit": "{有期限20数量}"
+				},
+				"体力药_有期限50": {
+					"max_hit": "{有期限50数量}"
+				}
+			}
+		},
+		"选择消耗数量": {
+			"type": "input",
+			"inputs": [
+				{
+					"name": "使用20数量",
+					"label": "+20 使用数量",
+					"description": "最多使用几个+20体力药，填0表示不使用",
+					"default": "0",
+					"pipeline_type": "int",
+					"verify": "^[0-9]{1,2}$",
+					"pattern_msg": "请填 0~99 的数字"
+				},
+				{
+					"name": "使用50数量",
+					"label": "+50 使用数量",
+					"description": "最多使用几个+50体力药，填0表示不使用",
+					"default": "0",
+					"pipeline_type": "int",
+					"verify": "^[0-9]{1,2}$",
+					"pattern_msg": "请填 0~99 的数字"
+				}
+			],
+			"pipeline_override": {
+				"体力药_使用20": {
+					"max_hit": "{使用20数量}"
+				},
+				"体力药_使用50": {
+					"max_hit": "{使用50数量}"
+				}
+			}
+		},
+		"选择+100购买数量": {
+			"type": "select",
+			"label": "+100 购买使用数量",
+			"default_case": "0个（不购买）",
+			"description": "消耗金条购买+100体力药并立即使用，每日限购5次，谨慎选择",
+			"cases": [
+				{
+					"name": "0个（不购买）",
+					"pipeline_override": {
+						"体力药_使用100": {
+							"enabled": false,
+							"max_hit": 0
+						}
+					}
+				},
+				{
+					"name": "1个",
+					"pipeline_override": {
+						"体力药_使用100": {
+							"enabled": true,
+							"max_hit": 1
+						}
+					}
+				},
+				{
+					"name": "2个",
+					"pipeline_override": {
+						"体力药_使用100": {
+							"enabled": true,
+							"max_hit": 2
+						}
+					}
+				},
+				{
+					"name": "3个",
+					"pipeline_override": {
+						"体力药_使用100": {
+							"enabled": true,
+							"max_hit": 3
+						}
+					}
+				},
+				{
+					"name": "4个",
+					"pipeline_override": {
+						"体力药_使用100": {
+							"enabled": true,
+							"max_hit": 4
+						}
+					}
+				},
+				{
+					"name": "5个",
+					"pipeline_override": {
+						"体力药_使用100": {
+							"enabled": true,
+							"max_hit": 5
+						}
+					}
+				}
+			]
+		}
+	}
+}

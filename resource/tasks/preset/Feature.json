@@ -1,0 +1,34 @@
+{
+	"preset": [
+		{
+			"name": "特色功能",
+			"description": "夜幕之下特色功能合集",
+			"task": [
+				{
+					"name": "✈️夜幕之下启动",
+					"enabled": true
+				},
+				{
+					"name": "♻主页面切换账号",
+					"enabled": false
+				},
+				{
+					"name": "🕵️秘密派遣"
+				},
+				{
+					"name": "📨自动读密讯"
+				},
+				{
+					"name": "🎁使用兑换码"
+				},
+				{
+					"name": "✉️邮箱领取"
+				},
+				{
+					"name": "💤夜幕之下关闭",
+					"enabled": false
+				}
+			]
+		}
+	]
+}

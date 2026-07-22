@@ -1,0 +1,177 @@
+{
+    "$__mpe_config_CDKey": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1784623040169,
+            "isModifiedExternally": false,
+            "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\feature\\CDKey.json",
+            "savedViewport": {
+                "x": -1128,
+                "y": 75,
+                "zoom": 0.66
+            },
+            "filename": "CDKey",
+            "version": "v1.7.4"
+        }
+    },
+    "兑换码_主页面启动": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    870,
+                    595,
+                    406,
+                    97
+                ],
+                "expected": [
+                    "业务"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    61,
+                    38,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "兑换码_点击兑换码"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 152
+            }
+        }
+    },
+    "兑换码_点击兑换": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    781,
+                    454,
+                    249,
+                    84
+                ],
+                "template": [
+                    "兑换码确认.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 3,
+        "repeat_delay": 200,
+        "focus": {
+            "Node.Action.Succeeded": "兑换码使用成功!"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 2252,
+                "y": 110
+            }
+        }
+    },
+    "兑换码_点击兑换码": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    0,
+                    463,
+                    109,
+                    244
+                ],
+                "template": [
+                    "兑换码.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "点击兑换码框"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 652,
+                "y": 152
+            }
+        }
+    },
+    "点击兑换码框": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    270,
+                    315,
+                    733,
+                    86
+                ],
+                "expected": [
+                    "兑换码"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "输入兑换码"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1612,
+                "y": 122
+            }
+        }
+    },
+    "输入兑换码": {
+        "action": {
+            "type": "InputText",
+            "param": {
+                "input_text": "xxx"
+            }
+        },
+        "next": [
+            "兑换码_点击兑换"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1932,
+                "y": 171
+            }
+        }
+    },
+    "进入兑换码兑换": {
+        "next": [
+            "兑换码_主页面启动",
+            "[JumpBack]导航回主页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 148
+            }
+        }
+    },
+    "$__mpe_external_导航回主页面_CDKey": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 12
+            }
+        }
+    }
+}

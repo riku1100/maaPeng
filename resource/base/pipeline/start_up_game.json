@@ -1,0 +1,298 @@
+{
+    "$__mpe_config_start_up_game": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1783005996522,
+            "isModifiedExternally": false,
+            "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\start_up_game.json",
+            "savedViewport": {
+                "x": 243,
+                "y": 178,
+                "zoom": 0.57
+            },
+            "filename": "daily_star_detection",
+            "version": "v1.7.2"
+        }
+    },
+    "$__mpe_external_stop_start_up_game": {
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 955
+            }
+        }
+    },
+    "$__mpe_external_切换账号启动_start_up_game": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 36
+            }
+        }
+    },
+    "$__mpe_external_断线重连popop_start_up_game": {
+        "$__mpe_code": {
+            "position": {
+                "x": 1081,
+                "y": 1822
+            }
+        }
+    },
+    "$__mpe_external_网络连接失败popop_start_up_game": {
+        "$__mpe_code": {
+            "position": {
+                "x": 1087,
+                "y": 1943
+            }
+        }
+    },
+    "sub_关闭公告": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    78,
+                    81,
+                    193,
+                    76
+                ],
+                "template": [
+                    "游戏公告.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1169,
+                    123,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "$__mpe_code": {
+            "position": {
+                "x": 671,
+                "y": 589
+            }
+        }
+    },
+    "sub_关闭游戏": {
+        "action": {
+            "type": "StopApp",
+            "param": {
+                "package": "com.bmystu.peng.gw"
+            }
+        },
+        "next": [
+            "stop"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 652,
+                "y": 190
+            }
+        }
+    },
+    "sub_启动游戏": {
+        "enabled": true,
+        "max_hit": 2,
+        "action": {
+            "type": "StartApp",
+            "param": {
+                "package": "com.bmystu.peng.gw"
+            }
+        },
+        "next": [
+            "启动再等等"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 679,
+                "y": 1475
+            }
+        }
+    },
+    "sub_客户端更新": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    441,
+                    328,
+                    559,
+                    213
+                ],
+                "template": [
+                    "确定退出账号.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1000,
+        "$__mpe_code": {
+            "position": {
+                "x": 679,
+                "y": 1764
+            }
+        }
+    },
+    "sub_点击账号登录": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    242,
+                    715,
+                    227,
+                    83
+                ],
+                "template": [
+                    "账号登录.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1000,
+        "$__mpe_code": {
+            "position": {
+                "x": 639,
+                "y": 888
+            }
+        }
+    },
+    "sub_返回": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    65,
+                    45,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "$__mpe_code": {
+            "position": {
+                "x": 681,
+                "y": 2079
+            }
+        }
+    },
+    "sub_进入游戏": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    531,
+                    472,
+                    214,
+                    89
+                ],
+                "expected": [
+                    "夜行启程",
+                    "夜行",
+                    "启程"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 100,
+        "post_delay": 1000,
+        "$__mpe_code": {
+            "position": {
+                "x": 652,
+                "y": 1178
+            }
+        }
+    },
+    "关闭游戏": {
+        "focus": "关闭游戏",
+        "next": [
+            "[JumpBack]sub_关闭游戏"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 176
+            }
+        }
+    },
+    "启动再等等": {
+        "post_delay": 5000,
+        "$__mpe_code": {
+            "position": {
+                "x": 956,
+                "y": 1525
+            }
+        }
+    },
+    "启动游戏版本": {
+        "next": [
+            "直接进入游戏"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 12
+            }
+        }
+    },
+    "是否主页面": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    1027,
+                    605,
+                    118,
+                    98
+                ],
+                "expected": [
+                    "业务"
+                ]
+            }
+        },
+        "next": [
+            "切换账号启动",
+            "stop"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 650,
+                "y": 354
+            }
+        }
+    },
+    "直接进入游戏": {
+        "enabled": true,
+        "focus": "直接进入游戏",
+        "next": [
+            "是否主页面",
+            "[JumpBack]sub_关闭公告",
+            "[JumpBack]sub_点击账号登录",
+            "[JumpBack]sub_进入游戏",
+            "[JumpBack]sub_启动游戏",
+            "[JumpBack]sub_客户端更新",
+            "[JumpBack]sub_返回"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 1492
+            }
+        }
+    }
+}

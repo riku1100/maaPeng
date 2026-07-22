@@ -1,0 +1,252 @@
+{
+    "$__mpe_config_phone_message": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1784645752327,
+            "isModifiedExternally": false,
+            "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\feature\\phone_message.json",
+            "savedViewport": {
+                "x": -415,
+                "y": -246,
+                "zoom": 1
+            },
+            "filename": "weekly_share",
+            "version": "v1.7.4"
+        }
+    },
+    "密讯_完成返回": {
+        "focus": {
+            "Node.Action.Succeeded": "密讯已全部读完"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 822
+            }
+        }
+    },
+    "密讯_点击密讯": {
+        "max_hit": 60,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    443,
+                    349,
+                    351,
+                    217
+                ],
+                "expected": [
+                    "密讯"
+                ]
+            }
+        },
+        "pre_delay": 500,
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "密讯_页面确认"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 683
+            }
+        }
+    },
+    "密讯_点击对话": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    810,
+                    619,
+                    1,
+                    1
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 1292,
+                "y": 101
+            }
+        }
+    },
+    "密讯_第一条有红点": {
+        "max_hit": 60,
+        "recognition": {
+            "type": "ColorMatch",
+            "param": {
+                "roi": [
+                    370,
+                    205,
+                    55,
+                    50
+                ],
+                "lower": [
+                    [
+                        234,
+                        18,
+                        12
+                    ]
+                ],
+                "upper": [
+                    [
+                        255,
+                        80,
+                        80
+                    ]
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    218,
+                    259,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1500,
+        "focus": {
+            "Node.Action.Succeeded": "打开第一条未读密讯"
+        },
+        "next": [
+            "密讯_话题结束",
+            "[JumpBack]密讯_点击对话"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 278
+            }
+        }
+    },
+    "密讯_话题结束": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    600,
+                    540,
+                    420,
+                    140
+                ],
+                "expected": [
+                    "话题结束"
+                ]
+            }
+        },
+        "focus": {
+            "Node.Recognition.Succeeded": "读完1条密讯"
+        },
+        "next": [
+            "密讯_返回列表"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1292,
+                "y": 443
+            }
+        }
+    },
+    "密讯_返回列表": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    49,
+                    39,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1500,
+        "next": [
+            "进入读密讯"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1612,
+                "y": 12
+            }
+        }
+    },
+    "密讯_页面确认": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    35,
+                    164,
+                    355,
+                    55
+                ],
+                "expected": [
+                    "点击输入",
+                    "查找的名字",
+                    "查找"
+                ]
+            }
+        },
+        "next": [
+            "密讯_第一条有红点",
+            "密讯_完成返回"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 652,
+                "y": 788
+            }
+        }
+    },
+    "进入读密讯": {
+        "focus": {
+            "Node.PipelineNode.Failed": "未能进入密讯页面，读密讯中断"
+        },
+        "next": [
+            "密讯_点击密讯",
+            "[JumpBack]点击业务",
+            "[JumpBack]返回上一级页面",
+            "[JumpBack]导航回主页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 717
+            }
+        }
+    },
+    "$__mpe_external_返回上一级页面_phone_message": {
+        "$__mpe_code": {
+            "position": {
+                "x": 340,
+                "y": 1105
+            }
+        }
+    },
+    "$__mpe_external_点击业务_phone_message": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 543
+            }
+        }
+    },
+    "$__mpe_external_导航回主页面_phone_message": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 403
+            }
+        }
+    }
+}

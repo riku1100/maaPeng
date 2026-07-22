@@ -1,0 +1,83 @@
+{
+	"task": [
+		{
+			"name": "🗓️周常收尾",
+			"entry": "进入周常收尾",
+			"default_check": false,
+			"description": "计划-任务-周常任务 一键领取奖励<br><span style=\"color:red\">任务完成后,请自行检查是否领取完毕</span>"
+		},
+		{
+			"name": "🔗周常分享（消耗1次抽卡！）",
+			"entry": "进入周常分享",
+			"default_check": false,
+			"option": ["选择分享抽卡卡池"],
+			"description": "<span style=\"color:red\">⚠️必须消耗1次契约（抽卡）才能进入分享页面！启动时会弹窗确认</span><br>流程：主页进契约→选卡池→契约一次→跳过动画→分享到微信→返回领奖励<br><span style=\"color:orange\">需要在模拟器安装微信（下好就行不用登录）</span>"
+		}
+	],
+	"option": {
+		"选择分享抽卡卡池": {
+			"type": "select",
+			"label": "分享用哪个卡池",
+			"default_case": "夜色的呼唤",
+			"description": "选择消耗1次契约的卡池，活动卡池更新后此处会随版本更新",
+			"cases": [
+				{
+					"name": "夜色的呼唤",
+					"pipeline_override": {
+						"分享_选择卡池": {
+							"recognition": {
+								"type": "OCR",
+								"param": {
+									"roi": [40, 100, 230, 440],
+									"expected": ["夜色的呼唤"]
+								}
+							}
+						}
+					}
+				},
+				{
+					"name": "被观看的自我（活动）",
+					"pipeline_override": {
+						"分享_选择卡池": {
+							"recognition": {
+								"type": "OCR",
+								"param": {
+									"roi": [40, 100, 230, 440],
+									"expected": ["被观看的自我"]
+								}
+							}
+						}
+					}
+				},
+				{
+					"name": "雷雨间伫立",
+					"pipeline_override": {
+						"分享_选择卡池": {
+							"recognition": {
+								"type": "OCR",
+								"param": {
+									"roi": [40, 100, 230, 440],
+									"expected": ["雷雨间伫立"]
+								}
+							}
+						}
+					}
+				},
+				{
+					"name": "铁律的独裁者",
+					"pipeline_override": {
+						"分享_选择卡池": {
+							"recognition": {
+								"type": "OCR",
+								"param": {
+									"roi": [40, 100, 230, 440],
+									"expected": ["铁律的独裁者"]
+								}
+							}
+						}
+					}
+				}
+			]
+		}
+	}
+}

@@ -1,0 +1,522 @@
+{
+    "$__mpe_config_weekly_shopping": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1784696176663,
+            "isModifiedExternally": false,
+            "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\weekly\\weekly_shopping.json",
+            "savedViewport": {
+                "x": -1258,
+                "y": 204,
+                "zoom": 0.44
+            },
+            "filename": "popop",
+            "version": "v1.7.4"
+        }
+    },
+    "$__mpe_external_null_weekly_shopping": {
+        "$__mpe_code": {
+            "position": {
+                "x": 4918,
+                "y": 108
+            }
+        }
+    },
+    "$__mpe_external_导航回主页面_weekly_shopping": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 72
+            }
+        }
+    },
+    "$__mpe_external_点击商城_weekly_shopping": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 697
+            }
+        }
+    },
+    "$__mpe_external_返回上一级页面_weekly_shopping": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 557
+            }
+        }
+    },
+    "$__mpe_external_退出点击（上限）popop_weekly_shopping": {
+        "$__mpe_code": {
+            "position": {
+                "x": 1932,
+                "y": 34
+            }
+        }
+    },
+    "兑换_进入家族柜台": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    265,
+                    71,
+                    977,
+                    55
+                ],
+                "expected": [
+                    "家族"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "timeout": 8000,
+        "next": [
+            "家族_契约之刃"
+        ],
+        "on_error": [
+            "null"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3852,
+                "y": 222
+            }
+        }
+    },
+    "兑换_进入特供商店": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    265,
+                    71,
+                    977,
+                    55
+                ],
+                "expected": [
+                    "特供商店"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "timeout": 8000,
+        "next": [
+            "特供_契约之刃"
+        ],
+        "on_error": [
+            "兑换_进入家族柜台"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2572,
+                "y": 184
+            }
+        }
+    },
+    "周常_点击兑换": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    53,
+                    192,
+                    125,
+                    362
+                ],
+                "expected": [
+                    "兑换",
+                    "兑",
+                    "换"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "timeout": 6000,
+        "next": [
+            "已在兑换页面"
+        ],
+        "on_error": [
+            "周常_点击兑换"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1932,
+                "y": 184
+            }
+        }
+    },
+    "周常_点击周期好礼": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    299,
+                    55,
+                    854,
+                    77
+                ],
+                "expected": [
+                    "周期好礼",
+                    "周期"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1500,
+        "next": [
+            "商城每周礼包"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 652,
+                "y": 212
+            }
+        }
+    },
+    "周常_点击礼包": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    21,
+                    181,
+                    189,
+                    385
+                ],
+                "expected": [
+                    "礼包"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1500,
+        "next": [
+            "周常_点击周期好礼"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 212
+            }
+        }
+    },
+    "商城_获得物品弹窗": {
+        "max_hit": 10,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    467,
+                    56,
+                    333,
+                    154
+                ],
+                "expected": [
+                    "获得物品"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1000,
+        "$__mpe_code": {
+            "position": {
+                "x": 4812,
+                "y": 328
+            }
+        }
+    },
+    "商城每周礼包": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    293,
+                    153,
+                    220,
+                    439
+                ],
+                "template": [
+                    "shopping/weekly/商城每周免费礼包.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "timeout": 5000,
+        "next": [
+            "每周礼包领取"
+        ],
+        "on_error": [
+            "周常_点击兑换"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 174
+            }
+        }
+    },
+    "商城每周礼包点击": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    652,
+                    668
+                ]
+            }
+        },
+        "repeat": 2,
+        "next": [
+            "周常_点击兑换",
+            "[JumpBack]退出点击（上限）popop"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1612,
+                "y": 12
+            }
+        }
+    },
+    "家族_契约之刃": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    255,
+                    121,
+                    969,
+                    592
+                ],
+                "template": [
+                    "契约之刃.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "timeout": 5000,
+        "next": [
+            "家族刃_确认购买"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4172,
+                "y": 256
+            }
+        }
+    },
+    "家族刃_确认购买": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    490,
+                    459,
+                    744,
+                    243
+                ],
+                "template": [
+                    "shopping/商店购买.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1200,
+        "timeout": 5000,
+        "focus": "家族柜台_契约之刃购买完成",
+        "next": [
+            "[JumpBack]商城_获得物品弹窗",
+            "null"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4492,
+                "y": 224
+            }
+        }
+    },
+    "已在兑换页面": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    265,
+                    71,
+                    977,
+                    55
+                ],
+                "expected": [
+                    "柜台"
+                ]
+            }
+        },
+        "timeout": 6000,
+        "next": [
+            "兑换_进入特供商店"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2252,
+                "y": 197
+            }
+        }
+    },
+    "每周礼包领取": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    650,
+                    475,
+                    310,
+                    100
+                ],
+                "template": [
+                    "shopping/商城免费点击.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1000,
+        "timeout": 5000,
+        "focus": "成功领取每周礼包",
+        "next": [
+            "商城每周礼包点击"
+        ],
+        "on_error": [
+            "周常_点击兑换"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1292,
+                "y": 13
+            }
+        }
+    },
+    "特供_契约之刃": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    260,
+                    116,
+                    937,
+                    594
+                ],
+                "template": [
+                    "契约之刃.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "timeout": 5000,
+        "next": [
+            "特供刃_数量拉满"
+        ],
+        "on_error": [
+            "兑换_进入家族柜台"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2892,
+                "y": 291
+            }
+        }
+    },
+    "特供刃_数量拉满": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "fight/加号.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 500,
+        "timeout": 5000,
+        "next": [
+            "特供刃_确认购买"
+        ],
+        "on_error": [
+            "特供刃_确认购买"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3212,
+                "y": 350
+            }
+        }
+    },
+    "特供刃_确认购买": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "shopping/商店购买.png"
+                ],
+                "threshold": [
+                    0.8
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1200,
+        "timeout": 5000,
+        "focus": "特供商店_契约之刃购买完成",
+        "next": [
+            "[JumpBack]商城_获得物品弹窗",
+            "兑换_进入家族柜台"
+        ],
+        "on_error": [
+            "兑换_进入家族柜台"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3532,
+                "y": 320
+            }
+        }
+    },
+    "进入商城周常领取": {
+        "next": [
+            "周常_点击礼包",
+            "[JumpBack]点击商城",
+            "[JumpBack]返回上一级页面",
+            "[JumpBack]导航回主页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 280
+            }
+        }
+    }
+}

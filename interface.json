@@ -1,0 +1,61 @@
+{
+  "interface_version": 2,
+  "name": "MaaPeng",
+  "github": "https://github.com/riku1100/maaPeng",
+  "title": "MaaPeng | 夜幕之下助手 v0.1.0",
+  "version": "v0.1.0",
+  "icon": ".\\resource\\base\\image\\logo.ico",
+  "contact": "小红书：小陆（66C02CA5）<br>B站：space.bilibili.com/2879402",
+  "mirrorchyan_rid": "MaaPeng",
+  "mirrorchyan_multiplatform": true,
+  "controller": [
+    {
+      "name": "ADB模拟器",
+      "type": "Adb",
+      "display_short_side": 720
+    },
+    {
+      "name": "PlayCover",
+      "type": "PlayCover"
+    }
+  ],
+  "resource": [
+    {
+      "name": "官服",
+      "path": [
+        "./resource/base"
+      ],
+      "controller": [
+        "ADB模拟器",
+        "PlayCover"
+      ]
+    }
+  ],
+  "import": [
+    "resource/tasks/preset/All.json",
+    "resource/tasks/preset/Daily.json",
+    "resource/tasks/preset/Weekly.json",
+    "resource/tasks/preset/Feature.json",
+    "resource/tasks/preset/Event.json",
+    "resource/tasks/StartUp.json",
+    "resource/tasks/Energy.json",
+    "resource/tasks/DailyShopping.json",
+    "resource/tasks/OrderCenter.json",
+    "resource/tasks/DailyTask.json",
+    "resource/tasks/EnergyExhaust.json",
+    "resource/tasks/Fight_BountyHunt.json",
+    "resource/tasks/WeeklyShopping.json",
+    "resource/tasks/SinGamble.json",
+    "resource/tasks/Journal.json",
+    "resource/tasks/WeeklyTask.json",
+    "resource/tasks/Phone_Message.json",
+    "resource/tasks/Secret_Dispatch.json",
+    "resource/tasks/NightBrief.json",
+    "resource/tasks/FeatureTask.json",
+    "resource/tasks/EventTask.json",
+    "resource/tasks/ClosePeng.json"
+  ],
+  "task": [],
+  "option": {},
+  "preset": []
+}

@@ -1,0 +1,243 @@
+{
+    "$__mpe_config_daily_shopping": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1784099910729,
+            "isModifiedExternally": false,
+            "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\daily\\daily_shopping.json",
+            "savedViewport": {
+                "x": -243,
+                "y": 91,
+                "zoom": 0.76
+            },
+            "filename": "daily_shopping",
+            "version": "v1.7.3"
+        }
+    },
+    "$__mpe_external_导航回主页面_daily_shopping": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 418
+            }
+        }
+    },
+    "$__mpe_external_点击商城_daily_shopping": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 903
+            }
+        }
+    },
+    "$__mpe_external_返回上一级页面_daily_shopping": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 1043
+            }
+        }
+    },
+    "$__mpe_external_退出点击（上限）popop_daily_shopping": {
+        "$__mpe_code": {
+            "position": {
+                "x": 1612,
+                "y": 535
+            }
+        }
+    },
+    "商城每日点击": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    790,
+                    510,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "是否商城页面",
+            "[JumpBack]退出点击（上限）popop"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1292,
+                "y": 436
+            }
+        }
+    },
+    "日常_商城向下滑": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    295,
+                    72,
+                    982,
+                    54
+                ],
+                "expected": [
+                    "当期特供"
+                ]
+            }
+        },
+        "pre_delay": 1000,
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 3,
+        "repeat_delay": 1000,
+        "post_delay": 1000,
+        "timeout": 5000,
+        "next": [
+            "每日礼包领取"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 652,
+                "y": 494
+            }
+        }
+    },
+    "日常_点击契约特供": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    295,
+                    72,
+                    982,
+                    54
+                ],
+                "expected": [
+                    "契约特供"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1500,
+        "next": [
+            "每日礼包领取"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 652,
+                "y": 117
+            }
+        }
+    },
+    "日常_点击礼包": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    49,
+                    189,
+                    131,
+                    265
+                ],
+                "expected": [
+                    "礼包"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1000,
+        "next": [
+            "日常_商城向下滑"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 558
+            }
+        }
+    },
+    "是否商城页面": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    15,
+                    599,
+                    208,
+                    88
+                ],
+                "template": [
+                    "shopping/是否商城页面.png"
+                ],
+                "threshold": [
+                    0.45
+                ]
+            }
+        },
+        "timeout": 5000,
+        "next": [
+            "日常_点击契约特供"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1612,
+                "y": 96
+            }
+        }
+    },
+    "每日礼包领取": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    263,
+                    132,
+                    1011,
+                    532
+                ],
+                "template": [
+                    "shopping/daily/商城每日免费礼包.png"
+                ],
+                "threshold": [
+                    0.45
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1000,
+        "focus": {
+            "Node.Recognition.Succeeded": "成功领取每日礼包"
+        },
+        "next": [
+            "商城每日点击"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 437
+            }
+        }
+    },
+    "进入商城日常领取": {
+        "next": [
+            "日常_点击礼包",
+            "[JumpBack]点击商城",
+            "[JumpBack]返回上一级页面",
+            "[JumpBack]导航回主页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 626
+            }
+        }
+    }
+}

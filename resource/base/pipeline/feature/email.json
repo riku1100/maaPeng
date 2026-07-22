@@ -1,0 +1,95 @@
+{
+    "$__mpe_config_email": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1784623101620,
+            "isModifiedExternally": false,
+            "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\feature\\email.json",
+            "savedViewport": {
+                "x": -258,
+                "y": 91,
+                "zoom": 0.86
+            },
+            "filename": "email",
+            "version": "v1.7.4"
+        }
+    },
+    "点击邮箱": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    120,
+                    88,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "邮箱_全部领取"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 170
+            }
+        }
+    },
+    "进入邮箱领取": {
+        "next": [
+            "点击邮箱",
+            "[JumpBack]导航回主页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 12
+            }
+        }
+    },
+    "邮箱_全部领取": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    50,
+                    83,
+                    113,
+                    55
+                ],
+                "expected": [
+                    "收件箱"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    95,
+                    645,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 7,
+        "repeat_delay": 200,
+        "$__mpe_code": {
+            "position": {
+                "x": 652,
+                "y": 204
+            }
+        }
+    },
+    "$__mpe_external_导航回主页面_email": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 30
+            }
+        }
+    }
+}

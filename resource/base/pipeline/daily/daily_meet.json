@@ -1,0 +1,85 @@
+{
+    "$__mpe_config_daily_meet": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1781122435985,
+            "isModifiedExternally": false,
+            "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\daily\\daily_meet.json",
+            "savedViewport": {
+                "x": 143,
+                "y": 107,
+                "zoom": 0.65
+            },
+            "filename": "daily_meet",
+            "version": "v1.6.1"
+        }
+    },
+    "主页面互动准备": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    1035,
+                    602,
+                    86,
+                    80
+                ],
+                "expected": [
+                    "业务"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    650,
+                    373,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 10,
+        "repeat_delay": 500,
+        "post_delay": 5000,
+        "next": [
+            "stop"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 176
+            }
+        }
+    },
+    "进入主页面互动": {
+        "next": [
+            "主页面互动准备",
+            "[JumpBack]导航回主页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 12
+            }
+        }
+    },
+    "$__mpe_external_stop_daily_meet": {
+        "$__mpe_code": {
+            "position": {
+                "x": 652,
+                "y": 327
+            }
+        }
+    },
+    "$__mpe_external_导航回主页面_daily_meet": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 36
+            }
+        }
+    }
+}

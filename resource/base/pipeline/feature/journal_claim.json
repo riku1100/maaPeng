@@ -1,0 +1,431 @@
+{
+    "$__mpe_config_journal_claim": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1784646640164,
+            "isModifiedExternally": false,
+            "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\feature\\journal_claim.json",
+            "savedViewport": {
+                "x": -883,
+                "y": 139,
+                "zoom": 0.46
+            },
+            "filename": "journal_claim",
+            "version": "v1.7.4"
+        }
+    },
+    "纪行奖励tab": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    9,
+                    121,
+                    120,
+                    322
+                ],
+                "expected": [
+                    "奖励"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1200,
+        "next": [
+            "纪行奖励一键领取",
+            "纪行完成返回"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2892,
+                "y": 250
+            }
+        }
+    },
+    "纪行奖励一键领取": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    595,
+                    630,
+                    250,
+                    70
+                ],
+                "template": [
+                    "task/纪行一键领取.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1500,
+        "focus": {
+            "Node.Action.Succeeded": "纪行每周任务一键领取"
+        },
+        "next": [
+            "纪行奖励弹窗",
+            "纪行完成返回"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3212,
+                "y": 356
+            }
+        }
+    },
+    "纪行奖励弹窗": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    488,
+                    87,
+                    285,
+                    403
+                ],
+                "expected": [
+                    "获得奖励"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    642,
+                    661,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 300,
+        "next": [
+            "纪行奖励弹窗",
+            "纪行完成返回"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3532,
+                "y": 430
+            }
+        }
+    },
+    "纪行主页进入": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    0,
+                    516,
+                    212,
+                    83
+                ],
+                "template": [
+                    "主页.png"
+                ],
+                "green_mask": false
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    362,
+                    89,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "纪行点击任务"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 537
+            }
+        }
+    },
+    "纪行完成返回": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    65,
+                    45,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1500,
+        "focus": "纪行领取完成",
+        "$__mpe_code": {
+            "position": {
+                "x": 3852,
+                "y": 294
+            }
+        }
+    },
+    "纪行每周tab": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    425,
+                    215,
+                    130,
+                    55
+                ],
+                "expected": [
+                    "每周任务"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1200,
+        "next": [
+            "纪行每周一键领取",
+            "纪行奖励tab"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1932,
+                "y": 274
+            }
+        }
+    },
+    "纪行每周一键领取": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    595,
+                    630,
+                    250,
+                    70
+                ],
+                "template": [
+                    "task/纪行一键领取.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "focus": {
+            "Node.Action.Succeeded": "纪行每周任务领取"
+        },
+        "next": [
+            "纪行每周弹窗",
+            "纪行奖励tab"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2252,
+                "y": 164
+            }
+        }
+    },
+    "纪行每周弹窗": {
+        "max_hit": 6,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    520,
+                    115,
+                    250,
+                    70
+                ],
+                "expected": [
+                    "获得物品"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "repeat_delay": 800,
+        "post_delay": 1200,
+        "next": [
+            "纪行每周弹窗",
+            "纪行奖励tab"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2572,
+                "y": 22
+            }
+        }
+    },
+    "纪行每日tab": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    190,
+                    215,
+                    130,
+                    55
+                ],
+                "expected": [
+                    "每日任务"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1200,
+        "next": [
+            "纪行每日一键领取",
+            "纪行每周tab"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 298
+            }
+        }
+    },
+    "纪行每日一键领取": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    595,
+                    630,
+                    250,
+                    70
+                ],
+                "template": [
+                    "task/纪行一键领取.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "focus": {
+            "Node.Action.Succeeded": "纪行每日任务领取"
+        },
+        "next": [
+            "纪行每日弹窗",
+            "纪行每周tab"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1292,
+                "y": 188
+            }
+        }
+    },
+    "纪行每日弹窗": {
+        "max_hit": 6,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    520,
+                    115,
+                    250,
+                    70
+                ],
+                "expected": [
+                    "获得物品"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "repeat_delay": 800,
+        "post_delay": 1200,
+        "next": [
+            "纪行每日弹窗",
+            "纪行每周tab"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1612,
+                "y": 46
+            }
+        }
+    },
+    "纪行点击任务": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    119,
+                    155,
+                    78,
+                    52
+                ],
+                "expected": [
+                    "拍摄进度"
+                ]
+            }
+        },
+        "pre_delay": 500,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    77,
+                    273,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1500,
+        "next": [
+            "纪行每日tab"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 652,
+                "y": 276
+            }
+        }
+    },
+    "进入纪行领取": {
+        "focus": {
+            "Node.PipelineNode.Failed": "未能进入纪行页面，请检查主界面摄像机图标"
+        },
+        "next": [
+            "纪行点击任务",
+            "纪行主页进入",
+            "[JumpBack]导航回主页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 331
+            }
+        }
+    },
+    "$__mpe_external_导航回主页面_journal_claim": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 397
+            }
+        }
+    }
+}

@@ -1,0 +1,603 @@
+{
+    "$__mpe_config_bounty_hunt": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1783998553378,
+            "isModifiedExternally": false,
+            "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\fight\\bounty_hunt.json",
+            "savedViewport": {
+                "x": 341,
+                "y": 18,
+                "zoom": 1.5
+            },
+            "filename": "bounty_hunt",
+            "version": "v1.7.3"
+        }
+    },
+    "$__mpe_external_导航回主页面_bounty_hunt": {
+        "$__mpe_code": {
+            "position": {
+                "x": 482,
+                "y": 949
+            }
+        }
+    },
+    "$__mpe_external_滑动回关卡列表最左_bounty_hunt": {
+        "$__mpe_code": {
+            "position": {
+                "x": 482,
+                "y": 809
+            }
+        }
+    },
+    "$__mpe_external_滑动找关卡_bounty_hunt": {
+        "$__mpe_code": {
+            "position": {
+                "x": 482,
+                "y": 1089
+            }
+        }
+    },
+    "$__mpe_external_点击作战_bounty_hunt": {
+        "$__mpe_code": {
+            "position": {
+                "x": 482,
+                "y": 529
+            }
+        }
+    },
+    "$__mpe_external_点击战斗物资_bounty_hunt": {
+        "$__mpe_code": {
+            "position": {
+                "x": 482,
+                "y": 389
+            }
+        }
+    },
+    "$__mpe_external_返回上一级页面_bounty_hunt": {
+        "$__mpe_code": {
+            "position": {
+                "x": 482,
+                "y": 669
+            }
+        }
+    },
+    "体力耗尽不再继续": {
+        "recognition": {
+            "type": "ColorMatch",
+            "param": {
+                "roi": [
+                    1055,
+                    626,
+                    199,
+                    53
+                ],
+                "lower": [
+                    [
+                        180,
+                        180,
+                        179
+                    ]
+                ],
+                "upper": [
+                    [
+                        188,
+                        188,
+                        188
+                    ]
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    152,
+                    38,
+                    1,
+                    1
+                ]
+            }
+        },
+        "timeout": 2000,
+        "focus": "扫荡完成",
+        "$__mpe_code": {
+            "position": {
+                "x": 2722,
+                "y": 803
+            }
+        }
+    },
+    "扫荡_指定次数完成": {
+        "pre_delay": 1000,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    152,
+                    38,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "focus": "扫荡完成",
+        "$__mpe_code": {
+            "position": {
+                "x": 2722,
+                "y": 1043
+            }
+        }
+    },
+    "扫荡_减一回正": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    341,
+                    347,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 500,
+        "next": [
+            "扫荡_确认"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1762,
+                "y": 810
+            }
+        }
+    },
+    "扫荡_完成": {
+        "pre_delay": 1000,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    626,
+                    666,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 7,
+        "repeat_delay": 200,
+        "next": [
+            "体力耗尽不再继续"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2402,
+                "y": 817
+            }
+        }
+    },
+    "扫荡_打开弹窗": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "fight/扫荡.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 800,
+        "next": [
+            "扫荡_点加号"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1122,
+                "y": 794
+            }
+        }
+    },
+    "扫荡_打开弹窗_耗尽": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "fight/扫荡.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 800,
+        "next": [
+            "扫荡_拉满"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1442,
+                "y": 1194
+            }
+        }
+    },
+    "扫荡_拉满": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    784,
+                    255,
+                    252,
+                    185
+                ],
+                "template": [
+                    "fight/箭头.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 500,
+        "next": [
+            "扫荡_确认"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1762,
+                "y": 1171
+            }
+        }
+    },
+    "扫荡_点加号": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    784,
+                    255,
+                    252,
+                    185
+                ],
+                "template": [
+                    "fight/加号.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 1,
+        "repeat_delay": 200,
+        "post_delay": 500,
+        "next": [
+            "扫荡_减一回正"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1442,
+                "y": 739
+            }
+        }
+    },
+    "扫荡_确认": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    863,
+                    497,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 800,
+        "next": [
+            "扫荡_完成"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2082,
+                "y": 849
+            }
+        }
+    },
+    "进入战斗物资_家族遗迹": {
+        "next": [
+            "追踪家族遗迹准备",
+            "[JumpBack]滑动回关卡列表最左",
+            "[JumpBack]滑动找关卡",
+            "[JumpBack]点击战斗物资",
+            "[JumpBack]点击作战",
+            "[JumpBack]返回上一级页面",
+            "[JumpBack]导航回主页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 1303
+            }
+        }
+    },
+    "进入战斗物资_欲望酒会": {
+        "next": [
+            "追踪欲望酒会准备",
+            "[JumpBack]滑动回关卡列表最左",
+            "[JumpBack]滑动找关卡",
+            "[JumpBack]点击战斗物资",
+            "[JumpBack]点击作战",
+            "[JumpBack]返回上一级页面",
+            "[JumpBack]导航回主页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 400
+            }
+        }
+    },
+    "进入战斗物资_码头生意": {
+        "next": [
+            "追踪码头生意准备",
+            "[JumpBack]滑动回关卡列表最左",
+            "[JumpBack]滑动找关卡",
+            "[JumpBack]点击战斗物资",
+            "[JumpBack]点击作战",
+            "[JumpBack]返回上一级页面",
+            "[JumpBack]导航回主页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 1002
+            }
+        }
+    },
+    "进入战斗物资_经验书": {
+        "next": [
+            "追踪经验书准备",
+            "[JumpBack]滑动回关卡列表最左",
+            "[JumpBack]点击战斗物资",
+            "[JumpBack]点击作战",
+            "[JumpBack]返回上一级页面",
+            "[JumpBack]导航回主页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 113
+            }
+        }
+    },
+    "进入战斗物资_金钱时代": {
+        "next": [
+            "追踪金钱时代准备",
+            "[JumpBack]滑动回关卡列表最左",
+            "[JumpBack]滑动找关卡",
+            "[JumpBack]点击战斗物资",
+            "[JumpBack]点击作战",
+            "[JumpBack]返回上一级页面",
+            "[JumpBack]导航回主页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 701
+            }
+        }
+    },
+    "追踪家族遗迹准备": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    550,
+                    300,
+                    220,
+                    220
+                ],
+                "template": [
+                    "fight/bounty_hunt/家族遗迹.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "追踪家族遗迹准备2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 482,
+                "y": 1570
+            }
+        }
+    },
+    "追踪家族遗迹准备2": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    777,
+                    26,
+                    424,
+                    608
+                ],
+                "expected": [
+                    "市井焦土"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "选择战斗物资关卡"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 802,
+                "y": 1596
+            }
+        }
+    },
+    "追踪欲望酒会准备": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    550,
+                    300,
+                    220,
+                    220
+                ],
+                "template": [
+                    "fight/bounty_hunt/欲望酒会.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "选择战斗物资关卡"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 802,
+                "y": 353
+            }
+        }
+    },
+    "追踪码头生意准备": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    550,
+                    300,
+                    220,
+                    220
+                ],
+                "template": [
+                    "fight/bounty_hunt/码头生意.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "追踪码头生意准备2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 482,
+                "y": 1229
+            }
+        }
+    },
+    "追踪码头生意准备2": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    803,
+                    49,
+                    422,
+                    570
+                ],
+                "expected": [
+                    "码头进击"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "选择战斗物资关卡"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 802,
+                "y": 1255
+            }
+        }
+    },
+    "追踪经验书准备": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    550,
+                    300,
+                    220,
+                    220
+                ],
+                "template": [
+                    "fight/bounty_hunt/经验书.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "选择战斗物资关卡"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 802,
+                "y": 12
+            }
+        }
+    },
+    "追踪金钱时代准备": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    550,
+                    300,
+                    220,
+                    220
+                ],
+                "template": [
+                    "fight/bounty_hunt/金钱时代.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "选择战斗物资关卡"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 802,
+                "y": 694
+            }
+        }
+    },
+    "选择战斗物资关卡": {
+        "timeout": 10000,
+        "next": [
+            "扫荡_打开弹窗_耗尽"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1122,
+                "y": 1227
+            }
+        }
+    }
+}
