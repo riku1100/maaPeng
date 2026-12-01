@@ -3,16 +3,17 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1784696493424,
+            "lastSyncTime": 1788311778875,
             "isModifiedExternally": false,
+            "isDeleted": false,
             "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\popop.json",
             "savedViewport": {
-                "x": 325,
-                "y": 77,
+                "x": -247,
+                "y": 147,
                 "zoom": 1.5
             },
             "filename": "popop",
-            "version": "v1.7.4"
+            "version": "v1.9.2"
         }
     },
     "退出点击（上限）popop": {

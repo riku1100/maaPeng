@@ -3,118 +3,24 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1784646640164,
+            "lastSyncTime": 1788311953523,
             "isModifiedExternally": false,
+            "isDeleted": false,
             "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\feature\\journal_claim.json",
             "savedViewport": {
-                "x": -883,
-                "y": 139,
-                "zoom": 0.46
+                "x": -604,
+                "y": -226,
+                "zoom": 0.75
             },
             "filename": "journal_claim",
-            "version": "v1.7.4"
+            "version": "v1.9.2"
         }
     },
-    "纪行奖励tab": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    9,
-                    121,
-                    120,
-                    322
-                ],
-                "expected": [
-                    "奖励"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1200,
-        "next": [
-            "纪行奖励一键领取",
-            "纪行完成返回"
-        ],
+    "$__mpe_external_导航回主页面_journal_claim": {
         "$__mpe_code": {
             "position": {
-                "x": 2892,
-                "y": 250
-            }
-        }
-    },
-    "纪行奖励一键领取": {
-        "max_hit": 1,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    595,
-                    630,
-                    250,
-                    70
-                ],
-                "template": [
-                    "task/纪行一键领取.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1500,
-        "focus": {
-            "Node.Action.Succeeded": "纪行每周任务一键领取"
-        },
-        "next": [
-            "纪行奖励弹窗",
-            "纪行完成返回"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 3212,
-                "y": 356
-            }
-        }
-    },
-    "纪行奖励弹窗": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    488,
-                    87,
-                    285,
-                    403
-                ],
-                "expected": [
-                    "获得奖励"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    642,
-                    661,
-                    1,
-                    1
-                ]
-            }
-        },
-        "repeat": 2,
-        "repeat_delay": 300,
-        "next": [
-            "纪行奖励弹窗",
-            "纪行完成返回"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 3532,
-                "y": 430
+                "x": 332,
+                "y": 201
             }
         }
     },
@@ -151,11 +57,95 @@
         "$__mpe_code": {
             "position": {
                 "x": 332,
-                "y": 537
+                "y": 297
+            }
+        }
+    },
+    "纪行奖励tab": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    9,
+                    121,
+                    120,
+                    322
+                ],
+                "expected": [
+                    "奖励"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "repeat_delay": 500,
+        "post_delay": 1200,
+        "next": [
+            "纪行奖励一键领取",
+            "纪行完成返回",
+            "[JumpBack]纪行弹窗"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2047,
+                "y": -150
+            }
+        }
+    },
+    "纪行奖励一键领取": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    595,
+                    630,
+                    250,
+                    70
+                ],
+                "expected": [
+                    "一键领取",
+                    "键领取",
+                    "领取"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "focus": {
+            "Node.Action.Succeeded": "纪行奖励一键领取"
+        },
+        "next": [
+            "纪行完成返回",
+            "[JumpBack]纪行弹窗"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2471,
+                "y": 159
             }
         }
     },
     "纪行完成返回": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    135,
+                    538,
+                    111,
+                    49
+                ],
+                "expected": [
+                    "银幕特供",
+                    "银幕",
+                    "特供"
+                ]
+            }
+        },
         "action": {
             "type": "Click",
             "param": {
@@ -167,12 +157,34 @@
                 ]
             }
         },
-        "post_delay": 1500,
-        "focus": "纪行领取完成",
+        "focus": {
+            "Node.Action.Succeeded": "✅纪行领取完成"
+        },
         "$__mpe_code": {
             "position": {
-                "x": 3852,
-                "y": 294
+                "x": 2892,
+                "y": 12
+            }
+        }
+    },
+    "纪行弹窗": {
+        "max_hit": 30,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    395,
+                    592,
+                    98,
+                    29
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "$__mpe_code": {
+            "position": {
+                "x": 2312,
+                "y": 561
             }
         }
     },
@@ -197,18 +209,19 @@
         "post_delay": 1200,
         "next": [
             "纪行每周一键领取",
-            "纪行奖励tab"
+            "纪行奖励tab",
+            "[JumpBack]纪行弹窗"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1932,
-                "y": 274
+                "x": 1566,
+                "y": -24
             }
         }
     },
     "纪行每周一键领取": {
         "recognition": {
-            "type": "TemplateMatch",
+            "type": "OCR",
             "param": {
                 "roi": [
                     595,
@@ -216,8 +229,10 @@
                     250,
                     70
                 ],
-                "template": [
-                    "task/纪行一键领取.png"
+                "expected": [
+                    "一键领取",
+                    "键领取",
+                    "领取"
                 ]
             }
         },
@@ -228,46 +243,13 @@
             "Node.Action.Succeeded": "纪行每周任务领取"
         },
         "next": [
-            "纪行每周弹窗",
-            "纪行奖励tab"
+            "纪行奖励tab",
+            "[JumpBack]纪行弹窗"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 2252,
-                "y": 164
-            }
-        }
-    },
-    "纪行每周弹窗": {
-        "max_hit": 6,
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    520,
-                    115,
-                    250,
-                    70
-                ],
-                "expected": [
-                    "获得物品"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "repeat": 2,
-        "repeat_delay": 800,
-        "post_delay": 1200,
-        "next": [
-            "纪行每周弹窗",
-            "纪行奖励tab"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 2572,
-                "y": 22
+                "x": 1747,
+                "y": 563
             }
         }
     },
@@ -297,13 +279,13 @@
         "$__mpe_code": {
             "position": {
                 "x": 972,
-                "y": 298
+                "y": 198
             }
         }
     },
     "纪行每日一键领取": {
         "recognition": {
-            "type": "TemplateMatch",
+            "type": "OCR",
             "param": {
                 "roi": [
                     595,
@@ -311,8 +293,10 @@
                     250,
                     70
                 ],
-                "template": [
-                    "task/纪行一键领取.png"
+                "expected": [
+                    "一键领取",
+                    "键领取",
+                    "领取"
                 ]
             }
         },
@@ -323,46 +307,13 @@
             "Node.Action.Succeeded": "纪行每日任务领取"
         },
         "next": [
-            "纪行每日弹窗",
-            "纪行每周tab"
+            "纪行每周tab",
+            "[JumpBack]纪行弹窗"
         ],
         "$__mpe_code": {
             "position": {
                 "x": 1292,
-                "y": 188
-            }
-        }
-    },
-    "纪行每日弹窗": {
-        "max_hit": 6,
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    520,
-                    115,
-                    250,
-                    70
-                ],
-                "expected": [
-                    "获得物品"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "repeat": 2,
-        "repeat_delay": 800,
-        "post_delay": 1200,
-        "next": [
-            "纪行每日弹窗",
-            "纪行每周tab"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1612,
-                "y": 46
+                "y": 304
             }
         }
     },
@@ -400,7 +351,7 @@
         "$__mpe_code": {
             "position": {
                 "x": 652,
-                "y": 276
+                "y": 176
             }
         }
     },
@@ -416,15 +367,7 @@
         "$__mpe_code": {
             "position": {
                 "x": 12,
-                "y": 331
-            }
-        }
-    },
-    "$__mpe_external_导航回主页面_journal_claim": {
-        "$__mpe_code": {
-            "position": {
-                "x": 332,
-                "y": 397
+                "y": 176
             }
         }
     }

@@ -3,16 +3,17 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1784099910729,
+            "lastSyncTime": 1789370442108,
             "isModifiedExternally": false,
+            "isDeleted": false,
             "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\daily\\daily_shopping.json",
             "savedViewport": {
-                "x": -243,
-                "y": 91,
-                "zoom": 0.76
+                "x": -247,
+                "y": 90,
+                "zoom": 0.49
             },
             "filename": "daily_shopping",
-            "version": "v1.7.3"
+            "version": "v1.10.0"
         }
     },
     "$__mpe_external_导航回主页面_daily_shopping": {
@@ -75,13 +76,15 @@
             "type": "OCR",
             "param": {
                 "roi": [
-                    295,
-                    72,
-                    982,
-                    54
+                    278,
+                    66,
+                    184,
+                    63
                 ],
                 "expected": [
-                    "当期特供"
+                    "超值推荐",
+                    "超值",
+                    "推荐"
                 ]
             }
         },
@@ -174,9 +177,6 @@
                 ],
                 "template": [
                     "shopping/是否商城页面.png"
-                ],
-                "threshold": [
-                    0.45
                 ]
             }
         },
@@ -203,9 +203,6 @@
                 ],
                 "template": [
                     "shopping/daily/商城每日免费礼包.png"
-                ],
-                "threshold": [
-                    0.45
                 ]
             }
         },
@@ -214,7 +211,7 @@
         },
         "post_delay": 1000,
         "focus": {
-            "Node.Recognition.Succeeded": "成功领取每日礼包"
+            "Node.Recognition.Succeeded": "✅商城日常领取：成功领取每日礼包"
         },
         "next": [
             "商城每日点击"

@@ -1,0 +1,373 @@
+{
+    "$__mpe_config_event_boss": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1794795906588,
+            "isModifiedExternally": false,
+            "isDeleted": false,
+            "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\event\\event_boss.json",
+            "savedViewport": {
+                "x": -44,
+                "y": 33,
+                "zoom": 0.75
+            },
+            "filename": "event_boss",
+            "version": "v2.1.3"
+        }
+    },
+    "$__mpe_external_导航回主页面_event_boss": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 12
+            }
+        }
+    },
+    "$__mpe_external_点击活动_event_boss": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 152
+            }
+        }
+    },
+    "$__mpe_external_返回上一级页面_event_boss": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 292
+            }
+        }
+    },
+    "boss_加速一次": {
+        "max_hit": 3,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    710,
+                    598,
+                    70,
+                    68
+                ],
+                "expected": [
+                    "8",
+                    "9",
+                    "10"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1143,
+                    43,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "focus": "活动boss：COST 堆到上限，点一次自动圈",
+        "next": [
+            "boss_战斗等待_副本1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1612,
+                "y": 356
+            }
+        }
+    },
+    "boss_开始挑战": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    986,
+                    605,
+                    286,
+                    84
+                ],
+                "expected": [
+                    "开始挑战",
+                    "挑战"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "boss_队伍准备"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 652,
+                "y": 432
+            }
+        }
+    },
+    "boss_开始行动": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    941,
+                    601,
+                    314,
+                    104
+                ],
+                "template": [
+                    "energy/boss开始行动.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 4000,
+        "focus": {
+            "Node.Action.Succeeded": "活动boss：开始战斗",
+            "Node.PipelineNode.Failed": "活动boss：战斗轮询超时，请检查画面"
+        },
+        "next": [
+            "boss_战斗胜利",
+            "[JumpBack]boss_加速一次",
+            "[JumpBack]boss_战斗等待"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1292,
+                "y": 344
+            }
+        }
+    },
+    "boss_战斗等待": {
+        "max_hit": 200,
+        "pre_delay": 1000,
+        "$__mpe_code": {
+            "position": {
+                "x": 1612,
+                "y": 80
+            }
+        }
+    },
+    "boss_战斗等待_副本1": {
+        "pre_delay": 60000,
+        "$__mpe_code": {
+            "position": {
+                "x": 1932,
+                "y": 455
+            }
+        }
+    },
+    "boss_战斗胜利": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    1035,
+                    471,
+                    211,
+                    58
+                ],
+                "expected": [
+                    "本次战绩",
+                    "本次",
+                    "战绩"
+                ]
+            }
+        },
+        "post_delay": 2000,
+        "next": [
+            "boss_战绩破百万",
+            "boss_战绩未破百万"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1612,
+                "y": 797
+            }
+        }
+    },
+    "boss_战绩未破百万": {
+        "focus": "✅活动boss关完成：本次战绩未破百万",
+        "next": [
+            "boss_退出结算"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1932,
+                "y": 1042
+            }
+        }
+    },
+    "boss_战绩破百万": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    940,
+                    538,
+                    310,
+                    70
+                ],
+                "expected": [
+                    ",[0-9][0-9][0-9],",
+                    "[0-9][0-9][0-9][0-9][0-9][0-9][0-9]"
+                ]
+            }
+        },
+        "focus": "✅活动boss关完成：本次战绩破百万",
+        "next": [
+            "boss_退出结算"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1932,
+                "y": 699
+            }
+        }
+    },
+    "boss_退出结算": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    578,
+                    430,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 3,
+        "repeat_delay": 200,
+        "next": [
+            "boss_退出至详情页",
+            "boss_退出结算"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2252,
+                "y": 743
+            }
+        }
+    },
+    "boss_退出至详情页": {
+        "max_hit": 3,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    969,
+                    617,
+                    219,
+                    54
+                ],
+                "expected": [
+                    "开始挑战",
+                    "开始",
+                    "挑战"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    54,
+                    38,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1500,
+        "$__mpe_code": {
+            "position": {
+                "x": 2575,
+                "y": 758
+            }
+        }
+    },
+    "boss_队伍准备": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    941,
+                    585,
+                    302,
+                    120
+                ],
+                "template": [
+                    "energy/boss开始行动.png"
+                ]
+            }
+        },
+        "next": [
+            "boss_开始行动"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 415
+            }
+        }
+    },
+    "活动boss关卡准备": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    25,
+                    152,
+                    155,
+                    78
+                ],
+                "expected": [
+                    "录像"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    114,
+                    336,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "boss_开始挑战"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 432
+            }
+        }
+    },
+    "进入活动boss关": {
+        "action": {"type": "StopTask"},
+        "next": [
+            "活动boss关卡准备",
+            "[JumpBack]点击活动",
+            "[JumpBack]返回上一级页面",
+            "[JumpBack]导航回主页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 407
+            }
+        }
+    }
+}

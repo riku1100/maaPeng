@@ -1,122 +1,158 @@
 {
-	"task": [
-		{
-			"name": "⚔️限时活动关卡扫荡",
-			"entry": "进入活动关卡",
-			"default_check": false,
-			"option": ["选择活动扫荡次数"],
-			"description": "<span style=\"color:orange\">当前版本：失乐园挑战</span><br>主界面进入活动，找到活动关卡后扫荡。追击至体力耗尽，或自定义扫荡次数。"
-		}
-	],
-	"option": {
-		"选择活动扫荡次数": {
-			"type": "select",
-			"label": "扫荡设置",
-			"default_case": "追击至体力耗尽",
-			"cases": [
-				{
-					"name": "指定次数",
-					"option": ["活动扫荡次数输入"],
-					"pipeline_override": {
-						"选择活动关卡": {
-							"next": ["扫荡_打开弹窗"]
-						},
-						"扫荡_完成": {
-							"next": ["扫荡_指定次数完成"]
-						}
-					}
-				},
-				{
-					"name": "追击至体力耗尽",
-					"pipeline_override": {
-						"选择活动关卡": {
-							"next": ["扫荡_打开弹窗_耗尽"]
-						},
-						"扫荡_完成": {
-							"next": ["体力耗尽不再继续", "扫荡_打开弹窗_耗尽"]
-						}
-					}
-				}
-			]
-		},
-		"活动扫荡次数输入": {
-			"type": "select",
-			"label": "扫荡次数",
-			"default_case": "5次",
-			"cases": [
-				{
-					"name": "1次",
-					"pipeline_override": {
-						"扫荡_点加号": {
-							"repeat": 1
-						}
-					}
-				},
-				{
-					"name": "2次",
-					"pipeline_override": {
-						"扫荡_点加号": {
-							"repeat": 2
-						}
-					}
-				},
-				{
-					"name": "3次",
-					"pipeline_override": {
-						"扫荡_点加号": {
-							"repeat": 3
-						}
-					}
-				},
-				{
-					"name": "4次",
-					"pipeline_override": {
-						"扫荡_点加号": {
-							"repeat": 4
-						}
-					}
-				},
-				{
-					"name": "5次",
-					"pipeline_override": {
-						"扫荡_点加号": {
-							"repeat": 5
-						}
-					}
-				},
-				{
-					"name": "6次",
-					"pipeline_override": {
-						"扫荡_点加号": {
-							"repeat": 6
-						}
-					}
-				},
-				{
-					"name": "7次",
-					"pipeline_override": {
-						"扫荡_点加号": {
-							"repeat": 7
-						}
-					}
-				},
-				{
-					"name": "8次",
-					"pipeline_override": {
-						"扫荡_点加号": {
-							"repeat": 8
-						}
-					}
-				},
-				{
-					"name": "9次",
-					"pipeline_override": {
-						"扫荡_点加号": {
-							"repeat": 9
-						}
-					}
-				}
-			]
-		}
-	}
+    "task": [
+        {
+            "name": "抽奖小游戏",
+            "entry": "抽奖小游戏_开始",
+            "default_check": false,
+            "description": "领取坚果，只执行五连剥。显示两连剥后领取次数奖励。"
+        },
+        {
+            "name": "五星通行证",
+            "entry": "五星通行证_开始",
+            "default_check": false,
+            "description": "领取秘密弹道的每日和每周任务奖励，完成后返回主页。"
+        },
+        {
+            "name": "⚔️限时活动关卡扫荡",
+            "entry": "stop",
+            "default_check": false,
+            "description": "<span style=\"color:orange\">目前关闭中</span>"
+        },
+        {
+            "name": "👹活动boss关",
+            "entry": "stop",
+            "default_check": false,
+            "description": "<span style=\"color:orange\">目前关闭中</span>"
+        },
+        {
+            "name": "🎁活动道具每日领取",
+            "entry": "进入活动道具领取",
+            "default_check": false,
+            "description": "<span style=\"color:orange\">初版未校准：识别区域待截图确认后填写</span><br>主界面进入活动，领取每日免费活动道具。已领取过会自动跳过。"
+        }
+    ],
+    "option": {
+        "选择活动扫荡次数": {
+            "type": "select",
+            "label": "扫荡设置",
+            "default_case": "追击至体力耗尽",
+            "cases": [
+                {
+                    "name": "指定次数",
+                    "option": [
+                        "活动扫荡次数输入"
+                    ],
+                    "pipeline_override": {
+                        "选择活动关卡": {
+                            "next": [
+                                "活动扫荡_耗尽退出",
+                                "活动扫荡_打开弹窗"
+                            ]
+                        },
+                        "扫荡_完成": {
+                            "next": [
+                                "活动扫荡_指定次数完成"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "追击至体力耗尽",
+                    "pipeline_override": {
+                        "选择活动关卡": {
+                            "next": [
+                                "活动扫荡_耗尽退出",
+                                "活动扫荡_打开弹窗_耗尽"
+                            ]
+                        },
+                        "扫荡_完成": {
+                            "next": [
+                                "活动扫荡_耗尽退出",
+                                "活动扫荡_打开弹窗_耗尽"
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        "活动扫荡次数输入": {
+            "type": "select",
+            "label": "扫荡次数",
+            "default_case": "5次",
+            "cases": [
+                {
+                    "name": "1次",
+                    "pipeline_override": {
+                        "扫荡_点加号": {
+                            "repeat": 1
+                        }
+                    }
+                },
+                {
+                    "name": "2次",
+                    "pipeline_override": {
+                        "扫荡_点加号": {
+                            "repeat": 2
+                        }
+                    }
+                },
+                {
+                    "name": "3次",
+                    "pipeline_override": {
+                        "扫荡_点加号": {
+                            "repeat": 3
+                        }
+                    }
+                },
+                {
+                    "name": "4次",
+                    "pipeline_override": {
+                        "扫荡_点加号": {
+                            "repeat": 4
+                        }
+                    }
+                },
+                {
+                    "name": "5次",
+                    "pipeline_override": {
+                        "扫荡_点加号": {
+                            "repeat": 5
+                        }
+                    }
+                },
+                {
+                    "name": "6次",
+                    "pipeline_override": {
+                        "扫荡_点加号": {
+                            "repeat": 6
+                        }
+                    }
+                },
+                {
+                    "name": "7次",
+                    "pipeline_override": {
+                        "扫荡_点加号": {
+                            "repeat": 7
+                        }
+                    }
+                },
+                {
+                    "name": "8次",
+                    "pipeline_override": {
+                        "扫荡_点加号": {
+                            "repeat": 8
+                        }
+                    }
+                },
+                {
+                    "name": "9次",
+                    "pipeline_override": {
+                        "扫荡_点加号": {
+                            "repeat": 9
+                        }
+                    }
+                }
+            ]
+        }
+    }
 }

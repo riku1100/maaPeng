@@ -3,22 +3,22 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1783998553378,
+            "lastSyncTime": 1785466740806,
             "isModifiedExternally": false,
             "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\fight\\bounty_hunt.json",
             "savedViewport": {
-                "x": 341,
-                "y": 18,
-                "zoom": 1.5
+                "x": -1905,
+                "y": -534,
+                "zoom": 0.87
             },
             "filename": "bounty_hunt",
-            "version": "v1.7.3"
+            "version": "v1.7.4"
         }
     },
     "$__mpe_external_导航回主页面_bounty_hunt": {
         "$__mpe_code": {
             "position": {
-                "x": 482,
+                "x": 722,
                 "y": 949
             }
         }
@@ -26,7 +26,7 @@
     "$__mpe_external_滑动回关卡列表最左_bounty_hunt": {
         "$__mpe_code": {
             "position": {
-                "x": 482,
+                "x": 722,
                 "y": 809
             }
         }
@@ -34,7 +34,7 @@
     "$__mpe_external_滑动找关卡_bounty_hunt": {
         "$__mpe_code": {
             "position": {
-                "x": 482,
+                "x": 722,
                 "y": 1089
             }
         }
@@ -42,7 +42,7 @@
     "$__mpe_external_点击作战_bounty_hunt": {
         "$__mpe_code": {
             "position": {
-                "x": 482,
+                "x": 722,
                 "y": 529
             }
         }
@@ -50,7 +50,7 @@
     "$__mpe_external_点击战斗物资_bounty_hunt": {
         "$__mpe_code": {
             "position": {
-                "x": 482,
+                "x": 722,
                 "y": 389
             }
         }
@@ -58,7 +58,7 @@
     "$__mpe_external_返回上一级页面_bounty_hunt": {
         "$__mpe_code": {
             "position": {
-                "x": 482,
+                "x": 722,
                 "y": 669
             }
         }
@@ -104,30 +104,8 @@
         "focus": "扫荡完成",
         "$__mpe_code": {
             "position": {
-                "x": 2722,
-                "y": 803
-            }
-        }
-    },
-    "扫荡_指定次数完成": {
-        "pre_delay": 1000,
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    152,
-                    38,
-                    1,
-                    1
-                ]
-            }
-        },
-        "post_delay": 1000,
-        "focus": "扫荡完成",
-        "$__mpe_code": {
-            "position": {
-                "x": 2722,
-                "y": 1043
+                "x": 3388,
+                "y": 792
             }
         }
     },
@@ -149,12 +127,26 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1762,
+                "x": 2002,
                 "y": 810
             }
         }
     },
     "扫荡_完成": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    411,
+                    96,
+                    449,
+                    500
+                ],
+                "expected": [
+                    "扫荡完成"
+                ]
+            }
+        },
         "pre_delay": 1000,
         "action": {
             "type": "Click",
@@ -167,15 +159,16 @@
                 ]
             }
         },
-        "repeat": 7,
-        "repeat_delay": 200,
+        "repeat": 2,
+        "repeat_delay": 1000,
+        "post_delay": 1000,
         "next": [
             "体力耗尽不再继续"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 2402,
-                "y": 817
+                "x": 2817,
+                "y": 820
             }
         }
     },
@@ -197,7 +190,7 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1122,
+                "x": 1362,
                 "y": 794
             }
         }
@@ -220,7 +213,7 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1442,
+                "x": 1682,
                 "y": 1194
             }
         }
@@ -249,8 +242,30 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1762,
+                "x": 2002,
                 "y": 1171
+            }
+        }
+    },
+    "扫荡_指定次数完成": {
+        "pre_delay": 1000,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    152,
+                    38,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "focus": "扫荡完成",
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 12
             }
         }
     },
@@ -280,7 +295,7 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1442,
+                "x": 1682,
                 "y": 739
             }
         }
@@ -303,7 +318,7 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 2082,
+                "x": 2322,
                 "y": 849
             }
         }
@@ -320,7 +335,7 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 12,
+                "x": 252,
                 "y": 1303
             }
         }
@@ -337,7 +352,7 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 12,
+                "x": 252,
                 "y": 400
             }
         }
@@ -354,7 +369,7 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 12,
+                "x": 252,
                 "y": 1002
             }
         }
@@ -370,7 +385,7 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 12,
+                "x": 252,
                 "y": 113
             }
         }
@@ -387,7 +402,7 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 12,
+                "x": 252,
                 "y": 701
             }
         }
@@ -415,7 +430,7 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 482,
+                "x": 722,
                 "y": 1570
             }
         }
@@ -443,7 +458,7 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 802,
+                "x": 1042,
                 "y": 1596
             }
         }
@@ -471,7 +486,7 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 802,
+                "x": 1042,
                 "y": 353
             }
         }
@@ -499,7 +514,7 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 482,
+                "x": 722,
                 "y": 1229
             }
         }
@@ -527,7 +542,7 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 802,
+                "x": 1042,
                 "y": 1255
             }
         }
@@ -555,7 +570,7 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 802,
+                "x": 1042,
                 "y": 12
             }
         }
@@ -583,7 +598,7 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 802,
+                "x": 1042,
                 "y": 694
             }
         }
@@ -595,7 +610,7 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1122,
+                "x": 1362,
                 "y": 1227
             }
         }

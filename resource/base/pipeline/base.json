@@ -3,36 +3,45 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1784648809620,
+            "lastSyncTime": 1793074540698,
             "isModifiedExternally": false,
+            "isDeleted": false,
             "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\base.json",
             "savedViewport": {
-                "x": 126,
-                "y": -2131,
-                "zoom": 0.99
+                "x": -183,
+                "y": -161,
+                "zoom": 1.5
             },
-            "filename": "weekly_shopping",
-            "version": "v1.7.4"
+            "filename": "base",
+            "version": "v2.1.3"
         }
     },
     "$__mpe_external__base": {
         "$__mpe_code": {
             "position": {
                 "x": 652,
-                "y": 2427
+                "y": 1838
             },
             "extra_positions": [
                 {
                     "x": 652,
-                    "y": 2287
+                    "y": 1558
                 }
             ]
+        }
+    },
+    "$__mpe_external_据点零件加_base": {
+        "$__mpe_code": {
+            "position": {
+                "x": 652,
+                "y": 1698
+            }
         }
     },
     "null": {
         "$__mpe_code": {
             "position": {
-                "x": 472,
+                "x": 932,
                 "y": 12
             }
         }
@@ -43,7 +52,7 @@
         },
         "$__mpe_code": {
             "position": {
-                "x": 712,
+                "x": 1172,
                 "y": 12
             }
         }
@@ -65,8 +74,8 @@
         },
         "$__mpe_code": {
             "position": {
-                "x": 2252,
-                "y": 537
+                "x": 1132,
+                "y": 755
             }
         }
     },
@@ -87,8 +96,8 @@
         },
         "$__mpe_code": {
             "position": {
-                "x": 332,
-                "y": 523
+                "x": 1292,
+                "y": 249
             }
         }
     },
@@ -109,8 +118,8 @@
         "focus": "已发出强制关机命令，60秒后关机，电脑上运行 shutdown /a 可取消",
         "$__mpe_code": {
             "position": {
-                "x": 952,
-                "y": 12
+                "x": 12,
+                "y": 230
             }
         }
     },
@@ -131,8 +140,8 @@
         },
         "$__mpe_code": {
             "position": {
-                "x": 1132,
-                "y": 504
+                "x": 572,
+                "y": 722
             }
         }
     },
@@ -144,7 +153,7 @@
         "$__mpe_code": {
             "position": {
                 "x": 12,
-                "y": 2307
+                "y": 1339
             }
         }
     },
@@ -165,12 +174,13 @@
         },
         "next": [
             "据点巡逻惊喜领取",
+            "据点零件加速_进入加工入口",
             "据点收取完成"
         ],
         "$__mpe_code": {
             "position": {
                 "x": 332,
-                "y": 2229
+                "y": 1588
             }
         }
     },
@@ -187,10 +197,11 @@
                 ]
             }
         },
+        "post_delay": 5000,
         "$__mpe_code": {
             "position": {
                 "x": 332,
-                "y": 2572
+                "y": 1278
             }
         }
     },
@@ -211,8 +222,8 @@
         },
         "$__mpe_code": {
             "position": {
-                "x": 2012,
-                "y": 1098
+                "x": 1692,
+                "y": 767
             }
         }
     },
@@ -233,8 +244,8 @@
         },
         "$__mpe_code": {
             "position": {
-                "x": 2008,
-                "y": 804
+                "x": 1852,
+                "y": 249
             }
         }
     },
@@ -283,8 +294,8 @@
         "post_delay": 1000,
         "$__mpe_code": {
             "position": {
-                "x": 572,
-                "y": 504
+                "x": 12,
+                "y": 722
             }
         }
     },
@@ -331,8 +342,8 @@
         "post_delay": 1000,
         "$__mpe_code": {
             "position": {
-                "x": 2152,
-                "y": 12
+                "x": 732,
+                "y": 230
             }
         }
     },
@@ -358,8 +369,8 @@
         "post_delay": 1000,
         "$__mpe_code": {
             "position": {
-                "x": 1432,
-                "y": 12
+                "x": 252,
+                "y": 230
             }
         }
     },
@@ -396,8 +407,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1932,
-                "y": 504
+                "x": 812,
+                "y": 722
             }
         }
     },
@@ -424,8 +435,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 12,
-                "y": 504
+                "x": 972,
+                "y": 230
             }
         }
     },
@@ -452,8 +463,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 812,
-                "y": 511
+                "x": 252,
+                "y": 729
             }
         }
     },
@@ -477,7 +488,7 @@
         },
         "$__mpe_code": {
             "position": {
-                "x": 952,
+                "x": 1412,
                 "y": 12
             }
         }
@@ -505,34 +516,43 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1692,
-                "y": 1060
+                "x": 1372,
+                "y": 722
             }
         }
     },
     "点击活动": {
         "recognition": {
-            "type": "TemplateMatch",
+            "type": "OCR",
             "param": {
                 "roi": [
-                    934,
-                    129,
-                    342,
-                    264
+                    975,
+                    295,
+                    259,
+                    108
                 ],
-                "template": [
-                    "event/失乐园下.png"
+                "expected": [
+                    "7-21",
+                    "家族事务"
                 ]
             }
         },
         "action": {
-            "type": "Click"
+            "type": "Click",
+            "param": {
+                "target": [
+                    1102,
+                    241,
+                    1,
+                    1
+                ]
+            }
         },
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 264,
-                "y": 758
+                "x": 492,
+                "y": 230
             }
         }
     },
@@ -559,8 +579,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1720,
-                "y": 795
+                "x": 1532,
+                "y": 230
             }
         }
     },
@@ -579,7 +599,7 @@
         "post_delay": 1000,
         "$__mpe_code": {
             "position": {
-                "x": 1192,
+                "x": 1652,
                 "y": 12
             }
         }
@@ -587,16 +607,24 @@
     "$__mpe_external_据点巡逻惊喜领取_base": {
         "$__mpe_code": {
             "position": {
-                "x": 0,
-                "y": 0
+                "x": -32,
+                "y": 194
+            }
+        }
+    },
+    "$__mpe_external_据点零件加速_进入加工入口_base": {
+        "$__mpe_code": {
+            "position": {
+                "x": -194,
+                "y": 281
             }
         }
     },
     "$__mpe_external_据点收取完成_base": {
         "$__mpe_code": {
             "position": {
-                "x": 0,
-                "y": 0
+                "x": -303,
+                "y": 97
             }
         }
     }

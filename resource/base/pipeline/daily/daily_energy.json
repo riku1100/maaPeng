@@ -69,7 +69,7 @@
         "post_delay": 500,
         "timeout": 5000,
         "focus": {
-            "Node.Action.Succeeded": "午间体力领取成功"
+            "Node.Action.Succeeded": "✅日常体力领取完成：午间"
         },
         "next": [
             "体力领取_点击"
@@ -106,7 +106,7 @@
         "post_delay": 500,
         "timeout": 5000,
         "focus": {
-            "Node.Action.Succeeded": "晚间体力领取成功"
+            "Node.Action.Succeeded": "✅日常体力领取完成：晚间"
         },
         "next": [
             "体力领取_点击"

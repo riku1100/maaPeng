@@ -1,0 +1,606 @@
+{
+    "活动领奖_关闭物品弹窗": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "获得物品"
+                ],
+                "roi": [
+                    480,
+                    85,
+                    320,
+                    121
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    640,
+                    610,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 650
+    },
+    "五星通行证_开始": {
+        "next": [
+            "五星通行证_选活动",
+            "[JumpBack]领奖活动_主页点活动"
+        ]
+    },
+    "五星通行证_选活动": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "秘密弹道"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 650,
+        "next": [
+            "通行证_获得硝烟齿牙"
+        ]
+    },
+    "通行证_获得硝烟齿牙": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "获得硝烟齿牙"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 650,
+        "next": [
+            "通行证_每日任务"
+        ]
+    },
+    "通行证_每日任务": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "每日任务"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1200,
+        "next": [
+            "[JumpBack]活动领奖_关闭物品弹窗",
+            "通行证_领取每日",
+            "通行证_每周任务"
+        ]
+    },
+    "通行证_领取每日": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "^(?:一键)?领取$"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1000,
+        "next": [
+            "[JumpBack]活动领奖_关闭物品弹窗",
+            "通行证_领取每日",
+            "通行证_每周任务"
+        ]
+    },
+    "通行证_每周任务": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "每周任务"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1200,
+        "next": [
+            "通行证_检查每周"
+        ]
+    },
+    "通行证_检查每周": {
+        "next": [
+            "[JumpBack]活动领奖_关闭物品弹窗",
+            "通行证_领取每周",
+            "通行证_关闭任务面板"
+        ],
+        "timeout": 2500
+    },
+    "通行证_领取每周": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "^(?:一键)?领取$"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1000,
+        "next": [
+            "通行证_检查每周"
+        ]
+    },
+    "抽奖小游戏_开始": {
+        "next": [
+            "抽奖小游戏_选活动",
+            "[JumpBack]领奖活动_主页点活动"
+        ]
+    },
+    "抽奖小游戏_选活动": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "林间寻礼"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 650,
+        "next": [
+            "寻礼_获得坚果"
+        ]
+    },
+    "寻礼_获得坚果": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "获得坚果"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1000,
+        "next": [
+            "寻礼_领坚果",
+            "寻礼_只剩两次",
+            "寻礼_剥五次",
+            "寻礼_坚果已领取"
+        ]
+    },
+    "寻礼_检查剥坚果": {
+        "next": [
+            "[JumpBack]活动领奖_关闭物品弹窗",
+            "寻礼_退出坚果面板",
+            "寻礼_只剩两次",
+            "寻礼_剥五次"
+        ]
+    },
+    "寻礼_领坚果": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "收集坚果"
+                ],
+                "roi": [
+                    242,
+                    120,
+                    470,
+                    65
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    983,
+                    605,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "next": [
+            "寻礼_检查剥坚果"
+        ]
+    },
+    "寻礼_退出坚果面板": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "收集坚果"
+                ],
+                "roi": [
+                    242,
+                    120,
+                    470,
+                    65
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1088,
+                    115,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "next": [
+            "[JumpBack]活动领奖_关闭物品弹窗",
+            "寻礼_只剩两次",
+            "寻礼_剥五次"
+        ]
+    },
+    "寻礼_剥五次": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "^剥\\s*坚果\\s*[xX×＊*]\\s*5$"
+                ],
+                "roi": [
+                    1110,
+                    605,
+                    145,
+                    55
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1200,
+        "next": [
+            "[JumpBack]活动领奖_关闭物品弹窗",
+            "寻礼_只剩两次",
+            "寻礼_剥五次"
+        ],
+        "timeout": 45000
+    },
+    "寻礼_只剩两次": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "林间寻礼_剥坚果X2.png"
+                ],
+                "roi": [
+                    1090,
+                    595,
+                    170,
+                    80
+                ],
+                "threshold": 0.93
+            }
+        },
+        "next": [
+            "寻礼_次数奖励"
+        ]
+    },
+    "寻礼_次数奖励": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "次数奖励"
+                ],
+                "roi": [
+                    1140,
+                    320,
+                    138,
+                    114
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 900,
+        "next": [
+            "寻礼_领取次数奖励",
+            "寻礼_已无次数奖励",
+            "寻礼_关闭次数奖励"
+        ]
+    },
+    "寻礼_领取次数奖励": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "领取"
+                ],
+                "roi": [
+                    889,
+                    576,
+                    194,
+                    65
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    983,
+                    605,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "寻礼_结束领奖"
+        ]
+    },
+    "寻礼_次数已领取": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "^已领取$"
+                ]
+            }
+        },
+        "post_delay": 650,
+        "next": [
+            "抽奖小游戏_退出"
+        ]
+    },
+    "寻礼_结束领奖": {
+        "next": [
+            "[JumpBack]活动领奖_关闭物品弹窗",
+            "寻礼_关闭次数奖励",
+            "寻礼_返回主页"
+        ]
+    },
+    "寻礼_坚果已领取": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "^已领取$"
+                ]
+            }
+        },
+        "next": [
+            "寻礼_检查剥坚果"
+        ]
+    },
+    "领奖活动_主页点活动": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "活动"
+                ],
+                "roi": [
+                    25,
+                    405,
+                    180,
+                    105
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1000
+    },
+    "寻礼_关闭次数奖励": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "开壳有礼"
+                ],
+                "roi": [
+                    242,
+                    120,
+                    470,
+                    65
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1088,
+                    115,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 850,
+        "next": [
+            "抽奖小游戏_退出"
+        ]
+    },
+    "寻礼_返回主页": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "林间寻礼_剥坚果X2.png"
+                ],
+                "roi": [
+                    1090,
+                    595,
+                    170,
+                    80
+                ],
+                "threshold": 0.93
+            }
+        },
+        "next": [
+            "抽奖小游戏_退出"
+        ]
+    },
+    "寻礼_已无次数奖励": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "未完成"
+                ],
+                "roi": [
+                    915,
+                    210,
+                    135,
+                    305
+                ]
+            }
+        },
+        "next": [
+            "寻礼_关闭次数奖励"
+        ]
+    },
+    "五星通行证完成": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    27,
+                    515,
+                    66,
+                    65
+                ],
+                "template": [
+                    "主页.png"
+                ]
+            }
+        },
+        "focus": "✅五星通行证完成"
+    },
+    "五星通行证_退出": {
+        "next": [
+            "五星通行证完成",
+            "[JumpBack]返回上一级页面"
+        ]
+    },
+    "抽奖小游戏完成": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    27,
+                    515,
+                    66,
+                    65
+                ],
+                "template": [
+                    "主页.png"
+                ]
+            }
+        },
+        "focus": "✅抽奖小游戏完成"
+    },
+    "抽奖小游戏_退出": {
+        "next": [
+            "抽奖小游戏完成",
+            "[JumpBack]返回上一级页面"
+        ]
+    },
+    "通行证_关闭任务面板": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "每周任务"
+                ],
+                "roi": [
+                    590,
+                    156,
+                    170,
+                    75
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1168,
+                    160,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "next": [
+            "通行证_一键领取",
+            "通行证_奖励页确认"
+        ]
+    },
+    "通行证_一键领取": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "一键领取"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1000,
+        "next": [
+            "[JumpBack]活动领奖_关闭物品弹窗",
+            "通行证_奖励页确认"
+        ]
+    },
+    "通行证_奖励页确认": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "获得硝烟齿牙"
+                ],
+                "roi": [
+                    190,
+                    616,
+                    270,
+                    85
+                ]
+            }
+        },
+        "next": [
+            "五星通行证_退出"
+        ]
+    }
+}

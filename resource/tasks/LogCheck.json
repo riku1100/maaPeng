@@ -1,0 +1,11 @@
+{
+    "task": [
+        {
+            "name": "📋跑后日志体检",
+            "entry": "运行日志体检",
+            "default_check": false,
+            "description": "放在任务队列最后。弹出窗口检查本次运行日志：每个任务是否留下完成标记、耗时是否异常。也可手动双击 tools/check_run.bat"
+        }
+    ],
+    "option": {}
+}

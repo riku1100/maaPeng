@@ -3,31 +3,74 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1784034563582,
+            "lastSyncTime": 1793146705320,
             "isModifiedExternally": false,
+            "isDeleted": false,
             "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\event\\event_fight.json",
             "savedViewport": {
-                "x": 51,
-                "y": -1249,
-                "zoom": 0.92
+                "x": -825,
+                "y": -886,
+                "zoom": 0.85
             },
             "filename": "event_fight",
-            "version": "v1.7.3"
+            "version": "v2.1.3"
+        }
+    },
+    "$__mpe_external_导航回主页面_event_fight": {
+        "$__mpe_code": {
+            "position": {
+                "x": 1122,
+                "y": 721
+            }
+        }
+    },
+    "$__mpe_external_扫荡_拉满_event_fight": {
+        "$__mpe_code": {
+            "position": {
+                "x": 2082,
+                "y": 1676
+            }
+        }
+    },
+    "$__mpe_external_扫荡_点加号_event_fight": {
+        "$__mpe_code": {
+            "position": {
+                "x": 572,
+                "y": 115
+            }
+        }
+    },
+    "$__mpe_external_点击活动_event_fight": {
+        "$__mpe_code": {
+            "position": {
+                "x": 1122,
+                "y": 12
+            }
+        }
+    },
+    "$__mpe_external_返回上一级页面_event_fight": {
+        "$__mpe_code": {
+            "position": {
+                "x": 1122,
+                "y": 1512
+            }
         }
     },
     "活动关卡列表滑到最左": {
-        "max_hit": 2,
+        "max_hit": 20,
         "recognition": {
-            "type": "TemplateMatch",
+            "type": "OCR",
             "param": {
                 "roi": [
-                    21,
-                    564,
-                    225,
-                    108
+                    1058,
+                    573,
+                    205,
+                    113
                 ],
-                "template": [
-                    "event/梦想导购.png"
+                "expected": [
+                    "挑战日志",
+                    "挑战",
+                    "日志"
                 ]
             }
         },
@@ -35,13 +78,17 @@
             "type": "Swipe",
             "param": {
                 "begin": [
-                    200,
-                    350
+                    423,
+                    168,
+                    1,
+                    1
                 ],
                 "end": [
                     [
-                        820,
-                        350
+                        449,
+                        498,
+                        1,
+                        1
                     ]
                 ],
                 "end_hold": [
@@ -52,44 +99,110 @@
                 ]
             }
         },
-        "repeat": 10,
-        "repeat_delay": 200,
         "post_delay": 1000,
         "$__mpe_code": {
             "position": {
-                "x": 332,
-                "y": 1467
+                "x": 1122,
+                "y": 159
             }
         }
     },
-    "进入活动关卡": {
+    "活动扫荡_打开弹窗": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    900,
+                    610,
+                    160,
+                    55
+                ],
+                "expected": [
+                    "扫荡"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 800,
         "next": [
-            "追踪活动关卡准备",
-            "[JumpBack]点击活动",
-            "[JumpBack]进入活动关卡页面",
-            "[JumpBack]活动关卡列表滑到最左",
-            "[JumpBack]返回上一级页面",
-            "[JumpBack]导航回主页面"
+            "扫荡_点加号"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 12,
-                "y": 971
+                "x": 252,
+                "y": 12
             }
         }
     },
-    "进入活动关卡页面": {
+    "活动扫荡_打开弹窗_耗尽": {
+        "max_hit": 30,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    900,
+                    610,
+                    160,
+                    55
+                ],
+                "expected": [
+                    "扫荡"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 800,
+        "next": [
+            "扫荡_拉满"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1762,
+                "y": 1550
+            }
+        }
+    },
+    "活动扫荡_指定次数完成": {
+        "pre_delay": 1000,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    56,
+                    62,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "focus": "活动扫荡完成",
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 12
+            }
+        }
+    },
+    "活动扫荡_耗尽退出": {
         "recognition": {
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    148,
-                    334,
-                    645,
-                    356
+                    890,
+                    595,
+                    389,
+                    86
                 ],
                 "template": [
-                    "event/失乐园下-页面.png"
+                    "event/无罪之国下-没体力.png"
+                ],
+                "threshold": [
+                    0.92
                 ]
             }
         },
@@ -97,8 +210,59 @@
             "type": "Click",
             "param": {
                 "target": [
-                    1117,
-                    169,
+                    53,
+                    38,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "focus": "活动扫荡完成：行动力耗尽，已退出",
+        "$__mpe_code": {
+            "position": {
+                "x": 1762,
+                "y": 1112
+            }
+        }
+    },
+    "进入活动关卡": {
+        "action": {"type": "StopTask"},
+        "next": [
+            "追踪活动关卡准备",
+            "[JumpBack]点击活动",
+            "[JumpBack]进入活动关卡页面",
+            "[JumpBack]返回上一级页面",
+            "[JumpBack]导航回主页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 802,
+                "y": 672
+            }
+        }
+    },
+    "进入活动关卡页面": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    25,
+                    152,
+                    155,
+                    78
+                ],
+                "expected": [
+                    "录像"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1108,
+                    552,
                     1,
                     1
                 ]
@@ -107,8 +271,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 323,
-                "y": 757
+                "x": 1122,
+                "y": 861
             }
         }
     },
@@ -117,13 +281,15 @@
             "type": "OCR",
             "param": {
                 "roi": [
-                    821,
-                    69,
-                    226,
-                    81
+                    60,
+                    60,
+                    395,
+                    539
                 ],
                 "expected": [
-                    "失乐园挑战"
+                    "美德的历练",
+                    "美德",
+                    "历练"
                 ]
             }
         },
@@ -135,52 +301,21 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 332,
-                "y": 1210
+                "x": 1122,
+                "y": 1223
             }
         }
     },
     "选择活动关卡": {
-        "timeout": 1000,
+        "timeout": 3000,
         "next": [
-            "扫荡_打开弹窗_耗尽"
+            "活动扫荡_耗尽退出",
+            "活动扫荡_打开弹窗_耗尽"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 652,
-                "y": 1199
-            }
-        }
-    },
-    "$__mpe_external_点击活动_event_fight": {
-        "$__mpe_code": {
-            "position": {
-                "x": 332,
-                "y": 512
-            }
-        }
-    },
-    "$__mpe_external_返回上一级页面_event_fight": {
-        "$__mpe_code": {
-            "position": {
-                "x": 332,
-                "y": 1070
-            }
-        }
-    },
-    "$__mpe_external_导航回主页面_event_fight": {
-        "$__mpe_code": {
-            "position": {
-                "x": 332,
-                "y": 652
-            }
-        }
-    },
-    "$__mpe_external_扫荡_打开弹窗_耗尽_event_fight": {
-        "$__mpe_code": {
-            "position": {
-                "x": 972,
-                "y": 1269
+                "x": 1442,
+                "y": 1218
             }
         }
     }

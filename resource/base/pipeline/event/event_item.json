@@ -1,0 +1,381 @@
+{
+    "$__mpe_config_event_item": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1788221764003,
+            "isModifiedExternally": false,
+            "isDeleted": false,
+            "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\event\\event_item.json",
+            "savedViewport": {
+                "x": -40,
+                "y": 90,
+                "zoom": 0.75
+            },
+            "filename": "event_item",
+            "version": "v1.9.2"
+        }
+    },
+    "$__mpe_external_导航回主页面_event_item": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 182
+            }
+        }
+    },
+    "$__mpe_external_点击活动_event_item": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 42
+            }
+        }
+    },
+    "$__mpe_external_返回上一级页面_event_item": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 667
+            }
+        }
+    },
+    "活动道具_已领取": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    109,
+                    136,
+                    124,
+                    39
+                ],
+                "expected": [
+                    "当前收益",
+                    "当前",
+                    "收益"
+                ]
+            }
+        },
+        "focus": "✅活动道具领取完成：今日已领取",
+        "next": [
+            "活动道具_领取3"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1619,
+                "y": 23
+            }
+        }
+    },
+    "活动道具_领取": {
+        "max_hit": 2,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    947,
+                    337,
+                    321,
+                    187
+                ],
+                "template": [
+                    "event/美丽新世界下-大富翁.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": {
+            "time": 2000,
+            "target": [
+                18,
+                91,
+                312,
+                273
+            ]
+        },
+        "next": [
+            "活动道具_领取",
+            "活动道具_领取确认",
+            "活动道具_已领取"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1292,
+                "y": 301
+            }
+        }
+    },
+    "活动道具_领取1": {
+        "max_hit": 2,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    502,
+                    572,
+                    273,
+                    91
+                ],
+                "expected": [
+                    "捐献本次收益"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1000,
+        "next": [
+            "活动道具_领取1",
+            "活动道具_领取2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 652,
+                "y": 322
+            }
+        }
+    },
+    "活动道具_领取2": {
+        "max_hit": 2,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    515,
+                    597,
+                    235,
+                    66
+                ],
+                "expected": [
+                    "返回主界面"
+                ]
+            }
+        },
+        "pre_delay": 1000,
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1000,
+        "next": [
+            "活动道具_领取2",
+            "活动道具_领取"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 322
+            }
+        }
+    },
+    "活动道具_领取3": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    176,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "next": [
+            "活动道具_领取4"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2009,
+                "y": 241
+            }
+        }
+    },
+    "活动道具_领取4": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    656,
+                    51,
+                    263,
+                    68
+                ],
+                "expected": [
+                    "好友榜"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1000,
+        "next": [
+            "活动道具_领取5"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2315,
+                "y": 230
+            }
+        }
+    },
+    "活动道具_领取5": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1075,
+                    239,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "活动道具_领取6"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2701,
+                "y": 233
+            }
+        }
+    },
+    "活动道具_领取6": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1078,
+                    346,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "活动道具_领取7"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3005,
+                "y": 276
+            }
+        }
+    },
+    "活动道具_领取7": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1077,
+                    454,
+                    1,
+                    1
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 3285,
+                "y": 329
+            }
+        }
+    },
+    "活动道具_领取确认": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    525,
+                    637,
+                    222,
+                    58
+                ],
+                "expected": [
+                    "点击领取今日补给",
+                    "领取今日补给",
+                    "领取今日补"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": {
+            "target": [
+                24,
+                93,
+                266,
+                179
+            ]
+        },
+        "focus": {
+            "Node.Action.Succeeded": "✅活动道具领取完成"
+        },
+        "next": [
+            "活动道具_已领取"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1604,
+                "y": 390
+            }
+        }
+    },
+    "活动道具领取准备": {
+        "max_hit": 2,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    242,
+                    547,
+                    232,
+                    101
+                ],
+                "expected": [
+                    "海风投资指南",
+                    "海风",
+                    "投资",
+                    "指南"
+                ]
+            }
+        },
+        "pre_wait_freezes": {
+            "target": true
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1000,
+        "next": [
+            "活动道具领取准备",
+            "活动道具_领取1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 322
+            }
+        }
+    },
+    "进入活动道具领取": {
+        "next": [
+            "活动道具领取准备",
+            "[JumpBack]点击活动",
+            "[JumpBack]返回上一级页面",
+            "[JumpBack]导航回主页面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 357
+            }
+        }
+    }
+}

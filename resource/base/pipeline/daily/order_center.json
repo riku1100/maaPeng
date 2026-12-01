@@ -3,115 +3,56 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1784648672557,
+            "lastSyncTime": 1793068286644,
             "isModifiedExternally": false,
+            "isDeleted": false,
             "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\daily\\order_center.json",
             "savedViewport": {
-                "x": -1287,
-                "y": -188,
-                "zoom": 0.86
+                "x": -2472,
+                "y": -356,
+                "zoom": 0.49
             },
-            "filename": "weekly_shopping",
-            "version": "v1.7.4"
+            "filename": "order_center",
+            "version": "v2.1.0"
         }
     },
     "$__mpe_external_stop_order_center": {
         "$__mpe_code": {
             "position": {
-                "x": 2892,
-                "y": 708
+                "x": 7313,
+                "y": 2446
             }
         }
     },
     "$__mpe_external_导航回主页面_order_center": {
         "$__mpe_code": {
             "position": {
-                "x": 332,
-                "y": 378
+                "x": 320,
+                "y": 634
             }
         }
     },
     "$__mpe_external_据点好感弹窗_order_center": {
         "$__mpe_code": {
             "position": {
-                "x": 1612,
-                "y": 900
+                "x": 1280,
+                "y": 1369
             }
         }
     },
     "$__mpe_external_点击据点_order_center": {
         "$__mpe_code": {
             "position": {
-                "x": 332,
-                "y": 930
+                "x": 320,
+                "y": 354
             }
         }
     },
     "$__mpe_external_返回上一级页面_order_center": {
         "$__mpe_code": {
             "position": {
-                "x": 332,
-                "y": 1070
-            }
-        }
-    },
-    "刷新指定店铺": {
-        "max_hit": 30,
-        "recognition": {
-            "type": "And",
-            "param": {
-                "all_of": [
-                    {
-                        "recognition": {
-                            "param": {
-                                "expected": [
-                                    "^[1-9]"
-                                ],
-                                "roi": [
-                                    1082,
-                                    71,
-                                    54,
-                                    30
-                                ]
-                            },
-                            "type": "OCR"
-                        }
-                    },
-                    {
-                        "recognition": {
-                            "param": {
-                                "roi": [
-                                    111,
-                                    518,
-                                    199,
-                                    68
-                                ],
-                                "template": [
-                                    "据点订单不提交.png"
-                                ]
-                            },
-                            "type": "TemplateMatch"
-                        }
-                    }
-                ]
-            }
-        },
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    1015,
-                    254,
-                    1,
-                    1
-                ]
-            }
-        },
-        "post_delay": 1000,
-        "$__mpe_code": {
-            "position": {
-                "x": 3200,
-                "y": 109
+                "x": 320,
+                "y": 494
             }
         }
     },
@@ -120,10 +61,10 @@
             "type": "OCR",
             "param": {
                 "roi": [
-                    1131,
-                    464,
-                    107,
-                    36
+                    1106,
+                    416,
+                    156,
+                    209
                 ],
                 "expected": [
                     "领取"
@@ -139,8 +80,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 652,
-                "y": 739
+                "x": 640,
+                "y": 1197
             }
         }
     },
@@ -163,12 +104,13 @@
         "next": [
             "据点一键领取",
             "据点巡逻惊喜领取",
+            "据点零件加速_进入加工入口",
             "据点收取完成"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 332,
-                "y": 518
+                "x": 320,
+                "y": 774
             }
         }
     },
@@ -200,8 +142,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1292,
-                "y": 561
+                "x": 960,
+                "y": 1586
             }
         }
     },
@@ -211,8 +153,20 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1292,
-                "y": 300
+                "x": 4160,
+                "y": 1482
+            }
+        }
+    },
+    "据点收菜完成标记": {
+        "focus": "✅据点收菜完成",
+        "next": [
+            "stop"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6960,
+                "y": 2357
             }
         }
     },
@@ -232,53 +186,28 @@
             }
         },
         "next": [
-            "stop"
+            "据点收菜完成标记"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 2556,
-                "y": 639
+                "x": 6080,
+                "y": 1111
             }
         }
     },
     "据点订单不能提交": {
         "max_hit": 30,
         "recognition": {
-            "type": "And",
+            "type": "TemplateMatch",
             "param": {
-                "all_of": [
-                    {
-                        "recognition": {
-                            "param": {
-                                "expected": [
-                                    "^[1-9]"
-                                ],
-                                "roi": [
-                                    1082,
-                                    71,
-                                    54,
-                                    30
-                                ]
-                            },
-                            "type": "OCR"
-                        }
-                    },
-                    {
-                        "recognition": {
-                            "param": {
-                                "roi": [
-                                    111,
-                                    518,
-                                    199,
-                                    68
-                                ],
-                                "template": [
-                                    "据点订单不提交.png"
-                                ]
-                            },
-                            "type": "TemplateMatch"
-                        }
-                    }
+                "roi": [
+                    97,
+                    507,
+                    233,
+                    89
+                ],
+                "template": [
+                    "据点订单不提交.png"
                 ]
             }
         },
@@ -286,18 +215,22 @@
             "type": "Click",
             "param": {
                 "target": [
-                    294,
-                    255,
+                    293,
+                    252,
                     1,
                     1
                 ]
             }
         },
-        "post_delay": 1000,
+        "next": [
+            "[JumpBack]据点订单能提交",
+            "据点订单不能刷新",
+            "不能提交循环终点"
+        ],
         "$__mpe_code": {
             "position": {
-                "x": 3212,
-                "y": 949
+                "x": 6077,
+                "y": 711
             }
         }
     },
@@ -307,61 +240,20 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1612,
-                "y": 502
+                "x": 4241,
+                "y": 1517
             }
         }
     },
     "据点订单循环": {
-        "recognition": {
-            "type": "Or",
-            "param": {
-                "any_of": [
-                    {
-                        "recognition": {
-                            "param": {
-                                "expected": [
-                                    "专项"
-                                ],
-                                "roi": [
-                                    89,
-                                    147,
-                                    493,
-                                    113
-                                ]
-                            },
-                            "type": "OCR"
-                        }
-                    },
-                    {
-                        "recognition": {
-                            "param": {
-                                "expected": [
-                                    "特供"
-                                ],
-                                "roi": [
-                                    89,
-                                    147,
-                                    493,
-                                    113
-                                ]
-                            },
-                            "type": "OCR"
-                        }
-                    }
-                ]
-            }
-        },
         "next": [
-            "据点订单能提交",
-            "据点订单能提交2",
-            "据点订单不能提交",
-            "据点订单不能刷新"
+            "[JumpBack]据点订单能提交",
+            "据点订单不能提交"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 2892,
-                "y": 966
+                "x": 5624,
+                "y": 854
             }
         }
     },
@@ -370,10 +262,10 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    111,
-                    518,
-                    199,
-                    68
+                    97,
+                    511,
+                    236,
+                    86
                 ],
                 "template": [
                     "据点提交.png"
@@ -381,63 +273,28 @@
             }
         },
         "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    208,
-                    548,
-                    1,
-                    1
-                ]
-            }
+            "type": "Click"
         },
-        "repeat": 2,
-        "repeat_delay": 800,
-        "post_delay": 800,
         "$__mpe_code": {
             "position": {
-                "x": 3212,
-                "y": 387
+                "x": 6076,
+                "y": 369
             }
         }
     },
-    "据点订单能提交2": {
+    "据点零件加速_使用免费道具_1": {
+        "max_hit": 5,
         "recognition": {
-            "type": "And",
+            "type": "OCR",
             "param": {
-                "all_of": [
-                    {
-                        "recognition": {
-                            "param": {
-                                "expected": [
-                                    "专项"
-                                ],
-                                "roi": [
-                                    353,
-                                    147,
-                                    240,
-                                    113
-                                ]
-                            },
-                            "type": "OCR"
-                        }
-                    },
-                    {
-                        "recognition": {
-                            "param": {
-                                "roi": [
-                                    312,
-                                    518,
-                                    199,
-                                    68
-                                ],
-                                "template": [
-                                    "据点提交.png"
-                                ]
-                            },
-                            "type": "TemplateMatch"
-                        }
-                    }
+                "roi": [
+                    830,
+                    420,
+                    110,
+                    55
+                ],
+                "expected": [
+                    "使用"
                 ]
             }
         },
@@ -445,20 +302,458 @@
             "type": "Click",
             "param": {
                 "target": [
-                    409,
-                    548,
+                    887,
+                    447,
                     1,
                     1
                 ]
             }
         },
-        "repeat": 2,
-        "repeat_delay": 800,
-        "post_delay": 800,
+        "post_delay": 1200,
+        "next": [
+            "据点零件加速_继续"
+        ],
         "$__mpe_code": {
             "position": {
-                "x": 3536,
-                "y": 387
+                "x": 2880,
+                "y": 1096
+            }
+        }
+    },
+    "据点零件加速_使用免费道具_2": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    830,
+                    420,
+                    110,
+                    55
+                ],
+                "expected": [
+                    "使用"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    887,
+                    447,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1200,
+        "next": [
+            "据点零件加速_退出"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2880,
+                "y": 670
+            }
+        }
+    },
+    "据点零件加速_关闭加工列表": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    400,
+                    110,
+                    110,
+                    60
+                ],
+                "expected": [
+                    "加工"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1115,
+                    128,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "$__mpe_code": {
+            "position": {
+                "x": 3520,
+                "y": 607
+            }
+        }
+    },
+    "据点零件加速_关闭加速弹窗": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    285,
+                    165,
+                    100,
+                    60
+                ],
+                "expected": [
+                    "加速"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    958,
+                    198,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "$__mpe_code": {
+            "position": {
+                "x": 3520,
+                "y": 1797
+            }
+        }
+    },
+    "据点零件加速_分发使用次数": {
+        "next": [
+            "据点零件加速_使用免费道具_1",
+            "据点零件加速_使用免费道具_2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2560,
+                "y": 1062
+            }
+        }
+    },
+    "据点零件加速_完成记录": {
+        "focus": "✅零件加速完成",
+        "next": [
+            "据点收取完成"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3840,
+                "y": 1470
+            }
+        }
+    },
+    "据点零件加速_打开加工页": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    460,
+                    140,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 700,
+        "next": [
+            "据点零件加速_进入零件加工厂"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 960,
+                "y": 793
+            }
+        }
+    },
+    "据点零件加速_打开绿色秒表": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    96,
+                    631,
+                    581,
+                    57
+                ],
+                "template": [
+                    "绿色秒表.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "据点零件加速_是否等待"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1600,
+                "y": 826
+            }
+        }
+    },
+    "据点零件加速_是否等待": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    285,
+                    165,
+                    100,
+                    60
+                ],
+                "expected": [
+                    "加速"
+                ]
+            }
+        },
+        "next": [
+            "据点零件加速_等待",
+            "据点零件加速_选择x1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1920,
+                "y": 842
+            }
+        }
+    },
+    "据点零件加速_确认回到据点": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    23,
+                    561,
+                    124,
+                    119
+                ],
+                "template": [
+                    "据点的花.png"
+                ]
+            }
+        },
+        "next": [
+            "据点零件加速_完成记录"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3520,
+                "y": 1441
+            }
+        }
+    },
+    "据点零件加速_等待": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    400,
+                    449,
+                    89,
+                    43
+                ],
+                "expected": [
+                    "0:"
+                ]
+            }
+        },
+        "pre_delay": 60000,
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "据点零件加速_是否等待"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2240,
+                "y": 607
+            }
+        }
+    },
+    "据点零件加速_继续": {
+        "next": [
+            "据点零件加速_选择x1",
+            "据点零件加速_打开绿色秒表"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1280,
+                "y": 1124
+            }
+        }
+    },
+    "据点零件加速_进入加工入口": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    23,
+                    561,
+                    124,
+                    119
+                ],
+                "template": [
+                    "据点的花.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    80,
+                    438,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1500,
+        "next": [
+            "据点零件加速_打开加工页"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 640,
+                "y": 719
+            }
+        }
+    },
+    "据点零件加速_进入零件加工厂": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    273,
+                    178,
+                    206,
+                    427
+                ],
+                "expected": [
+                    "零件加工厂"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    776,
+                    11,
+                    -70,
+                    6
+                ]
+            }
+        },
+        "next": [
+            "据点零件加速_打开绿色秒表"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1280,
+                "y": 792
+            }
+        }
+    },
+    "据点零件加速_退出": {
+        "next": [
+            "据点零件加速_确认回到据点",
+            "[JumpBack]据点零件加速_关闭加速弹窗",
+            "[JumpBack]据点零件加速_退出零件加工厂",
+            "[JumpBack]据点零件加速_关闭加工列表"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3200,
+                "y": 1467
+            }
+        }
+    },
+    "据点零件加速_退出零件加工厂": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    100,
+                    640,
+                    579,
+                    44
+                ],
+                "template": [
+                    "绿色秒表.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    46,
+                    34,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "$__mpe_code": {
+            "position": {
+                "x": 3520,
+                "y": 998
+            }
+        }
+    },
+    "据点零件加速_选择x1": {
+        "max_hit": 6,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    285,
+                    165,
+                    100,
+                    60
+                ],
+                "expected": [
+                    "加速"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    861,
+                    408,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 300,
+        "next": [
+            "据点零件加速_分发使用次数"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2240,
+                "y": 986
             }
         }
     },
@@ -489,36 +784,206 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 972,
-                "y": 695
+                "x": 960,
+                "y": 1155
             }
         }
     },
     "普通订单": {
         "next": [
-            "[JumpBack]据点订单能提交",
-            "[JumpBack]刷新指定店铺",
-            "stop"
+            "榨干_找店",
+            "榨干_提交"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 2572,
-                "y": 387
+                "x": 5594,
+                "y": 1586
             }
         }
     },
-    "确定专项是否交付完": {
+    "普通订单_前1位提交": {
         "recognition": {
             "type": "OCR",
             "param": {
                 "roi": [
-                    89,
-                    147,
-                    493,
-                    113
+                    97,
+                    152,
+                    232,
+                    71
                 ],
                 "expected": [
+                    "首饰",
+                    "甜品",
+                    "餐厅",
+                    "武器"
+                ]
+            }
+        },
+        "next": [
+            "[JumpBack]据点订单能提交_副本2",
+            "据点订单不能提交_副本2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5287,
+                "y": 2686
+            }
+        }
+    },
+    "普通订单_特殊单已完成": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    93,
+                    147,
+                    236,
+                    86
+                ],
+                "expected": [
+                    "特供",
                     "专项"
+                ]
+            }
+        },
+        "inverse": true,
+        "next": [
+            "普通订单_订单页确认"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6106,
+                "y": 3023
+            }
+        }
+    },
+    "普通订单_特殊单未完成": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    85,
+                    143,
+                    252,
+                    105
+                ],
+                "expected": [
+                    "特供",
+                    "专项"
+                ]
+            }
+        },
+        "next": [
+            "据点收菜完成标记"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6080,
+                "y": 2751
+            }
+        }
+    },
+    "普通订单_订单页确认": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    93,
+                    17,
+                    391,
+                    111
+                ],
+                "expected": [
+                    "订单中心",
+                    "订单"
+                ]
+            }
+        },
+        "next": [
+            "[JumpBack]普通订单_前1位提交",
+            "普通订单_进入指定店铺"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4914,
+                "y": 2896
+            }
+        }
+    },
+    "普通订单_进入指定店铺": {
+        "next": [
+            "普通订单"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5208,
+                "y": 1637
+            }
+        }
+    },
+    "榨干_向右找": {
+        "max_hit": 20,
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    324,
+                    456,
+                    1,
+                    1
+                ],
+                "end": [
+                    [
+                        81,
+                        457,
+                        1,
+                        1
+                    ]
+                ],
+                "end_hold": [
+                    300
+                ],
+                "duration": [
+                    1000
+                ]
+            }
+        },
+        "next": [
+            "榨干_找店1",
+            "榨干_向右找"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6319,
+                "y": 1839
+            }
+        }
+    },
+    "清空可提交订单": {
+        "next": [
+            "普通订单_特殊单未完成",
+            "普通订单_特殊单已完成"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4924,
+                "y": 2386
+            }
+        }
+    },
+    "确定专项/特供是否交付完": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    100,
+                    155,
+                    230,
+                    76
+                ],
+                "expected": [
+                    "专项",
+                    "特供"
                 ]
             }
         },
@@ -526,56 +991,25 @@
             "Node.Recognition.Failed": "专项订单交付完成"
         },
         "next": [
-            "[JumpBack]据点订单循环",
+            "[JumpBack]据点订单循环_1",
             "订单交付"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 2572,
-                "y": 1231
-            }
-        }
-    },
-    "确定特供是否交付完": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    89,
-                    147,
-                    493,
-                    113
-                ],
-                "expected": [
-                    "特供"
-                ]
-            }
-        },
-        "focus": {
-            "Node.Recognition.Failed": "特供订单交付完成"
-        },
-        "next": [
-            "[JumpBack]据点订单循环",
-            "订单交付"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 2576,
-                "y": 862
+                "x": 5005,
+                "y": 961
             }
         }
     },
     "订单交付": {
         "next": [
-            "确定专项是否交付完",
-            "确定特供是否交付完",
-            "普通订单",
-            "stop"
+            "确定专项/特供是否交付完",
+            "清空可提交订单"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 2252,
-                "y": 481
+                "x": 4786,
+                "y": 1939
             }
         }
     },
@@ -606,8 +1040,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1932,
-                "y": 407
+                "x": 4455,
+                "y": 1877
             }
         }
     },
@@ -620,8 +1054,298 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 12,
-                "y": 619
+                "x": 0,
+                "y": 458
+            }
+        }
+    },
+    "据点订单循环_1": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    100,
+                    145,
+                    530,
+                    100
+                ],
+                "expected": [
+                    "特供",
+                    "专项"
+                ]
+            }
+        },
+        "next": [
+            "据点订单不能刷新",
+            "据点订单循环"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5346,
+                "y": 982
+            }
+        }
+    },
+    "普通订单_找第一": {
+        "max_hit": 4,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    49,
+                    36,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "普通订单_找第一_1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5529,
+                "y": 3242
+            }
+        }
+    },
+    "普通订单_找第一_1": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    628,
+                    561,
+                    639,
+                    106
+                ],
+                "template": [
+                    "订单.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 5884,
+                "y": 3248
+            }
+        }
+    },
+    "榨干_找店1": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    620,
+                    155,
+                    225,
+                    73
+                ],
+                "expected": [
+                    "甜品"
+                ]
+            }
+        },
+        "next": [
+            "榨干_提交"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6383,
+                "y": 1355
+            }
+        }
+    },
+    "榨干_找店": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    620,
+                    155,
+                    225,
+                    73
+                ],
+                "expected": [
+                    "甜品"
+                ]
+            }
+        },
+        "inverse": true,
+        "next": [
+            "榨干_找店1",
+            "榨干_向右找"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5965,
+                "y": 1714
+            }
+        }
+    },
+    "榨干_提交": {
+        "next": [
+            "据点订单能提交_副本1",
+            "据点订单不能提交_副本1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6895,
+                "y": 1598
+            }
+        }
+    },
+    "据点订单不能刷新_副本1": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    1082,
+                    71,
+                    54,
+                    30
+                ],
+                "expected": [
+                    "^0/"
+                ]
+            }
+        },
+        "next": [
+            "据点收菜完成标记"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7595,
+                "y": 2022
+            }
+        }
+    },
+    "据点订单不能提交_副本1": {
+        "max_hit": 30,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    600,
+                    511,
+                    400,
+                    86
+                ],
+                "template": [
+                    "据点订单不提交.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    93,
+                    -287,
+                    -33,
+                    -13
+                ]
+            }
+        },
+        "next": [
+            "据点订单能提交_副本1",
+            "据点订单不能刷新_副本1",
+            "据点订单不能提交_副本1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7599,
+                "y": 1571
+            }
+        }
+    },
+    "据点订单能提交_副本1": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    600,
+                    511,
+                    400,
+                    86
+                ],
+                "template": [
+                    "据点提交.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "榨干_提交"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7629,
+                "y": 1121
+            }
+        }
+    },
+    "据点订单不能提交_副本2": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    97,
+                    507,
+                    233,
+                    89
+                ],
+                "template": [
+                    "据点订单不提交.png"
+                ]
+            }
+        },
+        "next": [
+            "普通订单_找第一"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5663,
+                "y": 2814
+            }
+        }
+    },
+    "据点订单能提交_副本2": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    97,
+                    511,
+                    236,
+                    86
+                ],
+                "template": [
+                    "据点提交.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 5671,
+                "y": 2449
+            }
+        }
+    },
+    "不能提交循环终点": {
+        "$__mpe_code": {
+            "position": {
+                "x": 6502,
+                "y": 809
             }
         }
     }

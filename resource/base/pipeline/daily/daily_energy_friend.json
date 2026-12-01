@@ -3,30 +3,46 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1781100093816,
+            "lastSyncTime": 1785601208953,
             "isModifiedExternally": false,
             "filePath": "D:\\MaaPeng\\resource\\base\\pipeline\\daily\\daily_energy_friend.json",
             "savedViewport": {
-                "x": -270,
-                "y": 225,
-                "zoom": 0.43
+                "x": -774,
+                "y": 107,
+                "zoom": 0.99
             },
             "filename": "daily_energy_friend",
-            "version": "v1.6.1"
+            "version": "v1.7.4"
+        }
+    },
+    "$__mpe_external_stop_daily_energy_friend": {
+        "$__mpe_code": {
+            "position": {
+                "x": 1612,
+                "y": 226
+            }
+        }
+    },
+    "$__mpe_external_导航回主页面_daily_energy_friend": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 12
+            }
         }
     },
     "好友体力领取": {
         "recognition": {
-            "type": "TemplateMatch",
+            "type": "OCR",
             "param": {
                 "roi": [
-                    965,
-                    592,
-                    303,
-                    95
+                    973,
+                    602,
+                    268,
+                    93
                 ],
-                "template": [
-                    "energy/好友体力领取.png"
+                "expected": [
+                    "赠礼取送"
                 ]
             }
         },
@@ -34,7 +50,7 @@
             "type": "Click"
         },
         "timeout": 3000,
-        "focus": "好友体力领取完成",
+        "focus": "✅好友体力领取完成",
         "next": [
             "好友领取_点击"
         ],
@@ -135,22 +151,6 @@
             "position": {
                 "x": 332,
                 "y": 152
-            }
-        }
-    },
-    "$__mpe_external_stop_daily_energy_friend": {
-        "$__mpe_code": {
-            "position": {
-                "x": 1612,
-                "y": 226
-            }
-        }
-    },
-    "$__mpe_external_导航回主页面_daily_energy_friend": {
-        "$__mpe_code": {
-            "position": {
-                "x": 332,
-                "y": 12
             }
         }
     }

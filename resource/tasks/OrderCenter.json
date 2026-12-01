@@ -1,104 +1,244 @@
 {
-	"task": [
-		{
-			"name": "🥬据点收菜",
-			"entry": "进入据点",
-			"default_check": true,
-			"option": ["是否交付据点订单", "是否交付普通订单"]
-		}
-	],
-	"option": {
-		"是否交付据点订单": {
-			"type": "switch",
-			"cases": [
-				{
-					"name": "否",
-					"pipeline_override": {
-						"据点收取完成": {
-							"next": ["stop"]
-						}
-					}
-				},
-				{
-					"name": "是",
-					"pipeline_override": {
-						"据点收取完成": {
-							"next": ["据点订单前置"]
-						}
-					}
-				}
-			]
-		},
-		"是否交付普通订单": {
-			"type": "switch",
-			"cases": [
-				{
-					"name": "否",
-					"pipeline_override": {
-						"普通订单": {
-							"enabled": false
-						}
-					}
-				},
-				{
-					"name": "是",
-					"pipeline_override": {},
-					"option": ["榨干指定店铺"]
-				}
-			]
-		},
-		"榨干指定店铺": {
-			"type": "select",
-			"default_case": "不榨",
-			"cases": [
-				{
-					"name": "不榨",
-					"pipeline_override": {
-						"刷新指定店铺": {
-							"enabled": false
-						}
-					}
-				},
-				{
-					"name": "甜品屋",
-					"pipeline_override": {
-						"刷新指定店铺": {
-							"action": {
-								"type": "Click",
-								"param": {
-									"target": [531, 255, 1, 1]
-								}
-							}
-						}
-					}
-				},
-				{
-					"name": "餐厅",
-					"pipeline_override": {
-						"刷新指定店铺": {
-							"action": {
-								"type": "Click",
-								"param": {
-									"target": [773, 255, 1, 1]
-								}
-							}
-						}
-					}
-				},
-				{
-					"name": "武器加工厂",
-					"pipeline_override": {
-						"刷新指定店铺": {
-							"action": {
-								"type": "Click",
-								"param": {
-									"target": [1015, 255, 1, 1]
-								}
-							}
-						}
-					}
-				}
-			]
-		}
-	}
+    "task": [
+        {
+            "name": "🥬据点收菜",
+            "entry": "进入据点",
+            "default_check": true,
+            "option": [
+                "是否收取据点物资",
+                "是否按15级表格排产",
+                "是否加速零件生产",
+                "是否交付据点订单",
+                "是否交付普通订单"
+            ]
+        }
+    ],
+    "option": {
+        "是否收取据点物资": {
+            "type": "switch",
+            "default_case": "是",
+            "cases": [
+                {
+                    "name": "否",
+                    "pipeline_override": {
+                        "据点一键领取": {
+                            "enabled": false
+                        },
+                        "据点巡逻惊喜领取": {
+                            "enabled": false
+                        }
+                    }
+                },
+                {
+                    "name": "是",
+                    "pipeline_override": {}
+                }
+            ]
+        },
+        "是否按15级表格排产": {
+            "type": "switch",
+            "default_case": "否",
+            "description": "收取据点物资后，不沿用原配方，按15级固定表格重新安排全部生产与加工；仅适用于据点15级及以上",
+            "cases": [
+                {
+                    "name": "否",
+                    "pipeline_override": {}
+                },
+                {
+                    "name": "是",
+                    "pipeline_override": {
+                        "据点一键领取": {
+                            "next": [
+                                "据点排产_收菜点确认"
+                            ]
+                        },
+                        "据点好感弹窗领取1": {
+                            "next": [
+                                "据点巡逻惊喜领取",
+                                "据点排产_进入管理",
+                                "据点零件加速_进入加工入口",
+                                "据点收取完成"
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        "是否加速零件生产": {
+            "type": "switch",
+            "default_case": "Yes",
+            "description": "使用游戏内免费道具加速零件生产，累计使用6次；默认开启，不消耗金砖",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "label": "是",
+                    "pipeline_override": {}
+                },
+                {
+                    "name": "No",
+                    "label": "否",
+                    "pipeline_override": {
+                        "据点零件加速_进入加工入口": {
+                            "enabled": false
+                        }
+                    }
+                }
+            ]
+        },
+        "是否交付据点订单": {
+            "type": "switch",
+            "cases": [
+                {
+                    "name": "否",
+                    "pipeline_override": {
+                        "据点收取完成": {
+                            "next": [
+                                "据点收菜完成标记"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "是",
+                    "pipeline_override": {
+                        "据点收取完成": {
+                            "next": [
+                                "据点订单前置"
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        "是否交付普通订单": {
+            "type": "switch",
+            "cases": [
+                {
+                    "name": "否",
+                    "pipeline_override": {
+                        "清空可提交订单": {
+                            "enabled": false
+                        }
+                    }
+                },
+                {
+                    "name": "是",
+                    "pipeline_override": {},
+                    "option": [
+                        "榨干指定店铺"
+                    ]
+                }
+            ],
+            "description": "进入普通订单阶段后，按第一格店名判断；开始提交后持续提交第一格，直到不能提交，再刷新并返回上层判断。"
+        },
+        "榨干指定店铺": {
+            "type": "select",
+            "default_case": "不榨",
+            "cases": [
+                {
+                    "name": "不榨",
+                    "pipeline_override": {
+                        "普通订单_进入指定店铺": {
+                            "next": [
+                                "据点收菜完成标记"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "首饰定制店",
+                    "pipeline_override": {
+                        "榨干_找店": {
+                            "recognition": {
+                                "param": {
+                                    "expected": [
+                                        "首饰"
+                                    ]
+                                }
+                            }
+                        },
+                        "榨干_找店1": {
+                            "recognition": {
+                                "param": {
+                                    "expected": [
+                                        "首饰"
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "甜品屋",
+                    "pipeline_override": {
+                        "榨干_找店": {
+                            "recognition": {
+                                "param": {
+                                    "expected": [
+                                        "甜品"
+                                    ]
+                                }
+                            }
+                        },
+                        "榨干_找店1": {
+                            "recognition": {
+                                "param": {
+                                    "expected": [
+                                        "甜品"
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "餐厅",
+                    "pipeline_override": {
+                        "榨干_找店": {
+                            "recognition": {
+                                "param": {
+                                    "expected": [
+                                        "餐厅"
+                                    ]
+                                }
+                            }
+                        },
+                        "榨干_找店1": {
+                            "recognition": {
+                                "param": {
+                                    "expected": [
+                                        "餐厅"
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "武器加工厂",
+                    "pipeline_override": {
+                        "榨干_找店": {
+                            "recognition": {
+                                "param": {
+                                    "expected": [
+                                        "武器"
+                                    ]
+                                }
+                            }
+                        },
+                        "榨干_找店1": {
+                            "recognition": {
+                                "param": {
+                                    "expected": [
+                                        "武器"
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                }
+            ],
+            "description": "将所选店铺滑到第一格，持续提交；不能提交时刷新，刷新次数耗尽后结束。"
+        }
+    }
 }

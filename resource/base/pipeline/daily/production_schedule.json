@@ -1,0 +1,5991 @@
+{
+    "$__mpe_config_production_schedule": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1790524741223,
+            "isModifiedExternally": false,
+            "isDeleted": false,
+            "filePath": "\\\\?\\D:\\MaaPeng\\resource\\base\\pipeline\\daily\\production_schedule.json",
+            "savedViewport": {
+                "x": -56551,
+                "y": -585,
+                "zoom": 0.86
+            },
+            "filename": "production_schedule",
+            "version": "v2.0.1"
+        }
+    },
+    "$__mpe_external_据点好感弹窗_production_schedule": {
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 132
+            }
+        }
+    },
+    "$__mpe_external_据点收取完成_production_schedule": {
+        "$__mpe_code": {
+            "position": {
+                "x": 66572,
+                "y": 1070
+            }
+        }
+    },
+    "$__mpe_external_据点零件加速_进入加工入口_production_schedule": {
+        "$__mpe_code": {
+            "position": {
+                "x": 66572,
+                "y": 1210
+            }
+        }
+    },
+    "据点排产_关闭管理": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1115,
+                    125,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1200,
+        "next": [
+            "据点排产_确认回到据点"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 65932,
+                "y": 1041
+            }
+        }
+    },
+    "据点排产_关闭返还物品": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    640,
+                    600,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 650,
+        "$__mpe_code": {
+            "position": {
+                "x": 63359,
+                "y": 371
+            }
+        }
+    },
+    "据点排产_农场_取消一个": {
+        "max_hit": 8,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    175,
+                    500,
+                    490,
+                    55
+                ],
+                "template": [
+                    "据点排产取消.png"
+                ],
+                "threshold": 0.75
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_提示"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2252,
+                "y": 344
+            }
+        }
+    },
+    "据点排产_农场_材料归顶": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    200
+                ],
+                "end": [
+                    [
+                        1000,
+                        500
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 250,
+        "post_delay": 400,
+        "next": [
+            "据点排产_农场_橙子_1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1955,
+                "y": 765
+            }
+        }
+    },
+    "据点排产_农场_橄榄": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    321,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_农场_第3组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3532,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_农场_橙子_1": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    199,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_农场_第1组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2252,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_农场_橙子_2": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1012,
+                    204,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_农场_第2组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2892,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_农场_清空未完成": {
+        "next": [
+            "[JumpBack]据点排产_农场_取消一个",
+            "据点排产_农场_材料归顶"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1612,
+                "y": 827
+            }
+        }
+    },
+    "据点排产_农场_番茄_1": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1127,
+                    264,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_农场_第4组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4492,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_农场_番茄_2": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1001,
+                    264,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "据点排产_农场_第5组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5132,
+                "y": 742
+            }
+        }
+    },
+    "据点排产_农场_第1组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "据点排产_农场_橙子_2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2572,
+                "y": 790
+            }
+        }
+    },
+    "据点排产_农场_第2组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "focus": "",
+        "next": [
+            "据点排产_农场_橄榄"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3212,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_农场_第3组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "据点排产_农场_第4组_翻到bottom"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3852,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_农场_第4组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "据点排产_农场_番茄_2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4812,
+                "y": 790
+            }
+        }
+    },
+    "据点排产_农场_第4组_翻到bottom": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    430
+                ],
+                "end": [
+                    [
+                        1000,
+                        200
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "post_delay": 400,
+        "next": [
+            "据点排产_农场_番茄_1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4172,
+                "y": 774
+            }
+        }
+    },
+    "据点排产_农场_第5组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_小麦_1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5572,
+                "y": 778
+            }
+        }
+    },
+    "据点排产_农场_第6组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_农场_返回列表"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6412,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_农场_返回列表": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    53,
+                    40,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "据点排产_牧场_进入"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6732,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_农场_进入": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1081,
+                    223,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "据点排产_农场_进入编辑"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 972,
+                "y": 767
+            }
+        }
+    },
+    "据点排产_农场_进入编辑": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    400,
+                    560,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 300,
+        "next": [
+            "据点排产_农场_清空未完成"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1292,
+                "y": 792
+            }
+        }
+    },
+    "据点排产_切换加工页": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    383,
+                    116,
+                    119,
+                    45
+                ],
+                "expected": [
+                    "加工"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    460,
+                    140,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 700,
+        "next": [
+            "据点排产_加工列表归顶"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 24332,
+                "y": 859
+            }
+        }
+    },
+    "据点排产_加工列表到底": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    349,
+                    114,
+                    172,
+                    49
+                ],
+                "expected": [
+                    "加工"
+                ]
+            }
+        },
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    650,
+                    560
+                ],
+                "end": [
+                    [
+                        650,
+                        200
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 3,
+        "repeat_delay": 250,
+        "post_delay": 400,
+        "next": [
+            "据点排产_餐厅_进入"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 45772,
+                "y": 813
+            }
+        }
+    },
+    "据点排产_加工列表归顶": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    650,
+                    200
+                ],
+                "end": [
+                    [
+                        650,
+                        560
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 3,
+        "repeat_delay": 250,
+        "post_delay": 400,
+        "next": [
+            "据点排产_素食加工厂_进入"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 24652,
+                "y": 772
+            }
+        }
+    },
+    "据点排产_宝石打磨工坊_取消一个": {
+        "max_hit": 8,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    175,
+                    500,
+                    490,
+                    55
+                ],
+                "template": [
+                    "据点排产取消.png"
+                ],
+                "threshold": 0.75
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_提示"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 40972,
+                "y": 415
+            }
+        }
+    },
+    "据点排产_宝石打磨工坊_材料归顶": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    200
+                ],
+                "end": [
+                    [
+                        1000,
+                        500
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 250,
+        "post_delay": 400,
+        "next": [
+            "据点排产_宝石打磨工坊_第1组_选材料1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 40652,
+                "y": 813
+            }
+        }
+    },
+    "据点排产_宝石打磨工坊_清空未完成": {
+        "next": [
+            "[JumpBack]据点排产_宝石打磨工坊_取消一个",
+            "据点排产_宝石打磨工坊_材料归顶"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 40332,
+                "y": 857
+            }
+        }
+    },
+    "据点排产_宝石打磨工坊_第1组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 550,
+        "post_delay": 250,
+        "next": [
+            "据点排产_宝石打磨工坊_第2组_选材料2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 41292,
+                "y": 861
+            }
+        }
+    },
+    "据点排产_宝石打磨工坊_第1组_选材料1": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1127,
+                    439,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_宝石打磨工坊_第1组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 40972,
+                "y": 893
+            }
+        }
+    },
+    "据点排产_宝石打磨工坊_第2组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_宝石打磨工坊_第3组_选材料3"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 41932,
+                "y": 893
+            }
+        }
+    },
+    "据点排产_宝石打磨工坊_第2组_选材料2": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    321,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_宝石打磨工坊_第2组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 41612,
+                "y": 893
+            }
+        }
+    },
+    "据点排产_宝石打磨工坊_第3组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_宝石打磨工坊_第4组_翻到bottom"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 42572,
+                "y": 893
+            }
+        }
+    },
+    "据点排产_宝石打磨工坊_第3组_选材料3": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1140,
+                    202,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_宝石打磨工坊_第3组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 42252,
+                "y": 893
+            }
+        }
+    },
+    "据点排产_宝石打磨工坊_第4组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 200,
+        "post_delay": 250,
+        "next": [
+            "据点排产_宝石打磨工坊_第5组_选材料2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 43604,
+                "y": 992
+            }
+        }
+    },
+    "据点排产_宝石打磨工坊_第4组_翻到bottom": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    430
+                ],
+                "end": [
+                    [
+                        1000,
+                        200
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 200,
+        "post_delay": 400,
+        "next": [
+            "据点排产_宝石打磨工坊_第4组_选材料4"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 42892,
+                "y": 845
+            }
+        }
+    },
+    "据点排产_宝石打磨工坊_第4组_选材料4": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1140,
+                    387,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_宝石打磨工坊_第4组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 43212,
+                "y": 893
+            }
+        }
+    },
+    "据点排产_宝石打磨工坊_第5组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_宝石打磨工坊_返回列表"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 44492,
+                "y": 893
+            }
+        }
+    },
+    "据点排产_宝石打磨工坊_第5组_选材料2": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1006,
+                    377,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_宝石打磨工坊_第5组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 44172,
+                "y": 893
+            }
+        }
+    },
+    "据点排产_宝石打磨工坊_返回列表": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    53,
+                    40,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "据点排产_加工列表到底"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 45452,
+                "y": 893
+            }
+        }
+    },
+    "据点排产_宝石打磨工坊_进入": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    273,
+                    178,
+                    206,
+                    427
+                ],
+                "expected": [
+                    "宝石打磨工坊"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1083,
+                    562,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "据点排产_宝石打磨工坊_进入编辑"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 39692,
+                "y": 790
+            }
+        }
+    },
+    "据点排产_宝石打磨工坊_进入编辑": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    400,
+                    560,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 300,
+        "next": [
+            "据点排产_宝石打磨工坊_清空未完成"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 40012,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_宝石物流公司_取消一个": {
+        "max_hit": 8,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    175,
+                    500,
+                    490,
+                    55
+                ],
+                "template": [
+                    "据点排产取消.png"
+                ],
+                "threshold": 0.75
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_提示"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 18572,
+                "y": 374
+            }
+        }
+    },
+    "据点排产_宝石物流公司_材料归顶": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    200
+                ],
+                "end": [
+                    [
+                        1000,
+                        500
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 250,
+        "post_delay": 400,
+        "next": [
+            "据点排产_宝石物流公司_第1组_选材料1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 18252,
+                "y": 772
+            }
+        }
+    },
+    "据点排产_宝石物流公司_清空未完成": {
+        "next": [
+            "[JumpBack]据点排产_宝石物流公司_取消一个",
+            "据点排产_宝石物流公司_材料归顶"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 17932,
+                "y": 857
+            }
+        }
+    },
+    "据点排产_宝石物流公司_第1组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "据点排产_宝石物流公司_第2组_选材料2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 18892,
+                "y": 820
+            }
+        }
+    },
+    "据点排产_宝石物流公司_第1组_选材料1": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    199,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_宝石物流公司_第1组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 18572,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_宝石物流公司_第2组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_宝石物流公司_第3组_选材料3"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 19532,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_宝石物流公司_第2组_选材料2": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    321,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_宝石物流公司_第2组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 19212,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_宝石物流公司_第3组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 200,
+        "post_delay": 250,
+        "next": [
+            "据点排产_宝石物流公司_第4组_翻到bottom"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 20172,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_宝石物流公司_第3组_选材料3": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    443,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_宝石物流公司_第3组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 19852,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_宝石物流公司_第4组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 200,
+        "post_delay": 250,
+        "next": [
+            "据点排产_宝石物流公司_第5组_选材料2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 21132,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_宝石物流公司_第4组_翻到bottom": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    430
+                ],
+                "end": [
+                    [
+                        1000,
+                        200
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 200,
+        "post_delay": 400,
+        "next": [
+            "据点排产_宝石物流公司_第4组_选材料4"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 20492,
+                "y": 804
+            }
+        }
+    },
+    "据点排产_宝石物流公司_第4组_选材料4": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1140,
+                    377,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_宝石物流公司_第4组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 20812,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_宝石物流公司_第5组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_宝石物流公司_返回列表"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 22092,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_宝石物流公司_第5组_选材料2": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1011,
+                    393,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_宝石物流公司_第5组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 21772,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_宝石物流公司_返回列表": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    53,
+                    40,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "据点排产_切换加工页"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 24012,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_宝石物流公司_进入": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    273,
+                    178,
+                    206,
+                    427
+                ],
+                "expected": [
+                    "宝石物流公司"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1091,
+                    557,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "据点排产_宝石物流公司_进入编辑"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 17292,
+                "y": 790
+            }
+        }
+    },
+    "据点排产_宝石物流公司_进入编辑": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    400,
+                    560,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 300,
+        "next": [
+            "据点排产_宝石物流公司_清空未完成"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 17612,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_小麦_1": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1129,
+                    385,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_小麦_1_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6092,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_小麦_1_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 550,
+        "post_delay": 250,
+        "next": [
+            "据点排产_小麦_2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6384,
+                "y": 1135
+            }
+        }
+    },
+    "据点排产_小麦_2": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1012,
+                    390,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_农场_第6组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6723,
+                "y": 1227
+            }
+        }
+    },
+    "据点排产_打开生产页": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    260,
+                    140,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 700,
+        "next": [
+            "据点排产_生产列表归顶"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 799
+            }
+        }
+    },
+    "据点排产_提示": {
+        "pre_wait_freezes": 100,
+        "next": [
+            "据点排产_确认",
+            "据点排产_关闭返还物品"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 62748,
+                "y": 326
+            }
+        }
+    },
+    "据点排产_收菜点确认": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    380,
+                    570,
+                    220,
+                    80
+                ],
+                "expected": [
+                    "确认"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1200,
+        "focus": {
+            "Node.Action.Succeeded": "据点收菜：不再次生产，改为按表格重排"
+        },
+        "next": [
+            "据点好感弹窗"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 12
+            }
+        }
+    },
+    "据点排产_武器加工厂_取消一个": {
+        "max_hit": 8,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    175,
+                    500,
+                    490,
+                    55
+                ],
+                "template": [
+                    "据点排产取消.png"
+                ],
+                "threshold": 0.75
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_提示"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 57612,
+                "y": 465
+            }
+        }
+    },
+    "据点排产_武器加工厂_材料归顶": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    200
+                ],
+                "end": [
+                    [
+                        1000,
+                        500
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 250,
+        "post_delay": 400,
+        "next": [
+            "据点排产_武器加工厂_第1组_选材料1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 57292,
+                "y": 863
+            }
+        }
+    },
+    "据点排产_武器加工厂_清空未完成": {
+        "next": [
+            "[JumpBack]据点排产_武器加工厂_取消一个",
+            "据点排产_武器加工厂_材料归顶"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 56972,
+                "y": 948
+            }
+        }
+    },
+    "据点排产_武器加工厂_第1组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 200,
+        "post_delay": 250,
+        "next": [
+            "据点排产_武器加工厂_第2组_选材料2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 57932,
+                "y": 943
+            }
+        }
+    },
+    "据点排产_武器加工厂_第1组_选材料1": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    199,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_武器加工厂_第1组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 57612,
+                "y": 943
+            }
+        }
+    },
+    "据点排产_武器加工厂_第2组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 200,
+        "post_delay": 250,
+        "next": [
+            "据点排产_武器加工厂_第3组_选材料3"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 58572,
+                "y": 943
+            }
+        }
+    },
+    "据点排产_武器加工厂_第2组_选材料2": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    321,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_武器加工厂_第2组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 58252,
+                "y": 943
+            }
+        }
+    },
+    "据点排产_武器加工厂_第3组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 550,
+        "post_delay": 250,
+        "next": [
+            "据点排产_武器加工厂_第4组_翻到bottom"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 59212,
+                "y": 911
+            }
+        }
+    },
+    "据点排产_武器加工厂_第3组_选材料3": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    443,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_武器加工厂_第3组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 58892,
+                "y": 943
+            }
+        }
+    },
+    "据点排产_武器加工厂_第4组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "据点排产_武器加工厂_第5组_选材料5"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 60172,
+                "y": 911
+            }
+        }
+    },
+    "据点排产_武器加工厂_第4组_翻到bottom": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    430
+                ],
+                "end": [
+                    [
+                        1000,
+                        200
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 200,
+        "post_delay": 400,
+        "next": [
+            "据点排产_武器加工厂_第4组_选材料4"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 59532,
+                "y": 895
+            }
+        }
+    },
+    "据点排产_武器加工厂_第4组_选材料4": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1001,
+                    269,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_武器加工厂_第4组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 59852,
+                "y": 943
+            }
+        }
+    },
+    "据点排产_武器加工厂_第5组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "据点排产_武器加工厂_返回列表"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 60812,
+                "y": 911
+            }
+        }
+    },
+    "据点排产_武器加工厂_第5组_选材料5": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    388,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_武器加工厂_第5组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 60492,
+                "y": 943
+            }
+        }
+    },
+    "据点排产_武器加工厂_返回列表": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    53,
+                    40,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "据点排产_首饰定制店_进入"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 61132,
+                "y": 943
+            }
+        }
+    },
+    "据点排产_武器加工厂_进入": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    273,
+                    178,
+                    206,
+                    427
+                ],
+                "expected": [
+                    "武器加工厂"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1091,
+                    418,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "据点排产_武器加工厂_进入编辑"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 56332,
+                "y": 881
+            }
+        }
+    },
+    "据点排产_武器加工厂_进入编辑": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    400,
+                    560,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 300,
+        "next": [
+            "据点排产_武器加工厂_清空未完成"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 56652,
+                "y": 913
+            }
+        }
+    },
+    "据点排产_牧场_取消一个": {
+        "max_hit": 8,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    175,
+                    500,
+                    490,
+                    55
+                ],
+                "template": [
+                    "据点排产取消.png"
+                ],
+                "threshold": 0.75
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_提示"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 8332,
+                "y": 374
+            }
+        }
+    },
+    "据点排产_牧场_材料归顶": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    200
+                ],
+                "end": [
+                    [
+                        1000,
+                        500
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 250,
+        "post_delay": 400,
+        "next": [
+            "据点排产_牧场_蜂巢_1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 8012,
+                "y": 772
+            }
+        }
+    },
+    "据点排产_牧场_清空未完成": {
+        "next": [
+            "[JumpBack]据点排产_牧场_取消一个",
+            "据点排产_牧场_材料归顶"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7692,
+                "y": 857
+            }
+        }
+    },
+    "据点排产_牧场_第1组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_牧场_蜂巢_2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 8652,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_牧场_蜂巢_1": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    199,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_牧场_第1组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 8332,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_牧场_第2组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "据点排产_牧场_第3组_选材料3"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 9292,
+                "y": 820
+            }
+        }
+    },
+    "据点排产_牧场_第2组_选材料2": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    321,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_牧场_第2组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 8972,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_牧场_第3组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_牧场_第4组_翻到bottom"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 9932,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_牧场_第3组_选材料3": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    443,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_牧场_第3组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 9612,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_牧场_第4组_翻到bottom": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    430
+                ],
+                "end": [
+                    [
+                        1000,
+                        200
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 200,
+        "post_delay": 400,
+        "next": [
+            "据点排产_牧场_牛奶_1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 10252,
+                "y": 804
+            }
+        }
+    },
+    "据点排产_牧场_牛奶_1": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    265,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_牧场_第4组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 10563,
+                "y": 871
+            }
+        }
+    },
+    "据点排产_牧场_第5组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "据点排产_牧场_返回列表"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 11532,
+                "y": 820
+            }
+        }
+    },
+    "据点排产_牧场_第5组_选材料5": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    388,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_牧场_第5组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 11212,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_牧场_返回列表": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    53,
+                    40,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "据点排产_矿产物流公司_进入"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 11852,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_牧场_进入": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    273,
+                    178,
+                    206,
+                    427
+                ],
+                "expected": [
+                    "牧场"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1091,
+                    336,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "据点排产_牧场_进入编辑"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7052,
+                "y": 797
+            }
+        }
+    },
+    "据点排产_牧场_进入编辑": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    400,
+                    560,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 300,
+        "next": [
+            "据点排产_牧场_清空未完成"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7372,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_甜品屋_取消一个": {
+        "max_hit": 8,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    175,
+                    500,
+                    490,
+                    55
+                ],
+                "template": [
+                    "据点排产取消.png"
+                ],
+                "threshold": 0.75
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_提示"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 52492,
+                "y": 435
+            }
+        }
+    },
+    "据点排产_甜品屋_材料归顶": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    200
+                ],
+                "end": [
+                    [
+                        1000,
+                        500
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 250,
+        "post_delay": 400,
+        "next": [
+            "据点排产_甜品屋_第1组_选材料1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 52172,
+                "y": 833
+            }
+        }
+    },
+    "据点排产_甜品屋_清空未完成": {
+        "next": [
+            "[JumpBack]据点排产_甜品屋_取消一个",
+            "据点排产_甜品屋_材料归顶"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 51852,
+                "y": 846
+            }
+        }
+    },
+    "据点排产_甜品屋_第1组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 550,
+        "post_delay": 250,
+        "next": [
+            "据点排产_甜品屋_第2组_选材料2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 52812,
+                "y": 881
+            }
+        }
+    },
+    "据点排产_甜品屋_第1组_选材料1": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    199,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_甜品屋_第1组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 52492,
+                "y": 913
+            }
+        }
+    },
+    "据点排产_甜品屋_第2组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_甜品屋_第3组_选材料3"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 53452,
+                "y": 913
+            }
+        }
+    },
+    "据点排产_甜品屋_第2组_选材料2": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    321,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_甜品屋_第2组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 53132,
+                "y": 913
+            }
+        }
+    },
+    "据点排产_甜品屋_第3组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 550,
+        "post_delay": 250,
+        "next": [
+            "据点排产_甜品屋_第4组_翻到bottom"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 54092,
+                "y": 881
+            }
+        }
+    },
+    "据点排产_甜品屋_第3组_选材料3": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    443,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_甜品屋_第3组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 53772,
+                "y": 913
+            }
+        }
+    },
+    "据点排产_甜品屋_第4组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_甜品屋_第5组_选材料5"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 55052,
+                "y": 913
+            }
+        }
+    },
+    "据点排产_甜品屋_第4组_翻到bottom": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    430
+                ],
+                "end": [
+                    [
+                        1000,
+                        200
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 200,
+        "post_delay": 400,
+        "next": [
+            "据点排产_甜品屋_第4组_选材料4"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 54412,
+                "y": 865
+            }
+        }
+    },
+    "据点排产_甜品屋_第4组_选材料4": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    265,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_甜品屋_第4组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 54732,
+                "y": 913
+            }
+        }
+    },
+    "据点排产_甜品屋_第5组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 550,
+        "post_delay": 250,
+        "next": [
+            "据点排产_甜品屋_返回列表"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 55692,
+                "y": 881
+            }
+        }
+    },
+    "据点排产_甜品屋_第5组_选材料5": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    388,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_甜品屋_第5组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 55372,
+                "y": 913
+            }
+        }
+    },
+    "据点排产_甜品屋_返回列表": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    53,
+                    40,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "据点排产_武器加工厂_进入"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 56012,
+                "y": 913
+            }
+        }
+    },
+    "据点排产_甜品屋_进入": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    273,
+                    178,
+                    206,
+                    427
+                ],
+                "expected": [
+                    "甜品屋"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1083,
+                    300,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "据点排产_甜品屋_进入编辑"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 51212,
+                "y": 786
+            }
+        }
+    },
+    "据点排产_甜品屋_进入编辑": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    400,
+                    560,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 300,
+        "next": [
+            "据点排产_甜品屋_清空未完成"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 51532,
+                "y": 811
+            }
+        }
+    },
+    "据点排产_生产列表归顶": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    709,
+                    117,
+                    161,
+                    49
+                ],
+                "expected": [
+                    "人员情况"
+                ]
+            }
+        },
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    650,
+                    200
+                ],
+                "end": [
+                    [
+                        650,
+                        560
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 250,
+        "post_delay": 400,
+        "next": [
+            "据点排产_农场_进入"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 652,
+                "y": 712
+            }
+        }
+    },
+    "据点排产_矿产物流公司_取消一个": {
+        "max_hit": 8,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    175,
+                    500,
+                    490,
+                    55
+                ],
+                "template": [
+                    "据点排产取消.png"
+                ],
+                "threshold": 0.75
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_提示"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 13452,
+                "y": 1391
+            }
+        }
+    },
+    "据点排产_矿产物流公司_材料归顶": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    200
+                ],
+                "end": [
+                    [
+                        1000,
+                        500
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 250,
+        "post_delay": 400,
+        "next": [
+            "据点排产_矿产物流公司_第1组_选材料1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 13132,
+                "y": 742
+            }
+        }
+    },
+    "据点排产_矿产物流公司_清空未完成": {
+        "next": [
+            "[JumpBack]据点排产_矿产物流公司_取消一个",
+            "据点排产_矿产物流公司_材料归顶"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12812,
+                "y": 887
+            }
+        }
+    },
+    "据点排产_矿产物流公司_第1组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_矿产物流公司_第1组_选材料2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 13772,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_矿产物流公司_第1组_选材料1": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1135,
+                    441,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_矿产物流公司_第1组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 13452,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_矿产物流公司_第2组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "据点排产_矿产物流公司_第3组_选材料3"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 14412,
+                "y": 790
+            }
+        }
+    },
+    "据点排产_矿产物流公司_第2组_选材料2": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    321,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_矿产物流公司_第2组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 14092,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_矿产物流公司_第3组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 550,
+        "post_delay": 250,
+        "next": [
+            "据点排产_矿产物流公司_第4组_翻到bottom"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 15052,
+                "y": 790
+            }
+        }
+    },
+    "据点排产_矿产物流公司_第3组_选材料3": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1135,
+                    192,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_矿产物流公司_第3组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 14732,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_矿产物流公司_第4组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_矿产物流公司_第5组_选材料5"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 16012,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_矿产物流公司_第4组_翻到bottom": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    430
+                ],
+                "end": [
+                    [
+                        1000,
+                        200
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 200,
+        "post_delay": 400,
+        "next": [
+            "据点排产_矿产物流公司_第4组_选材料4"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 15372,
+                "y": 774
+            }
+        }
+    },
+    "据点排产_矿产物流公司_第4组_选材料4": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1135,
+                    382,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_矿产物流公司_第4组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 15692,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_矿产物流公司_第5组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 550,
+        "post_delay": 250,
+        "next": [
+            "据点排产_矿产物流公司_返回列表"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 16652,
+                "y": 790
+            }
+        }
+    },
+    "据点排产_矿产物流公司_第5组_选材料5": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1135,
+                    267,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_矿产物流公司_第5组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 16332,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_矿产物流公司_返回列表": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    53,
+                    40,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "据点排产_宝石物流公司_进入"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 16972,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_矿产物流公司_进入": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    273,
+                    178,
+                    206,
+                    427
+                ],
+                "expected": [
+                    "矿产物流公司"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1086,
+                    449,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "据点排产_矿产物流公司_进入编辑"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12172,
+                "y": 820
+            }
+        }
+    },
+    "据点排产_矿产物流公司_进入编辑": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    400,
+                    560,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 300,
+        "next": [
+            "据点排产_矿产物流公司_清空未完成"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12492,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_确认": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    229,
+                    171,
+                    817,
+                    379
+                ],
+                "template": [
+                    "据点取消.png"
+                ],
+                "threshold": [
+                    0.8
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 700,
+        "next": [
+            "新建节点229"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 63039,
+                "y": 121
+            }
+        }
+    },
+    "据点排产_确认回到据点": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    23,
+                    561,
+                    124,
+                    119
+                ],
+                "template": [
+                    "据点的花.png"
+                ]
+            }
+        },
+        "focus": "✅15级表格排产完成",
+        "next": [
+            "据点零件加速_进入加工入口",
+            "据点收取完成"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 66252,
+                "y": 982
+            }
+        }
+    },
+    "据点排产_素食加工厂_取消一个": {
+        "max_hit": 8,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    175,
+                    500,
+                    490,
+                    55
+                ],
+                "template": [
+                    "据点排产取消.png"
+                ],
+                "threshold": 0.75
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_提示"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 26252,
+                "y": 404
+            }
+        }
+    },
+    "据点排产_素食加工厂_材料归顶": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    200
+                ],
+                "end": [
+                    [
+                        1000,
+                        500
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 250,
+        "post_delay": 400,
+        "next": [
+            "据点排产_素食加工厂_第1组_选材料1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 25932,
+                "y": 802
+            }
+        }
+    },
+    "据点排产_素食加工厂_清空未完成": {
+        "next": [
+            "[JumpBack]据点排产_素食加工厂_取消一个",
+            "据点排产_素食加工厂_材料归顶"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 25612,
+                "y": 887
+            }
+        }
+    },
+    "据点排产_素食加工厂_第1组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "据点排产_素食加工厂_第2组_选材料2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 26572,
+                "y": 850
+            }
+        }
+    },
+    "据点排产_素食加工厂_第1组_选材料1": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    199,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_素食加工厂_第1组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 26252,
+                "y": 882
+            }
+        }
+    },
+    "据点排产_素食加工厂_第2组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_素食加工厂_第3组_选材料3"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 27212,
+                "y": 882
+            }
+        }
+    },
+    "据点排产_素食加工厂_第2组_选材料2": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    321,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_素食加工厂_第2组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 26892,
+                "y": 882
+            }
+        }
+    },
+    "据点排产_素食加工厂_第3组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "据点排产_素食加工厂_橙汁"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 27852,
+                "y": 850
+            }
+        }
+    },
+    "据点排产_素食加工厂_第3组_选材料3": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    443,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_素食加工厂_第3组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 27532,
+                "y": 882
+            }
+        }
+    },
+    "据点排产_素食加工厂_第4组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 550,
+        "post_delay": 250,
+        "next": [
+            "据点排产_素食加工厂_面粉"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 28812,
+                "y": 850
+            }
+        }
+    },
+    "据点排产_素食加工厂_第4组_翻到bottom": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    430
+                ],
+                "end": [
+                    [
+                        1000,
+                        200
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 200,
+        "post_delay": 400,
+        "next": [
+            "据点排产_素食加工厂_第4组_选材料4"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 28172,
+                "y": 834
+            }
+        }
+    },
+    "据点排产_素食加工厂_第4组_选材料4": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    394,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_素食加工厂_第4组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 28492,
+                "y": 882
+            }
+        }
+    },
+    "据点排产_素食加工厂_返回列表": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    45,
+                    40,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "据点排产_肉食加工厂_进入"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 29132,
+                "y": 882
+            }
+        }
+    },
+    "据点排产_素食加工厂_进入": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    273,
+                    178,
+                    206,
+                    427
+                ],
+                "expected": [
+                    "素食加工厂"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1085,
+                    230,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "据点排产_素食加工厂_进入编辑"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 24972,
+                "y": 820
+            }
+        }
+    },
+    "据点排产_素食加工厂_进入编辑": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    400,
+                    560,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 300,
+        "next": [
+            "据点排产_素食加工厂_清空未完成"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 25292,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_肉食加工厂_取消一个": {
+        "max_hit": 8,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    175,
+                    500,
+                    490,
+                    55
+                ],
+                "template": [
+                    "据点排产取消.png"
+                ],
+                "threshold": 0.75
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_提示"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 30732,
+                "y": 1182
+            }
+        }
+    },
+    "据点排产_肉食加工厂_材料归顶": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    200
+                ],
+                "end": [
+                    [
+                        1000,
+                        500
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 250,
+        "post_delay": 400,
+        "next": [
+            "据点排产_肉食加工厂_第1组_选材料1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 30412,
+                "y": 772
+            }
+        }
+    },
+    "据点排产_肉食加工厂_清空未完成": {
+        "next": [
+            "[JumpBack]据点排产_肉食加工厂_取消一个",
+            "据点排产_肉食加工厂_材料归顶"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 30092,
+                "y": 917
+            }
+        }
+    },
+    "据点排产_肉食加工厂_第1组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 200,
+        "post_delay": 250,
+        "next": [
+            "据点排产_肉食加工厂_第2组_选材料2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 31052,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_肉食加工厂_第1组_选材料1": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    199,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_肉食加工厂_第1组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 30732,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_肉食加工厂_第2组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_肉食加工厂_第3组_选材料3"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 31692,
+                "y": 820
+            }
+        }
+    },
+    "据点排产_肉食加工厂_第2组_选材料2": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    321,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_肉食加工厂_第2组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 31372,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_肉食加工厂_第3组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_肉食加工厂_第4组_翻到bottom"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 32332,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_肉食加工厂_第3组_选材料3": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    443,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_肉食加工厂_第3组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 32012,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_肉食加工厂_第4组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 200,
+        "post_delay": 250,
+        "next": [
+            "据点排产_肉食加工厂_奶酪"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 33292,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_肉食加工厂_第4组_翻到bottom": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    430
+                ],
+                "end": [
+                    [
+                        1000,
+                        200
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 200,
+        "post_delay": 400,
+        "next": [
+            "据点排产_肉食加工厂_第4组_选材料4"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 32652,
+                "y": 804
+            }
+        }
+    },
+    "据点排产_肉食加工厂_第4组_选材料4": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    265,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_肉食加工厂_第4组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 32972,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_肉食加工厂_第5组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "据点排产_肉食加工厂_返回列表"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 33932,
+                "y": 820
+            }
+        }
+    },
+    "据点排产_肉食加工厂_第5组_选材料5": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    388,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_肉食加工厂_第5组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 33612,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_肉食加工厂_返回列表": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    53,
+                    40,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "据点排产_零件加工厂_进入"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 34252,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_肉食加工厂_进入": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    273,
+                    178,
+                    206,
+                    427
+                ],
+                "expected": [
+                    "肉食加工厂"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1086,
+                    345,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "据点排产_肉食加工厂_进入编辑"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 29452,
+                "y": 850
+            }
+        }
+    },
+    "据点排产_肉食加工厂_进入编辑": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    400,
+                    560,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 300,
+        "next": [
+            "据点排产_肉食加工厂_清空未完成"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 29772,
+                "y": 882
+            }
+        }
+    },
+    "据点排产_进入管理": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    23,
+                    561,
+                    124,
+                    119
+                ],
+                "template": [
+                    "据点的花.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    80,
+                    438,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1200,
+        "next": [
+            "据点排产_打开生产页"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 725
+            }
+        }
+    },
+    "据点排产_零件加工厂_取消一个": {
+        "max_hit": 8,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    175,
+                    500,
+                    490,
+                    55
+                ],
+                "template": [
+                    "据点排产取消.png"
+                ],
+                "threshold": 0.75
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_提示"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 35852,
+                "y": 1152
+            }
+        }
+    },
+    "据点排产_零件加工厂_材料归顶": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    200
+                ],
+                "end": [
+                    [
+                        1000,
+                        500
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 250,
+        "post_delay": 400,
+        "next": [
+            "据点排产_零件加工厂_第1组_选材料1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 35532,
+                "y": 742
+            }
+        }
+    },
+    "据点排产_零件加工厂_清空未完成": {
+        "next": [
+            "[JumpBack]据点排产_零件加工厂_取消一个",
+            "据点排产_零件加工厂_材料归顶"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 35212,
+                "y": 887
+            }
+        }
+    },
+    "据点排产_零件加工厂_第1组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_零件加工厂_第2组_选材料2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 36172,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_零件加工厂_第1组_选材料1": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1132,
+                    315,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_零件加工厂_第1组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 35852,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_零件加工厂_第2组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 550,
+        "post_delay": 250,
+        "next": [
+            "据点排产_零件加工厂_第3组_选材料3"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 36812,
+                "y": 790
+            }
+        }
+    },
+    "据点排产_零件加工厂_第2组_选材料2": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1140,
+                    195,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_零件加工厂_第2组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 36492,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_零件加工厂_第3组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 550,
+        "post_delay": 250,
+        "next": [
+            "据点排产_零件加工厂_第4组_翻到bottom"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 37452,
+                "y": 790
+            }
+        }
+    },
+    "据点排产_零件加工厂_第3组_选材料3": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    443,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_零件加工厂_第3组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 37132,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_零件加工厂_第4组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_零件加工厂_第5组_选材料5"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 38412,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_零件加工厂_第4组_翻到bottom": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    430
+                ],
+                "end": [
+                    [
+                        1000,
+                        200
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 200,
+        "post_delay": 400,
+        "next": [
+            "据点排产_零件加工厂_第4组_选材料4"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 37772,
+                "y": 774
+            }
+        }
+    },
+    "据点排产_零件加工厂_第4组_选材料4": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1124,
+                    387,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_零件加工厂_第4组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 38092,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_零件加工厂_第5组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 550,
+        "post_delay": 250,
+        "next": [
+            "据点排产_零件加工厂_返回列表"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 39052,
+                "y": 790
+            }
+        }
+    },
+    "据点排产_零件加工厂_第5组_选材料5": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1137,
+                    259,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_零件加工厂_第5组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 38732,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_零件加工厂_返回列表": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    53,
+                    40,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "据点排产_宝石打磨工坊_进入"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 39372,
+                "y": 822
+            }
+        }
+    },
+    "据点排产_零件加工厂_进入": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    273,
+                    178,
+                    206,
+                    427
+                ],
+                "expected": [
+                    "零件加工厂"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1086,
+                    465,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "据点排产_零件加工厂_进入编辑"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 34572,
+                "y": 820
+            }
+        }
+    },
+    "据点排产_零件加工厂_进入编辑": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    400,
+                    560,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 300,
+        "next": [
+            "据点排产_零件加工厂_清空未完成"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 34892,
+                "y": 852
+            }
+        }
+    },
+    "据点排产_餐厅_取消一个": {
+        "max_hit": 8,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    175,
+                    500,
+                    490,
+                    55
+                ],
+                "template": [
+                    "据点排产取消.png"
+                ],
+                "threshold": 0.75
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_提示"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 47372,
+                "y": 1141
+            }
+        }
+    },
+    "据点排产_餐厅_材料归顶": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    200
+                ],
+                "end": [
+                    [
+                        1000,
+                        500
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 250,
+        "post_delay": 400,
+        "next": [
+            "据点排产_餐厅_第1组_选材料1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 47052,
+                "y": 731
+            }
+        }
+    },
+    "据点排产_餐厅_清空未完成": {
+        "next": [
+            "[JumpBack]据点排产_餐厅_取消一个",
+            "据点排产_餐厅_材料归顶"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 46732,
+                "y": 928
+            }
+        }
+    },
+    "据点排产_餐厅_第1组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 550,
+        "post_delay": 250,
+        "next": [
+            "据点排产_餐厅_第2组_选材料2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 47692,
+                "y": 779
+            }
+        }
+    },
+    "据点排产_餐厅_第1组_选材料1": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    199,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_餐厅_第1组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 47372,
+                "y": 811
+            }
+        }
+    },
+    "据点排产_餐厅_第2组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_餐厅_第3组_选材料3"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 48332,
+                "y": 811
+            }
+        }
+    },
+    "据点排产_餐厅_第2组_选材料2": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    321,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_餐厅_第2组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 48012,
+                "y": 811
+            }
+        }
+    },
+    "据点排产_餐厅_第3组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 550,
+        "post_delay": 250,
+        "next": [
+            "据点排产_餐厅_第4组_翻到bottom"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 48972,
+                "y": 779
+            }
+        }
+    },
+    "据点排产_餐厅_第3组_选材料3": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    443,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_餐厅_第3组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 48652,
+                "y": 811
+            }
+        }
+    },
+    "据点排产_餐厅_第4组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_餐厅_第5组_选材料5"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 49932,
+                "y": 811
+            }
+        }
+    },
+    "据点排产_餐厅_第4组_翻到bottom": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    430
+                ],
+                "end": [
+                    [
+                        1000,
+                        200
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 200,
+        "post_delay": 400,
+        "next": [
+            "据点排产_餐厅_第4组_选材料4"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 49292,
+                "y": 763
+            }
+        }
+    },
+    "据点排产_餐厅_第4组_选材料4": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    265,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_餐厅_第4组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 49612,
+                "y": 811
+            }
+        }
+    },
+    "据点排产_餐厅_第5组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 550,
+        "post_delay": 250,
+        "next": [
+            "据点排产_餐厅_返回列表"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 50572,
+                "y": 779
+            }
+        }
+    },
+    "据点排产_餐厅_第5组_选材料5": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    388,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_餐厅_第5组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 50252,
+                "y": 811
+            }
+        }
+    },
+    "据点排产_餐厅_返回列表": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    53,
+                    40,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "据点排产_加工列表到底_副本1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 50892,
+                "y": 811
+            }
+        }
+    },
+    "据点排产_餐厅_进入": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    271,
+                    264,
+                    131,
+                    41
+                ],
+                "expected": [
+                    "甜品屋"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1088,
+                    195,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "据点排产_餐厅_进入编辑"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 46092,
+                "y": 868
+            }
+        }
+    },
+    "据点排产_餐厅_进入编辑": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    400,
+                    560,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 300,
+        "next": [
+            "据点排产_餐厅_清空未完成"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 46412,
+                "y": 893
+            }
+        }
+    },
+    "据点排产_首饰定制店_取消一个": {
+        "max_hit": 8,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    175,
+                    500,
+                    490,
+                    55
+                ],
+                "template": [
+                    "据点排产取消.png"
+                ],
+                "threshold": 0.75
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_提示"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 62412,
+                "y": 476
+            }
+        }
+    },
+    "据点排产_首饰定制店_材料归顶": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    200
+                ],
+                "end": [
+                    [
+                        1000,
+                        500
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 250,
+        "post_delay": 400,
+        "next": [
+            "据点排产_首饰定制店_第1组_选材料1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 62412,
+                "y": 954
+            }
+        }
+    },
+    "据点排产_首饰定制店_清空未完成": {
+        "next": [
+            "[JumpBack]据点排产_首饰定制店_取消一个",
+            "据点排产_首饰定制店_材料归顶"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 62092,
+                "y": 978
+            }
+        }
+    },
+    "据点排产_首饰定制店_第1组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "据点排产_首饰定制店_第2组_选材料2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 63052,
+                "y": 1002
+            }
+        }
+    },
+    "据点排产_首饰定制店_第1组_选材料1": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    199,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_首饰定制店_第1组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 62732,
+                "y": 1034
+            }
+        }
+    },
+    "据点排产_首饰定制店_第2组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "据点排产_首饰定制店_第3组_选材料3"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 63692,
+                "y": 1002
+            }
+        }
+    },
+    "据点排产_首饰定制店_第2组_选材料2": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    321,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_首饰定制店_第2组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 63372,
+                "y": 1034
+            }
+        }
+    },
+    "据点排产_首饰定制店_第3组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 200,
+        "post_delay": 250,
+        "next": [
+            "据点排产_首饰定制店_第4组_翻到bottom"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 64332,
+                "y": 1034
+            }
+        }
+    },
+    "据点排产_首饰定制店_第3组_选材料3": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1133,
+                    443,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_首饰定制店_第3组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 64012,
+                "y": 1034
+            }
+        }
+    },
+    "据点排产_首饰定制店_第4组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 3,
+        "repeat_delay": 200,
+        "post_delay": 250,
+        "next": [
+            "据点排产_首饰定制店_头带"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 65327,
+                "y": 1362
+            }
+        }
+    },
+    "据点排产_首饰定制店_第4组_翻到bottom": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1000,
+                    430
+                ],
+                "end": [
+                    [
+                        1000,
+                        200
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 200,
+        "post_delay": 400,
+        "next": [
+            "据点排产_首饰定制店_第4组_选材料4"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 64652,
+                "y": 986
+            }
+        }
+    },
+    "据点排产_首饰定制店_第4组_选材料4": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1139,
+                    387,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_首饰定制店_第4组_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 64972,
+                "y": 1034
+            }
+        }
+    },
+    "据点排产_首饰定制店_返回列表": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    53,
+                    40,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "据点排产_关闭管理"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 65612,
+                "y": 1034
+            }
+        }
+    },
+    "据点排产_首饰定制店_进入": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    273,
+                    178,
+                    206,
+                    427
+                ],
+                "expected": [
+                    "首饰定制店"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1083,
+                    521,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 900,
+        "next": [
+            "据点排产_首饰定制店_进入编辑"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 61452,
+                "y": 911
+            }
+        }
+    },
+    "据点排产_首饰定制店_进入编辑": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    400,
+                    560,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 300,
+        "next": [
+            "据点排产_首饰定制店_清空未完成"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 61772,
+                "y": 943
+            }
+        }
+    },
+    "新建节点229": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    237,
+                    176,
+                    804,
+                    363
+                ],
+                "expected": [
+                    "确定"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "据点排产_关闭返还物品"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 63412,
+                "y": 106
+            }
+        }
+    },
+    "据点排产_牧场_第4组_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat": 2,
+        "repeat_delay": 550,
+        "post_delay": 250,
+        "next": [
+            "据点排产_牧场_牛奶_2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 10902,
+                "y": 942
+            }
+        }
+    },
+    "据点排产_牧场_蜂巢_2": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1011,
+                    197,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_牧场_第1组_制作_副本1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 8443,
+                "y": 1138
+            }
+        }
+    },
+    "据点排产_牧场_第1组_制作_副本1": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_牧场_第2组_选材料2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 8879,
+                "y": 1217
+            }
+        }
+    },
+    "据点排产_牧场_牛奶_2": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1006,
+                    272,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_牧场_牛奶_2_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 11154,
+                "y": 1270
+            }
+        }
+    },
+    "据点排产_牧场_牛奶_2_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "据点排产_牧场_第5组_选材料5"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 11424,
+                "y": 1311
+            }
+        }
+    },
+    "据点排产_矿产物流公司_第1组_选材料2": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1003,
+                    429,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_矿产物流公司_第1组_制作_副本1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 13575,
+                "y": 1157
+            }
+        }
+    },
+    "据点排产_矿产物流公司_第1组_制作_副本1": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 250,
+        "next": [
+            "据点排产_矿产物流公司_第2组_选材料2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 13901,
+                "y": 1151
+            }
+        }
+    },
+    "据点排产_素食加工厂_橙汁": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1016,
+                    197,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_素食加工厂_橙_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 27501,
+                "y": 620
+            }
+        }
+    },
+    "据点排产_素食加工厂_番茄汁": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1008,
+                    438,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "据点排产_素食加工厂_番茄汁_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 27972,
+                "y": 577
+            }
+        }
+    },
+    "据点排产_素食加工厂_橙_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "据点排产_素食加工厂_番茄汁"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 27745,
+                "y": 562
+            }
+        }
+    },
+    "据点排产_素食加工厂_番茄汁_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "据点排产_素食加工厂_第4组_翻到bottom"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 28285,
+                "y": 636
+            }
+        }
+    },
+    "据点排产_素食加工厂_面粉_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1010,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "据点排产_素食加工厂_返回列表"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 29104,
+                "y": 663
+            }
+        }
+    },
+    "据点排产_素食加工厂_面粉": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1016,
+                    387,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_素食加工厂_面粉_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 28647,
+                "y": 572
+            }
+        }
+    },
+    "据点排产_肉食加工厂_奶酪": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1003,
+                    271,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_肉食加工厂_奶酪_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 33216,
+                "y": 541
+            }
+        }
+    },
+    "据点排产_肉食加工厂_奶酪_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1006,
+                    614,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_肉食加工厂_第5组_选材料5"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 33516,
+                "y": 576
+            }
+        }
+    },
+    "据点排产_加工列表到底_副本1": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    349,
+                    114,
+                    172,
+                    49
+                ],
+                "expected": [
+                    "加工"
+                ]
+            }
+        },
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    650,
+                    560
+                ],
+                "end": [
+                    [
+                        650,
+                        200
+                    ]
+                ],
+                "end_hold": [
+                    200
+                ],
+                "duration": [
+                    500
+                ]
+            }
+        },
+        "repeat": 3,
+        "repeat_delay": 250,
+        "post_delay": 400,
+        "next": [
+            "据点排产_甜品屋_进入"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 51152,
+                "y": 1144
+            }
+        }
+    },
+    "据点排产_首饰定制店_头带": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1011,
+                    375,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_首饰定制店_头带_制作"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 65882,
+                "y": 1416
+            }
+        }
+    },
+    "据点排产_首饰定制店_头带_制作": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1019,
+                    620,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "据点排产_首饰定制店_返回列表"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 66001,
+                "y": 1662
+            }
+        }
+    }
+}

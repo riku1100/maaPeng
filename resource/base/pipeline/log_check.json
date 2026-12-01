@@ -1,0 +1,24 @@
+{
+    "运行日志体检": {
+        "action": {
+            "type": "Command",
+            "param": {
+                "exec": "C:/Windows/System32/cmd.exe",
+                "args": [
+                    "/c",
+                    "start",
+                    "",
+                    "{RESOURCE_DIR}/../../tools/check_run.bat"
+                ],
+                "detach": true
+            }
+        },
+        "focus": "已弹出日志体检窗口",
+        "$__mpe_code": {
+            "position": {
+                "x": 12,
+                "y": 12
+            }
+        }
+    }
+}
