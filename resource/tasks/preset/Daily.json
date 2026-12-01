@@ -9,6 +9,10 @@
 					"enabled": true
 				},
 				{
+					"name": "✉️邮箱领取",
+					"enabled": false
+				},
+				{
 					"name": "♻主页面切换账号",
 					"enabled": false
 				},
@@ -18,10 +22,6 @@
 				},
 				{
 					"name": "📬领好友体力",
-					"enabled": true
-				},
-				{
-					"name": "💰月卡领取",
 					"enabled": true
 				},
 				{
@@ -37,6 +37,13 @@
 					"enabled": false,
 					"option": {
 						"体力药消耗模式": "只用有期限的"
+					}
+				},
+				{
+					"name": "⚔️战斗物资家族遗迹",
+					"enabled": false,
+					"option": {
+						"选择战斗物资次数": "追击至体力耗尽"
 					}
 				},
 				{
@@ -61,18 +68,19 @@
 					}
 				},
 				{
-					"name": "⚔️战斗物资家族遗迹",
+					"name": "⚔️战斗物资欲望酒会",
 					"enabled": false,
 					"option": {
 						"选择战斗物资次数": "追击至体力耗尽"
 					}
 				},
 				{
-					"name": "⚔️战斗物资欲望酒会",
-					"enabled": false,
-					"option": {
-						"选择战斗物资次数": "追击至体力耗尽"
-					}
+					"name": "⚔️限时活动关卡扫荡",
+					"enabled": false
+				},
+				{
+					"name": "👹活动boss关",
+					"enabled": false
 				},
 				{
 					"name": "🌃巡夜简报",
@@ -93,6 +101,14 @@
 				{
 					"name": "📅日常收尾",
 					"enabled": true
+				},
+				{
+					"name": "抽奖小游戏",
+					"enabled": false
+				},
+				{
+					"name": "五星通行证",
+					"enabled": false
 				},
 				{
 					"name": "💤夜幕之下关闭",

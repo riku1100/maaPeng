@@ -26,9 +26,9 @@
         },
         {
             "name": "🎁活动道具每日领取",
-            "entry": "进入活动道具领取",
+            "entry": "stop",
             "default_check": false,
-            "description": "<span style=\"color:orange\">初版未校准：识别区域待截图确认后填写</span><br>主界面进入活动，领取每日免费活动道具。已领取过会自动跳过。"
+            "description": "<span style=\"color:orange\">目前关闭中</span>"
         }
     ],
     "option": {

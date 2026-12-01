@@ -365,6 +365,7 @@
         }
     },
     "进入活动道具领取": {
+        "action": {"type": "StopTask"},
         "next": [
             "活动道具领取准备",
             "[JumpBack]点击活动",

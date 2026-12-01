@@ -19,6 +19,14 @@
 					"name": "⚔️限时活动关卡扫荡"
 				},
 				{
+					"name": "👹活动boss关",
+					"enabled": true
+				},
+				{
+					"name": "🎁活动道具每日领取",
+					"enabled": false
+				},
+				{
 					"name": "💤夜幕之下关闭",
 					"enabled": false
 				}

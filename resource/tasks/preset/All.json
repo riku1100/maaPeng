@@ -21,10 +21,6 @@
 					"enabled": true
 				},
 				{
-					"name": "💰月卡领取",
-					"enabled": false
-				},
-				{
 					"name": "🛍️商城日常领取",
 					"enabled": true
 				},
@@ -127,11 +123,31 @@
 					"enabled": false
 				},
 				{
+					"name": "👹活动boss关",
+					"enabled": true
+				},
+				{
 					"name": "💤夜幕之下关闭",
 					"enabled": false
 				},
 				{
 					"name": "🔌强制关机（60秒后）",
+					"enabled": false
+				},
+				{
+					"name": "抽奖小游戏",
+					"enabled": true
+				},
+				{
+					"name": "五星通行证",
+					"enabled": true
+				},
+				{
+					"name": "📋跑后日志体检",
+					"enabled": true
+				},
+				{
+					"name": "🎁活动道具每日领取",
 					"enabled": false
 				}
 			]
