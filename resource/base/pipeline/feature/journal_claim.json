@@ -119,8 +119,8 @@
             "Node.Action.Succeeded": "纪行奖励一键领取"
         },
         "next": [
-            "纪行完成返回",
-            "[JumpBack]纪行弹窗"
+            "[JumpBack]纪行弹窗",
+            "纪行完成返回"
         ],
         "$__mpe_code": {
             "position": {
@@ -168,7 +168,7 @@
         }
     },
     "纪行弹窗": {
-        "max_hit": 30,
+        "max_hit": 6,
         "action": {
             "type": "Click",
             "param": {
@@ -186,6 +186,23 @@
                 "x": 2312,
                 "y": 561
             }
+        },
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    380,
+                    80,
+                    520,
+                    625
+                ],
+                "expected": [
+                    "获得物品",
+                    "获得奖励",
+                    "点击空白",
+                    "空白处"
+                ]
+            }
         }
     },
     "纪行每周tab": {
@@ -199,7 +216,7 @@
                     55
                 ],
                 "expected": [
-                    "每周任务"
+                    "周任务"
                 ]
             }
         },
@@ -243,8 +260,8 @@
             "Node.Action.Succeeded": "纪行每周任务领取"
         },
         "next": [
-            "纪行奖励tab",
-            "[JumpBack]纪行弹窗"
+            "[JumpBack]纪行弹窗",
+            "纪行奖励tab"
         ],
         "$__mpe_code": {
             "position": {
@@ -307,8 +324,8 @@
             "Node.Action.Succeeded": "纪行每日任务领取"
         },
         "next": [
-            "纪行每周tab",
-            "[JumpBack]纪行弹窗"
+            "[JumpBack]纪行弹窗",
+            "纪行每周tab"
         ],
         "$__mpe_code": {
             "position": {

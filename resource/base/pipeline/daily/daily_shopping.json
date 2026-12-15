@@ -50,15 +50,7 @@
     },
     "商城每日点击": {
         "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    790,
-                    510,
-                    1,
-                    1
-                ]
-            }
+            "type": "Click"
         },
         "next": [
             "是否商城页面",
@@ -69,6 +61,23 @@
                 "x": 1292,
                 "y": 436
             }
+        },
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    650,
+                    465,
+                    300,
+                    105
+                ],
+                "expected": [
+                    "免费领取"
+                ]
+            }
+        },
+        "focus": {
+            "Node.Action.Succeeded": "已点击每日礼包免费领取"
         }
     },
     "日常_商城向下滑": {
@@ -97,7 +106,9 @@
         "post_delay": 1000,
         "timeout": 5000,
         "next": [
-            "每日礼包领取"
+            "每日礼包领取",
+            "日常_点击契约特供",
+            "日常_周期好礼"
         ],
         "$__mpe_code": {
             "position": {
@@ -127,7 +138,8 @@
         },
         "post_delay": 1500,
         "next": [
-            "每日礼包领取"
+            "每日礼包领取",
+            "日常_周期好礼"
         ],
         "$__mpe_code": {
             "position": {
@@ -182,7 +194,8 @@
         },
         "timeout": 5000,
         "next": [
-            "日常_点击契约特供"
+            "日常_点击契约特供",
+            "日常_周期好礼"
         ],
         "$__mpe_code": {
             "position": {
@@ -203,6 +216,9 @@
                 ],
                 "template": [
                     "shopping/daily/商城每日免费礼包.png"
+                ],
+                "threshold": [
+                    0.88
                 ]
             }
         },
@@ -210,9 +226,6 @@
             "type": "Click"
         },
         "post_delay": 1000,
-        "focus": {
-            "Node.Recognition.Succeeded": "✅商城日常领取：成功领取每日礼包"
-        },
         "next": [
             "商城每日点击"
         ],
@@ -234,6 +247,216 @@
             "position": {
                 "x": 12,
                 "y": 626
+            }
+        }
+    },
+    "日常_周期好礼": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    245,
+                    60,
+                    1000,
+                    65
+                ],
+                "expected": [
+                    "周期"
+                ]
+            }
+        },
+        "timeout": 4500,
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1200,
+        "next": [
+            "日常_每周赠礼",
+            "日常_每周赠礼已领"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1930,
+                "y": 100
+            }
+        }
+    },
+    "日常_每周赠礼已领": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    285,
+                    450,
+                    915,
+                    114
+                ],
+                "expected": [
+                    "售罄",
+                    "售馨",
+                    "售完"
+                ]
+            }
+        },
+        "focus": {
+            "Node.Action.Succeeded": "✅商城日常领取：每周赠礼已售罄，跳过"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 2250,
+                "y": -90
+            }
+        }
+    },
+    "日常_每周赠礼": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    287,
+                    280,
+                    190,
+                    55
+                ],
+                "expected": [
+                    "每周赠礼"
+                ]
+            }
+        },
+        "timeout": 4000,
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1200,
+        "next": [
+            "日常_确认每周赠礼"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2250,
+                "y": 110
+            }
+        }
+    },
+    "日常_确认每周赠礼": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    485,
+                    155,
+                    280,
+                    80
+                ],
+                "expected": [
+                    "每周赠礼"
+                ]
+            }
+        },
+        "timeout": 3500,
+        "next": [
+            "日常_免费领取每周赠礼"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2570,
+                "y": 110
+            }
+        }
+    },
+    "日常_免费领取每周赠礼": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    650,
+                    465,
+                    300,
+                    105
+                ],
+                "expected": [
+                    "免费领取"
+                ]
+            }
+        },
+        "timeout": 5000,
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1200,
+        "next": [
+            "日常_每周赠礼完成",
+            "[JumpBack]日常_关闭周礼弹窗"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2890,
+                "y": 110
+            }
+        }
+    },
+    "日常_关闭周礼弹窗": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    365,
+                    70,
+                    550,
+                    640
+                ],
+                "expected": [
+                    "获得物品",
+                    "获得奖励",
+                    "点击空白",
+                    "空白处"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    636,
+                    670,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "max_hit": 3,
+        "$__mpe_code": {
+            "position": {
+                "x": 3210,
+                "y": 340
+            }
+        }
+    },
+    "日常_每周赠礼完成": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    300,
+                    165,
+                    165,
+                    115
+                ],
+                "expected": [
+                    "售罄",
+                    "售馨",
+                    "售完"
+                ]
+            }
+        },
+        "focus": {
+            "Node.Action.Succeeded": "✅商城日常领取：每周赠礼已领取"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 3210,
+                "y": 110
             }
         }
     }

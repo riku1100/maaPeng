@@ -3,7 +3,8 @@
 		{
 			"name": "🛍️商城日常领取",
 			"entry": "进入商城日常领取",
-			"default_check": true
+			"default_check": true,
+			"description": "领取超值推荐、契约特供中的每日免费礼包和周期好礼中的每周赠礼。每周赠礼已售罄时跳过，不购买兑换商品。"
 		}
 	]
 }

@@ -161,10 +161,8 @@
             "Node.PipelineNode.Failed": "未能进入计划任务页，日常收尾中断"
         },
         "next": [
-            "日常收尾点击任务",
-            "[JumpBack]点击计划",
-            "[JumpBack]返回上一级页面",
-            "[JumpBack]导航回主页面"
+            "日常收尾确认主页",
+            "[JumpBack]日常收尾返回上级"
         ],
         "$__mpe_code": {
             "position": {
@@ -202,15 +200,20 @@
             }
         }
     },
-    "$__mpe_external_点击计划_daily_end": {
-        "$__mpe_code": {
-            "position": {
-                "x": 332,
-                "y": 581
+    "日常收尾返回上级": {
+        "max_hit": 5,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    65,
+                    45,
+                    1,
+                    1
+                ]
             }
-        }
-    },
-    "$__mpe_external_返回上一级页面_daily_end": {
+        },
+        "post_delay": 1000,
         "$__mpe_code": {
             "position": {
                 "x": 332,
@@ -218,11 +221,334 @@
             }
         }
     },
-    "$__mpe_external_导航回主页面_daily_end": {
+    "日常收尾确认主页": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    27,
+                    515,
+                    66,
+                    65
+                ],
+                "template": [
+                    "主页.png"
+                ]
+            }
+        },
+        "next": [
+            "日常收尾点击计划"
+        ],
         "$__mpe_code": {
             "position": {
                 "x": 332,
                 "y": 12
+            }
+        }
+    },
+    "日常收尾点击计划": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    7,
+                    292,
+                    192,
+                    313
+                ],
+                "expected": [
+                    "计划"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "日常收尾点击签到",
+            "日常收尾点击任务"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 581
+            }
+        },
+        "post_delay": 1200
+    },
+    "日常收尾点击签到": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    26,
+                    210,
+                    125,
+                    85
+                ],
+                "expected": [
+                    "签到"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1200,
+        "next": [
+            "签到金砖_7天",
+            "签到金砖_15天",
+            "签到金砖_20天",
+            "签到金砖_25天",
+            "日常收尾点击任务"
+        ],
+        "max_hit": 1,
+        "$__mpe_code": {
+            "position": {
+                "x": 650,
+                "y": 600
+            }
+        }
+    },
+    "签到金砖_7天": {
+        "recognition": {
+            "type": "ColorMatch",
+            "param": {
+                "method": 40,
+                "roi": [
+                    212,
+                    452,
+                    80,
+                    80
+                ],
+                "lower": [
+                    17,
+                    55,
+                    228
+                ],
+                "upper": [
+                    37,
+                    175,
+                    255
+                ],
+                "count": 750
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    252,
+                    492,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1200,
+        "next": [
+            "签到金砖_获得物品",
+            "日常收尾点击任务"
+        ],
+        "max_hit": 1,
+        "timeout": 5000,
+        "$__mpe_code": {
+            "position": {
+                "x": 980,
+                "y": 500
+            }
+        }
+    },
+    "签到金砖_15天": {
+        "recognition": {
+            "type": "ColorMatch",
+            "param": {
+                "method": 40,
+                "roi": [
+                    315,
+                    463,
+                    80,
+                    80
+                ],
+                "lower": [
+                    17,
+                    55,
+                    228
+                ],
+                "upper": [
+                    37,
+                    175,
+                    255
+                ],
+                "count": 750
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    355,
+                    503,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1200,
+        "next": [
+            "签到金砖_获得物品",
+            "日常收尾点击任务"
+        ],
+        "max_hit": 1,
+        "timeout": 5000,
+        "$__mpe_code": {
+            "position": {
+                "x": 980,
+                "y": 655
+            }
+        }
+    },
+    "签到金砖_20天": {
+        "recognition": {
+            "type": "ColorMatch",
+            "param": {
+                "method": 40,
+                "roi": [
+                    201,
+                    556,
+                    80,
+                    80
+                ],
+                "lower": [
+                    17,
+                    55,
+                    228
+                ],
+                "upper": [
+                    37,
+                    175,
+                    255
+                ],
+                "count": 750
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    241,
+                    596,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1200,
+        "next": [
+            "签到金砖_获得物品",
+            "日常收尾点击任务"
+        ],
+        "max_hit": 1,
+        "timeout": 5000,
+        "$__mpe_code": {
+            "position": {
+                "x": 980,
+                "y": 810
+            }
+        }
+    },
+    "签到金砖_25天": {
+        "recognition": {
+            "type": "ColorMatch",
+            "param": {
+                "method": 40,
+                "roi": [
+                    305,
+                    566,
+                    80,
+                    80
+                ],
+                "lower": [
+                    17,
+                    55,
+                    228
+                ],
+                "upper": [
+                    37,
+                    175,
+                    255
+                ],
+                "count": 750
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    345,
+                    606,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1200,
+        "next": [
+            "签到金砖_获得物品",
+            "日常收尾点击任务"
+        ],
+        "max_hit": 1,
+        "timeout": 5000,
+        "$__mpe_code": {
+            "position": {
+                "x": 980,
+                "y": 965
+            }
+        }
+    },
+    "签到金砖_获得物品": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    420,
+                    75,
+                    440,
+                    135
+                ],
+                "expected": [
+                    "获得物品",
+                    "获得奖励"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    635,
+                    670,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1200,
+        "next": [
+            "签到金砖_7天",
+            "签到金砖_15天",
+            "签到金砖_20天",
+            "签到金砖_25天",
+            "日常收尾点击任务"
+        ],
+        "max_hit": 4,
+        "focus": {
+            "Node.Action.Succeeded": "✅已领取累计签到金砖"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 1360,
+                "y": 690
             }
         }
     }
