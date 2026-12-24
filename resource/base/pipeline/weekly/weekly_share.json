@@ -15,76 +15,6 @@
             "version": "v1.7.4"
         }
     },
-    "分享_主页点契约": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    1000,
-                    510,
-                    120,
-                    50
-                ],
-                "expected": [
-                    "契约"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2500,
-        "next": [
-            "分享_选择卡池"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 332,
-                "y": 307
-            }
-        }
-    },
-    "分享_契约一次": {
-        "max_hit": 1,
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    620,
-                    615,
-                    270,
-                    60
-                ],
-                "expected": [
-                    "契约一次"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 3000,
-        "timeout": 30000,
-        "focus": {
-            "Node.Action.Succeeded": {
-                "content": "已消耗 1 次契约抽卡，准备分享",
-                "display": [
-                    "log",
-                    "toast"
-                ]
-            }
-        },
-        "next": [
-            "[JumpBack]分享_跳过动画",
-            "分享_点击分享"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 972,
-                "y": 249
-            }
-        }
-    },
     "分享_完成": {
         "recognition": {
             "type": "TemplateMatch",
@@ -115,13 +45,13 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    1050,
-                    593,
-                    223,
-                    98
+                    58,
+                    380,
+                    66,
+                    65
                 ],
                 "template": [
-                    "分享.png"
+                    "个人主页分享.png"
                 ]
             }
         },
@@ -144,14 +74,14 @@
         "recognition": {
             "type": "TemplateMatch",
             "param": {
-                "roi": [
-                    716,
-                    605,
-                    497,
-                    84
-                ],
                 "template": [
                     "分享微信.png"
+                ],
+                "roi": [
+                    808,
+                    605,
+                    74,
+                    77
                 ]
             }
         },
@@ -161,40 +91,13 @@
         "post_delay": 4000,
         "timeout": 15000,
         "next": [
+            "分享_领取弹窗",
             "分享_退出微信"
         ],
         "$__mpe_code": {
             "position": {
                 "x": 1612,
                 "y": 354
-            }
-        }
-    },
-    "分享_跳过动画": {
-        "max_hit": 2,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    1180,
-                    30,
-                    99,
-                    100
-                ],
-                "template": [
-                    "跳过.png"
-                ],
-                "green_mask": true
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2000,
-        "$__mpe_code": {
-            "position": {
-                "x": 1292,
-                "y": 12
             }
         }
     },
@@ -230,35 +133,6 @@
             "position": {
                 "x": 1932,
                 "y": 345
-            }
-        }
-    },
-    "分享_选择卡池": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    40,
-                    100,
-                    230,
-                    440
-                ],
-                "expected": [
-                    "夜色的呼唤"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2000,
-        "next": [
-            "分享_契约一次"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 652,
-                "y": 307
             }
         }
     },
@@ -306,12 +180,8 @@
     },
     "进入周常分享": {
         "focus": {
-            "Node.Action.Starting": {
-                "content": "⚠️ 周常分享必须消耗 1 次契约（抽卡）才能进入分享页面！\n\n点击确认后将自动：抽卡一次 → 跳过动画 → 分享到微信 → 返回领取分享奖励。\n\n不想消耗抽卡资源请立即停止任务！",
-                "display": "modal"
-            },
             "Node.PipelineNode.Failed": {
-                "content": "周常分享流程中断，请检查画面（可能卡在分享/微信步骤，初版按钮位置待校准）",
+                "content": "周常分享中断，请检查当前画面",
                 "display": [
                     "log",
                     "notification"
@@ -319,8 +189,8 @@
             }
         },
         "next": [
-            "分享_主页点契约",
-            "[JumpBack]返回上一级页面",
+            "分享_点击分享",
+            "分享_打开个人主页",
             "[JumpBack]导航回主页面"
         ],
         "$__mpe_code": {
@@ -343,6 +213,43 @@
             "position": {
                 "x": 332,
                 "y": 167
+            }
+        }
+    },
+    "分享_打开个人主页": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    1027,
+                    605,
+                    118,
+                    98
+                ],
+                "expected": [
+                    "业务"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    55,
+                    34,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 2500,
+        "next": [
+            "分享_点击分享"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 332,
+                "y": 307
             }
         }
     }

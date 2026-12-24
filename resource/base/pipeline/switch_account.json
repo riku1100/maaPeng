@@ -162,10 +162,10 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    0,
-                    551,
-                    80,
-                    73
+                    60,
+                    525,
+                    62,
+                    65
                 ],
                 "template": [
                     "设置.png"
@@ -173,15 +173,7 @@
             }
         },
         "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    38,
-                    583,
-                    1,
-                    1
-                ]
-            }
+            "type": "Click"
         },
         "next": [
             "点击退出账号"

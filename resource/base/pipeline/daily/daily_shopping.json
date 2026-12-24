@@ -40,21 +40,13 @@
             }
         }
     },
-    "$__mpe_external_退出点击（上限）popop_daily_shopping": {
-        "$__mpe_code": {
-            "position": {
-                "x": 1612,
-                "y": 535
-            }
-        }
-    },
     "商城每日点击": {
         "action": {
             "type": "Click"
         },
         "next": [
             "是否商城页面",
-            "[JumpBack]退出点击（上限）popop"
+            "[JumpBack]日常_关闭领取弹窗"
         ],
         "$__mpe_code": {
             "position": {
@@ -72,13 +64,14 @@
                     105
                 ],
                 "expected": [
-                    "免费领取"
+                    "^免费领取$"
                 ]
             }
         },
         "focus": {
             "Node.Action.Succeeded": "已点击每日礼包免费领取"
-        }
+        },
+        "post_delay": 1200
     },
     "日常_商城向下滑": {
         "recognition": {
@@ -107,6 +100,7 @@
         "timeout": 5000,
         "next": [
             "每日礼包领取",
+            "日常_点击绮夜特卖",
             "日常_点击契约特供",
             "日常_周期好礼"
         ],
@@ -114,6 +108,38 @@
             "position": {
                 "x": 652,
                 "y": 494
+            }
+        }
+    },
+    "日常_点击绮夜特卖": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    245,
+                    60,
+                    1000,
+                    65
+                ],
+                "expected": [
+                    "绮夜特卖"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1500,
+        "next": [
+            "每日礼包领取",
+            "日常_点击契约特供",
+            "日常_周期好礼"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 652,
+                "y": -250
             }
         }
     },
@@ -194,6 +220,7 @@
         },
         "timeout": 5000,
         "next": [
+            "日常_点击绮夜特卖",
             "日常_点击契约特供",
             "日常_周期好礼"
         ],
@@ -251,6 +278,72 @@
         }
     },
     "日常_周期好礼": {
+        "pre_delay": 0,
+        "post_delay": 0,
+        "timeout": 4500,
+        "next": [
+            "日常_点击周期好礼",
+            "日常_左滑礼包页签"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1610,
+                "y": -280
+            }
+        }
+    },
+    "日常_左滑礼包页签": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    245,
+                    60,
+                    1000,
+                    65
+                ],
+                "expected": [
+                    "契约特供",
+                    "臻选好礼",
+                    "新客"
+                ]
+            }
+        },
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1080,
+                    94,
+                    1,
+                    1
+                ],
+                "end": [
+                    [
+                        370,
+                        94,
+                        1,
+                        1
+                    ]
+                ],
+                "duration": [
+                    560
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "timeout": 4500,
+        "next": [
+            "日常_点击周期好礼"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1930,
+                "y": -280
+            }
+        }
+    },
+    "日常_点击周期好礼": {
         "recognition": {
             "type": "OCR",
             "param": {
@@ -386,7 +479,7 @@
         "post_delay": 1200,
         "next": [
             "日常_每周赠礼完成",
-            "[JumpBack]日常_关闭周礼弹窗"
+            "[JumpBack]日常_关闭领取弹窗"
         ],
         "$__mpe_code": {
             "position": {
@@ -395,7 +488,7 @@
             }
         }
     },
-    "日常_关闭周礼弹窗": {
+    "日常_关闭领取弹窗": {
         "recognition": {
             "type": "OCR",
             "param": {
@@ -417,15 +510,15 @@
             "type": "Click",
             "param": {
                 "target": [
-                    636,
-                    670,
+                    207,
+                    650,
                     1,
                     1
                 ]
             }
         },
         "post_delay": 1000,
-        "max_hit": 3,
+        "max_hit": 8,
         "$__mpe_code": {
             "position": {
                 "x": 3210,

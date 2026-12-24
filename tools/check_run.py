@@ -156,16 +156,18 @@ def judge(name, records):
             if n:
                 return "✅", "", n
             return "❌", "未见完成标记 [%s]" % marker, 0
-    # 自定义命名的切换账号任务：凭"直接进入游戏"记录判成功
+    # 自定义名称的换号任务只有确认到达主页后才会记录「直接进入游戏」。
     if any("直接进入游戏" in r for r in records):
         return "✅", "", 1
+    if "准备进入游戏" in records:
+        return "❌", "未确认到达主页", 0
     return "➖", "未配置标记", 0
 
 
 def account_of(seg_tasks):
-    """段内第一个留下"直接进入游戏"记录的任务名 = 该段的账号。"""
+    """取段内第一个尝试进入游戏的任务名，通常是换号备注。"""
     for name, _, _, recs in seg_tasks:
-        if any("直接进入游戏" in r for r in recs):
+        if "准备进入游戏" in recs or any("直接进入游戏" in r for r in recs):
             return name
     return ""
 
@@ -240,6 +242,9 @@ def main():
                 line += "  战绩=%s" % (" ".join(x for x in (num, verdict) if x) or "未读到")
             if why and st == "❌":
                 line += "  <- " + why
+            waits = sum("服务器维护中" in r for r in recs)
+            if waits:
+                line += f"  服务器维护等待×{waits}"
             if slow:
                 line += "  ⚠️耗时>15min"
             if st == "❌" or slow:

@@ -85,6 +85,7 @@
         "next": [
             "纪行奖励一键领取",
             "纪行完成返回",
+            "[JumpBack]纪行升级弹窗",
             "[JumpBack]纪行弹窗"
         ],
         "$__mpe_code": {
@@ -119,6 +120,7 @@
             "Node.Action.Succeeded": "纪行奖励一键领取"
         },
         "next": [
+            "[JumpBack]纪行升级弹窗",
             "[JumpBack]纪行弹窗",
             "纪行完成返回"
         ],
@@ -166,6 +168,22 @@
                 "y": 12
             }
         }
+    },
+    "纪行升级弹窗": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [540, 355, 200, 95],
+                "template": ["journal_level_up.png"],
+                "threshold": 0.8
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {"target": [395, 592, 98, 29]}
+        },
+        "max_hit": 6,
+        "post_delay": 1200
     },
     "纪行弹窗": {
         "max_hit": 6,
@@ -227,6 +245,7 @@
         "next": [
             "纪行每周一键领取",
             "纪行奖励tab",
+            "[JumpBack]纪行升级弹窗",
             "[JumpBack]纪行弹窗"
         ],
         "$__mpe_code": {
@@ -260,6 +279,7 @@
             "Node.Action.Succeeded": "纪行每周任务领取"
         },
         "next": [
+            "[JumpBack]纪行升级弹窗",
             "[JumpBack]纪行弹窗",
             "纪行奖励tab"
         ],
@@ -324,6 +344,7 @@
             "Node.Action.Succeeded": "纪行每日任务领取"
         },
         "next": [
+            "[JumpBack]纪行升级弹窗",
             "[JumpBack]纪行弹窗",
             "纪行每周tab"
         ],

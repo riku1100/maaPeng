@@ -72,24 +72,28 @@
         "repeat": 3,
         "repeat_delay": 200,
         "focus": {
-            "Node.Action.Succeeded": "兑换码使用成功!"
+            "Node.Action.Succeeded": "已提交兑换码"
         },
         "$__mpe_code": {
             "position": {
                 "x": 2252,
                 "y": 110
             }
-        }
+        },
+        "next": [
+            "兑换码_取消退出"
+        ],
+        "post_delay": 1000
     },
     "兑换码_点击兑换码": {
         "recognition": {
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    0,
-                    463,
-                    109,
-                    244
+                    60,
+                    461,
+                    60,
+                    57
                 ],
                 "template": [
                     "兑换码.png"
@@ -156,6 +160,7 @@
     },
     "进入兑换码兑换": {
         "next": [
+            "兑换码_点击兑换码",
             "兑换码_主页面启动",
             "[JumpBack]导航回主页面"
         ],
@@ -173,5 +178,25 @@
                 "y": 12
             }
         }
+    },
+    "兑换码_取消退出": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "兑换码取消.png"
+                ],
+                "roi": [
+                    285,
+                    466,
+                    191,
+                    64
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 800
     }
 }

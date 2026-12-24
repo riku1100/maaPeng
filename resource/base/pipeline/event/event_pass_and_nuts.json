@@ -289,6 +289,7 @@
         "timeout": 45000
     },
     "寻礼_只剩两次": {
+        "max_hit": 3,
         "recognition": {
             "type": "TemplateMatch",
             "param": {
@@ -310,27 +311,35 @@
     },
     "寻礼_次数奖励": {
         "recognition": {
-            "type": "OCR",
+            "type": "TemplateMatch",
             "param": {
-                "expected": [
-                    "次数奖励"
+                "template": [
+                    "林间寻礼_次数骰子.png"
                 ],
+                "threshold": 0.78,
                 "roi": [
-                    1140,
-                    320,
-                    138,
-                    114
+                    1150,
+                    327,
+                    113,
+                    95
                 ]
             }
         },
         "action": {
-            "type": "Click"
+            "type": "Click",
+            "param": {
+                "target": [
+                    1200,
+                    365,
+                    1,
+                    1
+                ]
+            }
         },
-        "post_delay": 900,
+        "post_delay": 1200,
         "next": [
             "寻礼_领取次数奖励",
-            "寻礼_已无次数奖励",
-            "寻礼_关闭次数奖励"
+            "寻礼_只剩两次"
         ]
     },
     "寻礼_领取次数奖励": {
@@ -338,12 +347,12 @@
             "type": "OCR",
             "param": {
                 "expected": [
-                    "领取"
+                    "开壳有礼"
                 ],
                 "roi": [
-                    889,
-                    576,
-                    194,
+                    242,
+                    120,
+                    470,
                     65
                 ]
             }
@@ -359,7 +368,7 @@
                 ]
             }
         },
-        "post_delay": 900,
+        "post_delay": 1200,
         "next": [
             "寻礼_结束领奖"
         ]
@@ -563,26 +572,43 @@
         "post_delay": 1000,
         "next": [
             "通行证_一键领取",
-            "通行证_奖励页确认"
+            "通行证_奖励页点领取"
         ]
     },
     "通行证_一键领取": {
         "recognition": {
-            "type": "OCR",
+            "type": "TemplateMatch",
             "param": {
-                "expected": [
-                    "一键领取"
+                "template": [
+                    "秘密弹道_一键领取.png"
+                ],
+                "threshold": 0.78,
+                "roi": [
+                    670,
+                    615,
+                    260,
+                    100
                 ]
             }
         },
         "action": {
-            "type": "Click"
+            "type": "Click",
+            "param": {
+                "target": [
+                    792,
+                    663,
+                    1,
+                    1
+                ]
+            }
         },
-        "post_delay": 1000,
+        "post_delay": 1200,
         "next": [
             "[JumpBack]活动领奖_关闭物品弹窗",
+            "通行证_一键领取",
             "通行证_奖励页确认"
-        ]
+        ],
+        "max_hit": 3
     },
     "通行证_奖励页确认": {
         "recognition": {
@@ -602,5 +628,39 @@
         "next": [
             "五星通行证_退出"
         ]
+    },
+    "通行证_奖励页点领取": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "expected": [
+                    "获得硝烟齿牙"
+                ],
+                "roi": [
+                    190,
+                    616,
+                    270,
+                    85
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    792,
+                    663,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1200,
+        "next": [
+            "[JumpBack]活动领奖_关闭物品弹窗",
+            "通行证_一键领取",
+            "通行证_奖励页确认"
+        ],
+        "max_hit": 3
     }
 }

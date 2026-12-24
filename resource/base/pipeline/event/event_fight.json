@@ -57,77 +57,66 @@
         }
     },
     "活动关卡列表滑到最左": {
-        "max_hit": 20,
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    1058,
-                    573,
-                    205,
-                    113
-                ],
-                "expected": [
-                    "挑战日志",
-                    "挑战",
-                    "日志"
-                ]
-            }
-        },
+        "max_hit": 16,
         "action": {
             "type": "Swipe",
             "param": {
                 "begin": [
-                    423,
-                    168,
+                    280,
+                    355,
                     1,
                     1
                 ],
                 "end": [
-                    [
-                        449,
-                        498,
-                        1,
-                        1
-                    ]
+                    1060,
+                    355,
+                    1,
+                    1
                 ],
-                "end_hold": [
-                    300
-                ],
-                "duration": [
-                    600
-                ]
+                "duration": 650
             }
         },
-        "post_delay": 1000,
+        "post_delay": 800,
         "$__mpe_code": {
             "position": {
                 "x": 1122,
                 "y": 159
             }
-        }
+        },
+        "next": [
+            "活动扫荡_高地地图"
+        ]
     },
     "活动扫荡_打开弹窗": {
         "recognition": {
             "type": "OCR",
             "param": {
                 "roi": [
-                    900,
-                    610,
-                    160,
-                    55
+                    918,
+                    612,
+                    76,
+                    40
                 ],
                 "expected": [
                     "扫荡"
-                ]
+                ],
+                "only_rec": true
             }
         },
         "action": {
-            "type": "Click"
+            "type": "Click",
+            "param": {
+                "target": [
+                    955,
+                    631,
+                    1,
+                    1
+                ]
+            }
         },
         "post_delay": 800,
         "next": [
-            "扫荡_点加号"
+            "活动扫荡_确认次数"
         ],
         "$__mpe_code": {
             "position": {
@@ -142,22 +131,31 @@
             "type": "OCR",
             "param": {
                 "roi": [
-                    900,
-                    610,
-                    160,
-                    55
+                    918,
+                    612,
+                    76,
+                    40
                 ],
                 "expected": [
                     "扫荡"
-                ]
+                ],
+                "only_rec": true
             }
         },
         "action": {
-            "type": "Click"
+            "type": "Click",
+            "param": {
+                "target": [
+                    955,
+                    631,
+                    1,
+                    1
+                ]
+            }
         },
         "post_delay": 800,
         "next": [
-            "扫荡_拉满"
+            "活动扫荡_拉到可用上限"
         ],
         "$__mpe_code": {
             "position": {
@@ -172,8 +170,8 @@
             "type": "Click",
             "param": {
                 "target": [
-                    56,
-                    62,
+                    53,
+                    38,
                     1,
                     1
                 ]
@@ -190,48 +188,36 @@
     },
     "活动扫荡_耗尽退出": {
         "recognition": {
-            "type": "TemplateMatch",
+            "type": "OCR",
             "param": {
                 "roi": [
-                    890,
-                    595,
-                    389,
-                    86
+                    1142,
+                    20,
+                    46,
+                    24
                 ],
-                "template": [
-                    "event/无罪之国下-没体力.png"
+                "expected": [
+                    "^[0-9]$"
                 ],
-                "threshold": [
-                    0.92
-                ]
+                "only_rec": true,
+                "threshold": 0.85
             }
         },
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    53,
-                    38,
-                    1,
-                    1
-                ]
-            }
-        },
-        "post_delay": 1000,
-        "focus": "活动扫荡完成：行动力耗尽，已退出",
         "$__mpe_code": {
             "position": {
                 "x": 1762,
                 "y": 1112
             }
-        }
+        },
+        "next": [
+            "活动扫荡_耗尽返回"
+        ]
     },
     "进入活动关卡": {
-        "action": {"type": "StopTask"},
         "next": [
-            "追踪活动关卡准备",
+            "活动扫荡_高地地图",
+            "进入活动关卡页面",
             "[JumpBack]点击活动",
-            "[JumpBack]进入活动关卡页面",
             "[JumpBack]返回上一级页面",
             "[JumpBack]导航回主页面"
         ],
@@ -247,22 +233,24 @@
             "type": "OCR",
             "param": {
                 "roi": [
-                    25,
-                    152,
-                    155,
-                    78
+                    998,
+                    549,
+                    187,
+                    51
                 ],
                 "expected": [
-                    "录像"
-                ]
+                    "执燃烧之心"
+                ],
+                "only_rec": true,
+                "threshold": 0.85
             }
         },
         "action": {
             "type": "Click",
             "param": {
                 "target": [
-                    1108,
-                    552,
+                    1100,
+                    600,
                     1,
                     1
                 ]
@@ -274,37 +262,50 @@
                 "x": 1122,
                 "y": 861
             }
-        }
+        },
+        "next": [
+            "活动扫荡_高地地图",
+            "进入活动关卡页面"
+        ],
+        "pre_delay": 500,
+        "max_hit": 3
     },
     "追踪活动关卡准备": {
         "recognition": {
             "type": "OCR",
             "param": {
                 "roi": [
-                    60,
-                    60,
-                    395,
-                    539
+                    0,
+                    300,
+                    1280,
+                    218
                 ],
                 "expected": [
-                    "美德的历练",
-                    "美德",
-                    "历练"
+                    "^威[士土]忌$"
                 ]
             }
         },
         "action": {
-            "type": "Click"
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    0,
+                    -60,
+                    0,
+                    0
+                ]
+            }
         },
         "next": [
-            "选择活动关卡"
+            "确认威士忌详情"
         ],
         "$__mpe_code": {
             "position": {
                 "x": 1122,
                 "y": 1223
             }
-        }
+        },
+        "post_delay": 1100
     },
     "选择活动关卡": {
         "timeout": 3000,
@@ -317,6 +318,409 @@
                 "x": 1442,
                 "y": 1218
             }
+        },
+        "recognition": {
+            "type": "ColorMatch",
+            "param": {
+                "roi": [
+                    1145,
+                    120,
+                    84,
+                    28
+                ],
+                "lower": [
+                    [
+                        148,
+                        36,
+                        20
+                    ]
+                ],
+                "upper": [
+                    [
+                        255,
+                        158,
+                        131
+                    ]
+                ],
+                "count": 370
+            }
         }
+    },
+    "确认威士忌详情": {
+        "recognition": {
+            "type": "And",
+            "param": {
+                "all_of": [
+                    {
+                        "sub_name": "活动关号",
+                        "recognition": {
+                            "type": "OCR",
+                            "param": {
+                                "roi": [
+                                    893,
+                                    83,
+                                    60,
+                                    39
+                                ],
+                                "expected": [
+                                    "^E6$"
+                                ],
+                                "only_rec": true,
+                                "threshold": 0.85
+                            }
+                        }
+                    },
+                    {
+                        "sub_name": "活动关名",
+                        "recognition": {
+                            "type": "OCR",
+                            "param": {
+                                "roi": [
+                                    889,
+                                    125,
+                                    94,
+                                    30
+                                ],
+                                "expected": [
+                                    "^威士忌$"
+                                ],
+                                "only_rec": true,
+                                "threshold": 0.85
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "next": [
+            "选择活动关卡",
+            "活动扫荡_未三星"
+        ]
+    },
+    "活动地图向右找E6": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    0,
+                    300,
+                    1280,
+                    218
+                ],
+                "expected": [
+                    "狼与火",
+                    "火把节传说",
+                    "交错的局势",
+                    "深夜来访",
+                    "真诚"
+                ]
+            }
+        },
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1060,
+                    355,
+                    1,
+                    1
+                ],
+                "end": [
+                    280,
+                    355,
+                    1,
+                    1
+                ],
+                "duration": 650
+            }
+        },
+        "max_hit": 3,
+        "post_delay": 800,
+        "next": [
+            "确认威士忌详情",
+            "追踪活动关卡准备",
+            "活动地图向右找E6",
+            "活动扫荡_未找到E6"
+        ]
+    },
+    "活动扫荡_确认次数": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    510,
+                    284,
+                    263,
+                    68
+                ],
+                "expected": [
+                    "扫荡次数"
+                ]
+            }
+        },
+        "next": [
+            "扫荡_确认"
+        ]
+    },
+    "活动扫荡_增加次数": {
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    907,
+                    347,
+                    1,
+                    1
+                ]
+            }
+        },
+        "repeat_delay": 200,
+        "post_delay": 300,
+        "next": [
+            "扫荡_确认"
+        ]
+    },
+    "活动扫荡_拉到可用上限": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    510,
+                    284,
+                    263,
+                    68
+                ],
+                "expected": [
+                    "扫荡次数"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    956,
+                    347,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 350,
+        "next": [
+            "扫荡_确认"
+        ]
+    },
+    "活动扫荡_耗尽返回": {
+        "recognition": {
+            "type": "Or",
+            "param": {
+                "any_of": [
+                    "确认威士忌详情",
+                    "活动扫荡_打开弹窗"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    53,
+                    38,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "focus": "活动扫荡完成：行动力耗尽，已退出"
+    },
+    "活动扫荡_关闭体力补给": {
+        "recognition": {
+            "type": "And",
+            "param": {
+                "all_of": [
+                    {
+                        "recognition": {
+                            "type": "OCR",
+                            "param": {
+                                "roi": [
+                                    570,
+                                    200,
+                                    160,
+                                    60
+                                ],
+                                "expected": [
+                                    "激情[+]50"
+                                ]
+                            }
+                        },
+                        "sub_name": "补给标题"
+                    },
+                    {
+                        "recognition": {
+                            "type": "OCR",
+                            "param": {
+                                "roi": [
+                                    611,
+                                    535,
+                                    99,
+                                    43
+                                ],
+                                "expected": [
+                                    "^[0-9]/[0-9]{3}$"
+                                ],
+                                "only_rec": true,
+                                "threshold": 0.85
+                            }
+                        },
+                        "sub_name": "补给剩余体力"
+                    }
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    65,
+                    45,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "next": [
+            "活动扫荡_关闭次数窗",
+            "活动扫荡_耗尽返回"
+        ]
+    },
+    "活动扫荡_关闭次数窗": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    510,
+                    284,
+                    263,
+                    68
+                ],
+                "expected": [
+                    "扫荡次数"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    65,
+                    45,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "next": [
+            "活动扫荡_耗尽返回"
+        ]
+    },
+    "活动扫荡_高地地图": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    183,
+                    615,
+                    119,
+                    41
+                ],
+                "expected": [
+                    "高地纪行"
+                ],
+                "only_rec": true,
+                "threshold": 0.85
+            }
+        },
+        "next": [
+            "确认威士忌详情",
+            "追踪活动关卡准备",
+            "活动地图向右找E6",
+            "活动关卡列表滑到最左"
+        ]
+    },
+    "活动扫荡_未找到E6": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    183,
+                    615,
+                    119,
+                    41
+                ],
+                "expected": [
+                    "高地纪行"
+                ],
+                "only_rec": true,
+                "threshold": 0.85
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    53,
+                    38,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "focus": "未找到 E6「威士忌」，请检查关卡解锁进度"
+    },
+    "活动扫荡_未三星": {
+        "recognition": {
+            "type": "ColorMatch",
+            "param": {
+                "roi": [
+                    907,
+                    616,
+                    14,
+                    28
+                ],
+                "lower": [
+                    [
+                        90,
+                        90,
+                        90
+                    ]
+                ],
+                "upper": [
+                    [
+                        140,
+                        140,
+                        140
+                    ]
+                ],
+                "count": 260
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    53,
+                    38,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "focus": "E6「威士忌」扫荡未开启，请先三星通关"
     }
 }

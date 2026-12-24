@@ -417,18 +417,26 @@
             "type": "OCR",
             "param": {
                 "roi": [
-                    19,
-                    516,
-                    162,
-                    74
+                    1027,
+                    605,
+                    118,
+                    98
                 ],
                 "expected": [
-                    "商城"
+                    "业务"
                 ]
             }
         },
         "action": {
-            "type": "Click"
+            "type": "Click",
+            "param": {
+                "target": [
+                    100,
+                    542,
+                    1,
+                    1
+                ]
+            }
         },
         "next": [
             "商城页面确认"
@@ -486,6 +494,10 @@
         "action": {
             "type": "Click"
         },
+        "timeout": 60000,
+        "next": [
+            "据点准备"
+        ],
         "$__mpe_code": {
             "position": {
                 "x": 1412,

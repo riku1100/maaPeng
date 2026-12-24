@@ -79,7 +79,8 @@
                 "x": 671,
                 "y": 589
             }
-        }
+        },
+        "max_hit": 6
     },
     "sub_关闭游戏": {
         "action": {
@@ -141,17 +142,18 @@
                 "x": 679,
                 "y": 1764
             }
-        }
+        },
+        "max_hit": 6
     },
     "sub_点击账号登录": {
         "recognition": {
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    242,
-                    715,
-                    227,
-                    83
+                    515,
+                    349,
+                    314,
+                    70
                 ],
                 "template": [
                     "账号登录.png"
@@ -167,7 +169,8 @@
                 "x": 639,
                 "y": 888
             }
-        }
+        },
+        "max_hit": 4
     },
     "sub_返回": {
         "action": {
@@ -187,7 +190,8 @@
                 "x": 681,
                 "y": 2079
             }
-        }
+        },
+        "max_hit": 24
     },
     "sub_进入游戏": {
         "recognition": {
@@ -216,7 +220,8 @@
                 "x": 652,
                 "y": 1178
             }
-        }
+        },
+        "max_hit": 120
     },
     "关闭游戏": {
         "focus": "关闭游戏",
@@ -267,7 +272,7 @@
         },
         "next": [
             "切换账号启动",
-            "stop"
+            "启动_已到主页"
         ],
         "$__mpe_code": {
             "position": {
@@ -278,9 +283,9 @@
     },
     "直接进入游戏": {
         "enabled": true,
-        "focus": "直接进入游戏",
         "next": [
             "是否主页面",
+            "[JumpBack]启动_等待服务器维护",
             "[JumpBack]sub_关闭公告",
             "[JumpBack]sub_点击账号登录",
             "[JumpBack]sub_进入游戏",
@@ -293,6 +298,76 @@
                 "x": 332,
                 "y": 1492
             }
-        }
+        },
+        "focus": "准备进入游戏"
+    },
+    "启动_等待服务器维护": {
+        "recognition": {
+            "type": "And",
+            "param": {
+                "all_of": [
+                    {
+                        "sub_name": "启动维护正文",
+                        "recognition": {
+                            "type": "OCR",
+                            "param": {
+                                "roi": [
+                                    180,
+                                    150,
+                                    920,
+                                    307
+                                ],
+                                "expected": [
+                                    "服务器维护",
+                                    "维护中",
+                                    "本次维护预计"
+                                ]
+                            }
+                        }
+                    },
+                    {
+                        "sub_name": "启动维护确认",
+                        "recognition": {
+                            "type": "OCR",
+                            "param": {
+                                "roi": [
+                                    531,
+                                    472,
+                                    214,
+                                    89
+                                ],
+                                "expected": [
+                                    "^确认$"
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    65,
+                    45,
+                    1,
+                    1
+                ]
+            }
+        },
+        "post_delay": 60000,
+        "focus": {
+            "Node.Action.Succeeded": "服务器维护中，等待 60 秒后重试"
+        },
+        "max_hit": 120
+    },
+    "启动_已到主页": {
+        "focus": "直接进入游戏，已到主页",
+        "next": [
+            "stop"
+        ],
+        "pre_delay": 0,
+        "post_delay": 0
     }
 }
