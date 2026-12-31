@@ -83,6 +83,18 @@
 					"enabled": false
 				},
 				{
+					"name": "🎁活动道具每日领取",
+					"enabled": false
+				},
+				{
+					"name": "🎫快车票根领取",
+					"enabled": false
+				},
+				{
+					"name": "🎡游园合珍每日打卡",
+					"enabled": false
+				},
+				{
 					"name": "🌃巡夜简报",
 					"enabled": true
 				},

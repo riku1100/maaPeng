@@ -16,9 +16,35 @@
         }
     },
     "密讯_完成返回": {
-        "focus": {
-            "Node.Action.Succeeded": "密讯已全部读完"
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    460,
+                    81,
+                    325,
+                    70
+                ],
+                "expected": [
+                    "未连接"
+                ]
+            }
         },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    49,
+                    39,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "密讯_确认业务"
+        ],
+        "post_delay": 750,
         "$__mpe_code": {
             "position": {
                 "x": 972,
@@ -27,7 +53,7 @@
         }
     },
     "密讯_点击密讯": {
-        "max_hit": 60,
+        "max_hit": 101,
         "recognition": {
             "type": "OCR",
             "param": {
@@ -46,7 +72,7 @@
         "action": {
             "type": "Click"
         },
-        "post_delay": 2000,
+        "post_delay": 950,
         "next": [
             "密讯_页面确认"
         ],
@@ -58,16 +84,48 @@
         }
     },
     "密讯_点击对话": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    635,
+                    470,
+                    400,
+                    143
+                ],
+                "template": [
+                    "msg_reply_one.png",
+                    "msg_reply_two.png"
+                ],
+                "threshold": [
+                    0.8,
+                    0.8
+                ],
+                "order_by": "Vertical"
+            }
+        },
         "action": {
             "type": "Click",
             "param": {
-                "target": [
-                    810,
-                    619,
-                    1,
-                    1
+                "target_offset": [
+                    160,
+                    22,
+                    -338,
+                    -5
                 ]
             }
+        },
+        "next": [
+            "密讯_点击对话",
+            "密讯_话题结束",
+            "密讯_生日寄语"
+        ],
+        "pre_delay": 230,
+        "post_delay": 920,
+        "timeout": 180000,
+        "max_hit": 650,
+        "focus": {
+            "Node.PipelineNode.Failed": "密讯未找到回复或结束标记，请检查当前话题"
         },
         "$__mpe_code": {
             "position": {
@@ -76,80 +134,25 @@
             }
         }
     },
-    "密讯_第一条有红点": {
-        "max_hit": 60,
-        "recognition": {
-            "type": "ColorMatch",
-            "param": {
-                "roi": [
-                    370,
-                    205,
-                    55,
-                    50
-                ],
-                "lower": [
-                    [
-                        234,
-                        18,
-                        12
-                    ]
-                ],
-                "upper": [
-                    [
-                        255,
-                        80,
-                        80
-                    ]
-                ]
-            }
-        },
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    218,
-                    259,
-                    1,
-                    1
-                ]
-            }
-        },
-        "post_delay": 1500,
-        "focus": {
-            "Node.Action.Succeeded": "打开第一条未读密讯"
-        },
-        "next": [
-            "密讯_话题结束",
-            "[JumpBack]密讯_点击对话"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 972,
-                "y": 278
-            }
-        }
-    },
     "密讯_话题结束": {
         "recognition": {
             "type": "OCR",
             "param": {
                 "roi": [
-                    600,
-                    540,
-                    420,
-                    140
+                    709,
+                    591,
+                    234,
+                    62
                 ],
                 "expected": [
                     "话题结束"
                 ]
             }
         },
-        "focus": {
-            "Node.Recognition.Succeeded": "读完1条密讯"
-        },
         "next": [
             "密讯_返回列表"
         ],
+        "post_delay": 470,
         "$__mpe_code": {
             "position": {
                 "x": 1292,
@@ -158,6 +161,20 @@
         }
     },
     "密讯_返回列表": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    709,
+                    591,
+                    234,
+                    62
+                ],
+                "expected": [
+                    "话题结束"
+                ]
+            }
+        },
         "action": {
             "type": "Click",
             "param": {
@@ -169,10 +186,15 @@
                 ]
             }
         },
-        "post_delay": 1500,
         "next": [
-            "进入读密讯"
+            "密讯_点击密讯"
         ],
+        "post_delay": 850,
+        "timeout": 6500,
+        "max_hit": 100,
+        "focus": {
+            "Node.Action.Succeeded": "读完1个密讯话题"
+        },
         "$__mpe_code": {
             "position": {
                 "x": 1612,
@@ -198,9 +220,15 @@
             }
         },
         "next": [
-            "密讯_第一条有红点",
-            "密讯_完成返回"
+            "密讯_未连接",
+            "密讯_点击对话",
+            "密讯_话题结束",
+            "密讯_生日寄语"
         ],
+        "timeout": 180000,
+        "focus": {
+            "Node.PipelineNode.Failed": "密讯未找到回复或结束标记，请检查当前话题"
+        },
         "$__mpe_code": {
             "position": {
                 "x": 652,
@@ -209,15 +237,17 @@
         }
     },
     "进入读密讯": {
-        "focus": {
-            "Node.PipelineNode.Failed": "未能进入密讯页面，读密讯中断"
-        },
         "next": [
+            "密讯_页面确认",
+            "密讯_生日寄语",
             "密讯_点击密讯",
             "[JumpBack]点击业务",
             "[JumpBack]返回上一级页面",
             "[JumpBack]导航回主页面"
         ],
+        "focus": {
+            "Node.PipelineNode.Failed": "未能进入密讯页面，读密讯中断"
+        },
         "$__mpe_code": {
             "position": {
                 "x": 12,
@@ -247,6 +277,263 @@
                 "x": 332,
                 "y": 403
             }
+        }
+    },
+    "密讯_生日寄语": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    559,
+                    186,
+                    552,
+                    139
+                ],
+                "expected": [
+                    "写下的寄语",
+                    "第一份祝福"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    814,
+                    360,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "密讯_生日确认"
+        ],
+        "pre_delay": 350,
+        "post_delay": 780,
+        "max_hit": 30,
+        "timeout": 8500
+    },
+    "密讯_生日确认": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    1052,
+                    475,
+                    158,
+                    155
+                ],
+                "template": [
+                    "msg_birthday_ok.png"
+                ],
+                "threshold": [
+                    0.76
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1130,
+                    552,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "密讯_生日关闭"
+        ],
+        "post_delay": 900,
+        "timeout": 8500
+    },
+    "密讯_生日关闭": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    506,
+                    620,
+                    261,
+                    78
+                ],
+                "expected": [
+                    "空白处关闭"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    640,
+                    662,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "密讯_点击对话",
+            "密讯_话题结束",
+            "密讯_生日寄语"
+        ],
+        "post_delay": 1200,
+        "timeout": 180000,
+        "focus": {
+            "Node.PipelineNode.Failed": "密讯生日寄语后未找到回复，请检查"
+        }
+    },
+    "密讯_未连接": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    460,
+                    81,
+                    325,
+                    70
+                ],
+                "expected": [
+                    "未连接"
+                ]
+            }
+        },
+        "next": [
+            "密讯_打开红色角标",
+            "密讯_复核列表"
+        ],
+        "post_delay": 400
+    },
+    "密讯_复核列表": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    460,
+                    81,
+                    325,
+                    70
+                ],
+                "expected": [
+                    "未连接"
+                ]
+            }
+        },
+        "next": [
+            "密讯_打开红色角标",
+            "密讯_完成返回"
+        ],
+        "post_delay": 700
+    },
+    "密讯_确认业务": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    443,
+                    349,
+                    351,
+                    217
+                ],
+                "expected": [
+                    "密讯"
+                ]
+            }
+        },
+        "next": [
+            "密讯_无新信息"
+        ],
+        "timeout": 4000,
+        "focus": {
+            "Node.PipelineNode.Failed": "业务页仍提示新信息，请检查未读密讯"
+        }
+    },
+    "密讯_无新信息": {
+        "recognition": {
+            "type": "ColorMatch",
+            "param": {
+                "roi": [
+                    490,
+                    440,
+                    166,
+                    73
+                ],
+                "lower": [
+                    [
+                        178,
+                        0,
+                        0
+                    ]
+                ],
+                "upper": [
+                    [
+                        255,
+                        104,
+                        103
+                    ]
+                ],
+                "count": 120,
+                "connected": false
+            }
+        },
+        "inverse": true,
+        "focus": {
+            "Node.Action.Succeeded": "密讯本轮未读已处理"
+        }
+    },
+    "密讯_打开红色角标": {
+        "recognition": {
+            "type": "ColorMatch",
+            "param": {
+                "roi": [
+                    382,
+                    216,
+                    24,
+                    431
+                ],
+                "lower": [
+                    [
+                        107,
+                        0,
+                        0
+                    ]
+                ],
+                "upper": [
+                    [
+                        255,
+                        83,
+                        83
+                    ]
+                ],
+                "count": 24,
+                "connected": true,
+                "order_by": "Vertical"
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    -181,
+                    34,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "密讯_点击对话",
+            "密讯_话题结束",
+            "密讯_生日寄语"
+        ],
+        "post_delay": 1700,
+        "timeout": 180000,
+        "focus": {
+            "Node.Action.Succeeded": "打开未读密讯",
+            "Node.PipelineNode.Failed": "密讯未找到回复或结束标记，请检查当前话题"
         }
     }
 }

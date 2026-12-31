@@ -23,15 +23,27 @@
         },
         {
             "name": "👹活动boss关",
-            "entry": "stop",
+            "entry": "进入活动boss关",
             "default_check": false,
-            "description": "<span style=\"color:orange\">目前关闭中</span>"
+            "description": "终有万千星火·下，进入「窃火者的黎明」，使用当前队伍挑战罗南一次。仅在行动消耗为 0 时开战。"
         },
         {
             "name": "🎁活动道具每日领取",
-            "entry": "stop",
+            "entry": "进入活动道具领取",
             "default_check": false,
-            "description": "<span style=\"color:orange\">目前关闭中</span>"
+            "description": "领取「终有万千星火·下」七日签到中可领取的抽卡道具，不抽卡。"
+        },
+        {
+            "name": "🎫快车票根领取",
+            "entry": "冬日快车_开始",
+            "default_check": false,
+            "description": "领取冬日快车每日和每周已完成任务的免费票根，不购买票根或车厢。"
+        },
+        {
+            "name": "🎡游园合珍每日打卡",
+            "entry": "游园合珍_开始",
+            "default_check": false,
+            "description": "打卡入园后立即退出，今日已打卡则跳过。"
         }
     ],
     "option": {

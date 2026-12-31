@@ -57,6 +57,7 @@
         }
     },
     "据点一键领取": {
+        "max_hit": 3,
         "recognition": {
             "type": "OCR",
             "param": {
@@ -67,29 +68,65 @@
                     209
                 ],
                 "expected": [
-                    "领取"
+                    "键领取"
                 ]
             }
         },
         "action": {
             "type": "Click",
             "param": {
-                "target": [
-                    1184,
-                    423,
-                    1,
-                    1
+                "target_offset": [
+                    18,
+                    -30,
+                    -36,
+                    -8
                 ]
             }
         },
-        "post_delay": 1000,
+        "post_delay": 500,
         "next": [
-            "据点领取完成再次生产"
+            "据点仓库已满",
+            "据点等待领取结果"
         ],
         "$__mpe_code": {
             "position": {
                 "x": 640,
                 "y": 1197
+            }
+        }
+    },
+    "据点仓库已满": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [540, 346, 201, 29],
+                "only_rec": true,
+                "expected": ["仓库容量已达上限"],
+                "threshold": 0.85
+            }
+        },
+        "focus": "⚠️据点仓库已满，物资未领取，请腾出空间后重新收菜",
+        "post_delay": 0,
+        "timeout": 1200,
+        "next": ["据点领取完成再次生产"],
+        "$__mpe_code": {
+            "position": {
+                "x": 960,
+                "y": 868
+            }
+        }
+    },
+    "据点等待领取结果": {
+        "post_delay": 1400,
+        "next": [
+            "据点领取完成再次生产",
+            "据点仓库已满",
+            "据点一键领取"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 640,
+                "y": 1450
             }
         }
     },
@@ -827,6 +864,7 @@
                                 ],
                                 "expected": [
                                     "首饰",
+                                    "饰定制店",
                                     "甜品",
                                     "餐厅",
                                     "武器"

@@ -30,9 +30,13 @@ MARKERS = {
     "五星通行证": "✅五星通行证完成",
     "抽奖小游戏": "✅抽奖小游戏完成",
     "活动boss关": "✅活动boss关完成",
-    "活动道具每日领取": "✅活动道具领取完成",
+    "活动道具每日领取": "✅抽卡道具领取完成",
+    "快车票根领取": "✅快车票根领取完成",
+    "游园合珍每日打卡": "✅游园合珍打卡完成",
+    "自动读密讯": "密讯本轮未读已处理",
 }
 SKIP_TASKS = ("任务分割线",)
+WAREHOUSE_FULL = "据点仓库已满"
 # 这些任务无论打勾几次都显示计数（其余任务只在 >=2 次时显示）
 ALWAYS_COUNT = ("秘密派遣",)
 # Monitor 噪声行（非业务记录）。focus 输出分两个通道：
@@ -150,10 +154,19 @@ def judge(name, records):
     """返回 (状态, 原因, 标记命中次数)。次数按单个任务统计，账号段天然分开。"""
     if any(s in name for s in SKIP_TASKS):
         return "➖", "分割线", 0
+    if "据点收菜" in name:
+        for rec in reversed(records):
+            if MARKERS["据点收菜"] in rec:
+                break
+            if WAREHOUSE_FULL in rec:
+                return "❌", "据点仓库已满，物资未领取", 0
     for key, marker in MARKERS.items():
         if key in name:
             n = sum(1 for r in records if marker in r)
             if n:
+                if key == "自动读密讯":
+                    topics = sum("读完1个密讯话题" in record for record in records)
+                    return "✅", "读完 %d 个话题" % topics if topics else "暂无未读", 1
                 return "✅", "", n
             return "❌", "未见完成标记 [%s]" % marker, 0
     # 自定义名称的换号任务只有确认到达主页后才会记录「直接进入游戏」。
@@ -209,6 +222,7 @@ def main():
         "已完成" if finished else "未见结束标记"))
     out.append("-" * 62)
     scores = read_boss_scores(day) if any("活动boss" in t[0] for t in real) else []
+    full = []
     bad = 0
     for seg_no, seg in enumerate(segments, 1):
         if seg_no > 1:
@@ -216,6 +230,8 @@ def main():
             out.append("--- 第 %d 段%s ---" % (seg_no, "：" + acc if acc else ""))
         for name, ts0, ts1, recs in seg:
             st, why, hits = judge(name, recs)
+            if WAREHOUSE_FULL in why:
+                full.append(account_of(seg) or "第 %d 段" % seg_no)
             dur = fmt_dur(ts0, ts1)
             slow = ts1 and (ts1 - ts0).total_seconds() > SLOW_SEC
             line = "%s %-5s %s  %s" % (st, dur, ts0.strftime("%H:%M:%S"), name)
@@ -242,6 +258,8 @@ def main():
                 line += "  战绩=%s" % (" ".join(x for x in (num, verdict) if x) or "未读到")
             if why and st == "❌":
                 line += "  <- " + why
+            elif why and "自动读密讯" in name:
+                line += "  " + why
             waits = sum("服务器维护中" in r for r in recs)
             if waits:
                 line += f"  服务器维护等待×{waits}"
@@ -250,10 +268,15 @@ def main():
             if st == "❌" or slow:
                 bad += 1
                 for r in recs[-3:]:
+                    if WAREHOUSE_FULL in r and WAREHOUSE_FULL in why:
+                        continue
                     line += "\n      记录: " + r
             out.append(line)
     out.append("-" * 62)
     out.append("异常 %d 项（❌缺标记 / ⚠️超时）；➖ 为未配置标记的任务" % bad)
+    if full:
+        out.append("⚠️ %s 的据点仓库已满，物资未领取。请腾出空间后重新收菜。" %
+                   "、".join(dict.fromkeys(full)))
     text = "\n".join(out)
     print(text)
     with io.open(os.path.join(LOG_DIR, "check_report.txt"), "a", encoding="utf-8") as f:

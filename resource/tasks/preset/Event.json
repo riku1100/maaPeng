@@ -27,6 +27,14 @@
 					"enabled": false
 				},
 				{
+					"name": "🎫快车票根领取",
+					"enabled": false
+				},
+				{
+					"name": "🎡游园合珍每日打卡",
+					"enabled": false
+				},
+				{
 					"name": "💤夜幕之下关闭",
 					"enabled": false
 				}

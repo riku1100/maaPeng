@@ -41,21 +41,21 @@
         }
     },
     "boss_加速一次": {
-        "max_hit": 3,
+        "max_hit": 1,
         "recognition": {
             "type": "OCR",
             "param": {
                 "roi": [
-                    710,
-                    598,
-                    70,
-                    68
+                    720,
+                    605,
+                    53,
+                    38
                 ],
                 "expected": [
-                    "8",
-                    "9",
-                    "10"
-                ]
+                    "^(8|9|10)$"
+                ],
+                "only_rec": true,
+                "threshold": 0.88
             }
         },
         "action": {
@@ -70,7 +70,7 @@
             }
         },
         "post_delay": 1000,
-        "focus": "活动boss：COST 堆到上限，点一次自动圈",
+        "focus": "活动boss：COST 达到 8–10，开启一次自动战斗",
         "next": [
             "boss_战斗等待_副本1"
         ],
@@ -83,32 +83,73 @@
     },
     "boss_开始挑战": {
         "recognition": {
-            "type": "OCR",
+            "type": "And",
             "param": {
-                "roi": [
-                    986,
-                    605,
-                    286,
-                    84
-                ],
-                "expected": [
-                    "开始挑战",
-                    "挑战"
+                "all_of": [
+                    {
+                        "sub_name": "窃火者首领",
+                        "recognition": {
+                            "type": "OCR",
+                            "param": {
+                                "roi": [
+                                    953,
+                                    80,
+                                    98,
+                                    55
+                                ],
+                                "expected": [
+                                    "^罗南$"
+                                ],
+                                "only_rec": true,
+                                "threshold": 0.85
+                            }
+                        }
+                    },
+                    {
+                        "sub_name": "窃火者挑战按钮",
+                        "recognition": {
+                            "type": "OCR",
+                            "param": {
+                                "roi": [
+                                    980,
+                                    616,
+                                    227,
+                                    55
+                                ],
+                                "expected": [
+                                    "^开始挑战$"
+                                ],
+                                "only_rec": true,
+                                "threshold": 0.85
+                            }
+                        }
+                    }
                 ]
             }
         },
         "action": {
-            "type": "Click"
+            "type": "Click",
+            "param": {
+                "target": [
+                    1086,
+                    643,
+                    1,
+                    1
+                ]
+            }
         },
         "next": [
-            "boss_队伍准备"
+            "boss_队伍准备",
+            "boss_开始挑战"
         ],
         "$__mpe_code": {
             "position": {
                 "x": 652,
                 "y": 432
             }
-        }
+        },
+        "pre_delay": 1000,
+        "max_hit": 3
     },
     "boss_开始行动": {
         "recognition": {
@@ -175,9 +216,7 @@
                     58
                 ],
                 "expected": [
-                    "本次战绩",
-                    "本次",
-                    "战绩"
+                    "本次战绩"
                 ]
             }
         },
@@ -244,8 +283,6 @@
                 ]
             }
         },
-        "repeat": 3,
-        "repeat_delay": 200,
         "next": [
             "boss_退出至详情页",
             "boss_退出结算"
@@ -255,6 +292,22 @@
                 "x": 2252,
                 "y": 743
             }
+        },
+        "max_hit": 8,
+        "post_delay": 1100,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    1035,
+                    471,
+                    211,
+                    58
+                ],
+                "expected": [
+                    "本次战绩"
+                ]
+            }
         }
     },
     "boss_退出至详情页": {
@@ -263,16 +316,16 @@
             "type": "OCR",
             "param": {
                 "roi": [
-                    969,
-                    617,
-                    219,
-                    54
+                    980,
+                    616,
+                    227,
+                    55
                 ],
                 "expected": [
-                    "开始挑战",
-                    "开始",
-                    "挑战"
-                ]
+                    "^开始挑战$"
+                ],
+                "only_rec": true,
+                "threshold": 0.85
             }
         },
         "action": {
@@ -296,16 +349,45 @@
     },
     "boss_队伍准备": {
         "recognition": {
-            "type": "TemplateMatch",
+            "type": "And",
             "param": {
-                "roi": [
-                    941,
-                    585,
-                    302,
-                    120
-                ],
-                "template": [
-                    "energy/boss开始行动.png"
+                "all_of": [
+                    {
+                        "sub_name": "窃火者行动按钮",
+                        "recognition": {
+                            "type": "TemplateMatch",
+                            "param": {
+                                "roi": [
+                                    941,
+                                    585,
+                                    302,
+                                    120
+                                ],
+                                "template": [
+                                    "energy/boss开始行动.png"
+                                ]
+                            }
+                        }
+                    },
+                    {
+                        "sub_name": "窃火者行动消耗",
+                        "recognition": {
+                            "type": "OCR",
+                            "param": {
+                                "roi": [
+                                    1017,
+                                    625,
+                                    45,
+                                    34
+                                ],
+                                "expected": [
+                                    "^0$"
+                                ],
+                                "only_rec": true,
+                                "threshold": 0.85
+                            }
+                        }
+                    }
                 ]
             }
         },
@@ -324,22 +406,24 @@
             "type": "OCR",
             "param": {
                 "roi": [
-                    25,
-                    152,
-                    155,
-                    78
+                    78,
+                    378,
+                    174,
+                    40
                 ],
                 "expected": [
-                    "录像"
-                ]
+                    "火者的黎明"
+                ],
+                "only_rec": true,
+                "threshold": 0.78
             }
         },
         "action": {
             "type": "Click",
             "param": {
                 "target": [
-                    114,
-                    336,
+                    161,
+                    397,
                     1,
                     1
                 ]
@@ -353,12 +437,13 @@
                 "x": 332,
                 "y": 432
             }
-        }
+        },
+        "post_delay": 1500
     },
     "进入活动boss关": {
-        "action": {"type": "StopTask"},
         "next": [
             "活动boss关卡准备",
+            "boss_开始挑战",
             "[JumpBack]点击活动",
             "[JumpBack]返回上一级页面",
             "[JumpBack]导航回主页面"
